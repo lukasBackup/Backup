@@ -207,6 +207,10 @@ Examples of common Escape Sequences
 - `\xhh…` = The byte whose numerical value is given by *hh…* interpreted as a hexadecimal number
 - `\uhhhh` = Unicode code point below **10000** hexadecimal (added in C99)
 - `\Uhhhhhhhh` = Unicode code point where *h* is a hexadecimal digit
+---
+#### Explicit conversion
+An explicit conversion allow us to combine an string and an int. This just means we use an function to convert it for us. Link `str()` for python.
+There is something called [[|Implicit conversion]] as well this is just where the computer does it for us. Like if we combine an int and an float in languages like python it will convert the int to an float for us.
 
 ---
 ## F

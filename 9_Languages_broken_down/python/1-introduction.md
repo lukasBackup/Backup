@@ -71,4 +71,5 @@ You might find the **PEMDAS** mnemonic device to be helpful in remembering the o
 
 
 ## Implicit conversion
-In python we have something called **Implicit conversion**. It allow us to combine an int with an float. Why is that possible? its because this implicit conversion converts the int to an float for us
+In python we have something called **Implicit conversion**. It allow us to combine an int with an float. Why is that possible? its because this implicit conversion converts the int to an float for us.
+
