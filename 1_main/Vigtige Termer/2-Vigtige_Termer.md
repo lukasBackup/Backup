@@ -210,7 +210,7 @@ Examples of common Escape Sequences
 ---
 #### Explicit conversion
 An explicit conversion allow us to combine an string and an int. This just means we use an function to convert it for us. Link `str()` for python.
-There is something called [[|Implicit conversion]] as well this is just where the computer does it for us. Like if we combine an int and an float in languages like python it will convert the int to an float for us.
+There is something called [[python/1-introduction#Implicit conversion|Implicit conversion]] as well this is just where the computer does it for us. Like if we combine an int and an float in languages like python it will convert the int to an float for us.
 
 ---
 ## F
