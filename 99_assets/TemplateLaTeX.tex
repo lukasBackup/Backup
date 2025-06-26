@@ -1,0 +1,275 @@
+\documentclass[12pt]{article} % Base class for articles, with font size 12pt
+
+% ---------------------
+% PACKAGES
+% ---------------------
+\usepackage[utf8]{inputenc}   								% Allows input of special (non-ASCII) characters
+\usepackage[T1]{fontenc}      								% Better font encoding (makes accented characters look nicer)
+\usepackage{lmodern}          								% Improves font rendering
+\usepackage[english]{babel}   								% Automatically localizes text (like date formatting)
+
+\usepackage{listings}         								% For code listings
+\usepackage{listingsutf8}     								% UTF-8 encoding for code listings
+
+\usepackage{amsmath, amssymb} 							% Advanced math tools
+\usepackage{graphicx}         								% Include external images
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=red]{hyperref} 		% Clickable colored links
+	\usepackage[margin=0.25in]{geometry}         					% Page layout customization
+\usepackage{fancyhdr}         								% Custom headers and footers
+\usepackage{enumitem}         								% Control over list environments
+\usepackage{xcolor}           								% Color text and elements
+
+\usepackage{pgfplots}
+\pgfplotsset{width=9cm,compat=1.9}
+
+% ---------------------
+% DIY COMMANDS
+% ---------------------
+\usepackage{firstpack} 		% Includes precoded commands [\mathcircled , \tab , \code , \quotes] 
+
+% ---------------------
+% CODE ENVIRONMENT
+% ---------------------
+\usepackage{blockcoding} 	% Includes codeblock element \begin{sourcecode}[py , js , java]
+
+% ---------------------
+% PAGE SETUP
+% ---------------------
+\geometry{margin=1in}         % Set 1-inch margins
+\pagestyle{fancy}             % Use fancy page style
+\fancyhf{}                    % Clear default header and footer
+\fancyhead[L]{My Template}    % Header Left - document title
+\fancyhead[R]{\thepage}       % Header Right - page number
+\renewcommand{\headrulewidth}{0.4pt} % Line under header
+
+% ---------------------
+% TITLE INFO
+% ---------------------
+\title{\LaTeX{} Template}     % Title
+\author{Lukas Leander Læbel}   % Author
+\date{\today}                 % Date (current date)
+
+% ---------------------
+% DOCUMENT START
+% ---------------------
+\begin{document}
+
+\maketitle % Render the title section
+
+\tableofcontents % Auto-generate table of contents
+\newpage
+
+% ---------------------
+% INTRODUCTION
+% ---------------------
+\section{Introduction} \label{sec:Intro} % Section with a reference label
+Welcome to this \LaTeX{} example document. This template includes basic structure and some commonly used features. Math is easy in \LaTeX{}, like this inline equation: $E=mc^2$.
+
+\subsection{Display Math}
+Here’s a centered equation:
+\begin{equation}
+    \gamma^2 + \theta^2 = \omega^2
+\end{equation}
+
+\subsection{Lists}
+% Unordered list
+\begin{itemize}
+    \item This is an item in an unordered list.
+    \item Another item.
+\end{itemize}
+
+% Ordered list
+\begin{enumerate}
+    \item First ordered item.
+    \item Second item.
+\end{enumerate}
+
+% ---------------------
+% IMAGES
+% ---------------------
+\section{Images}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image} % Insert an image (replace 'example-image' with actual filename)
+    \caption{An example image}
+    \label{fig:example}
+\end{figure}
+
+% ---------------------
+% LINKS AND COLORS
+% ---------------------
+\section{Links and Colors}
+You can visit \href{https://www.overleaf.com}{Overleaf} to write \LaTeX{} online. \\ % External URL link
+Visit local files \href{run:./sample.txt}{here} \\ % Local file link
+Here is a link to introduction (use label) \hyperref[sec:Intro]{Introduction link} \\ % Internal document reference
+Here is some \textcolor{blue}{blue text}, and here is \textcolor{red}{red text}. % Colored text examples
+
+% ---------------------
+% HOMEMADE COMMANDS
+% ---------------------
+\section{Homemade Commands}
+Here is some text with a \tab tab between. \\ % Using horizontal tab
+Here we have 2cm between this \tab[2cm] element. \\ % Using custom tab length
+Use \code{printf()} to print in C. \\ % Example of inline code
+\quotes{This is in quotes.} \\ % Example of fancy quotes
+
+% Example source code blocks
+\begin{sourcecode}[py]
+import from as
+class Mapping:
+    def __init__(self, iterable):
+        self.items_list = []
+        self.__update(iterable)
+
+    def update(self, iterable):
+        for item in iterable:
+            self.items_list.append(item)
+
+    __update = update
+
+class MappingSubclass(Mapping):
+    def update(self, keys, values):
+        for item in zip(keys, values):
+            self.items_list.append(item)
+
+print(random.choice(courses))
+print(testfunc2("cat", "sdfa"))
+print(math.sin(90))
+print(math.degrees(3.5))
+today = datetime.date.today()
+print(today)
+try 
+except
+\end{sourcecode}
+\newpage
+
+\begin{sourcecode}[java]
+// Example of a Java class
+public class HelloWorld {
+    public static void main(String[] args) {
+        // Print a greeting
+        System.out.println("Hello, World!");
+    }
+}
+\end{sourcecode}
+
+\begin{sourcecode}[c]
+/* C example */
+#include <stdio.h>
+
+int main() {
+    printf("Hello, C World!\n");
+    return 0;
+}
+\end{sourcecode}
+
+\begin{sourcecode}[cpp]
+// C++ example
+#include <iostream>
+
+int main() {
+    std::cout << "Hello, C++ World!" << std::endl;
+    return 0;
+}
+\end{sourcecode}
+
+\begin{sourcecode}[csharp]
+// C# example
+using System;
+
+class Program {
+    static void Main() {
+        Console.WriteLine("Hello, C# World!");
+    }
+}
+\end{sourcecode}
+
+
+
+% Example of a math equation with a circled result
+\[
+  10+23 = \mathcircled{33}
+\]
+
+
+\section{ploting functions}
+
+2D and 3D math expressions plotted side-by-side.
+
+%Here begins the 2D plot
+\begin{tikzpicture}
+\begin{axis}
+\addplot[color=red]{exp(x)};
+\end{axis}
+\end{tikzpicture}
+%Here ends the 2D plot
+
+\hskip 5pt
+%Here begins the 3D plot
+\begin{tikzpicture}
+\begin{axis}
+\addplot3[
+    surf,
+]
+{exp(-x^2-y^2)*x};
+\end{axis}
+\end{tikzpicture}
+%Here ends the 3D plot
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    title={Temperature dependence of CuSO\(_4\cdot\)5H\(_2\)O solubility},
+    xlabel={Temperature [\textcelsius]},
+    ylabel={Solubility [g per 100 g water]},
+    xmin=0, xmax=100,
+    ymin=0, ymax=120,
+    xtick={0,20,40,60,80,100},
+    ytick={0,20,40,60,80,100,120},
+    legend pos=north west,
+    ymajorgrids=true,
+    grid style=dashed,
+]
+
+\addplot[
+    color=blue,
+    mark=square,
+    ]
+    coordinates {
+    (0,23.1)(10,27.5)(20,32)(30,37.8)(40,44.6)(60,61.8)(80,83.8)(100,114)
+    };
+    \legend{CuSO\(_4\cdot\)5H\(_2\)O}
+    
+\end{axis}
+\end{tikzpicture}
+
+
+\begin{tikzpicture}
+\begin{axis}[
+    axis lines = left,
+    xlabel = \(x\),
+    ylabel = {\(f(x)\)},
+]
+%Below the red parabola is defined
+\addplot [
+    domain=-10:10, 
+    samples=100, 
+    color=red,
+]
+{x^2 - 2*x - 1};
+\addlegendentry{\(x^2 - 2x - 1\)}
+%Here the blue parabola is defined
+\addplot [
+    domain=-10:10, 
+    samples=100, 
+    color=blue,
+    ]
+    {x^2 + 2*x + 1};
+\addlegendentry{\(x^2 + 2x + 1\)}
+
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+
+\end{document}
