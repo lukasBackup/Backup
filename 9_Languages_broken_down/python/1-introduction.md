@@ -68,3 +68,7 @@ The order of operations are to be calculated from left to right in the following
 
 You might find the **PEMDAS** mnemonic device to be helpful in remembering the order.
 ![[PEMDAS.png]]
+
+
+## Implicit conversion
+In python we have something called **Implicit conversion**. It allow us to combine an int with an float. Why is that possible? its because this implicit conversion converts the int to an float for us
