@@ -40,12 +40,11 @@ function(age); // <- this inside the function is an argument
 return 0;
 }
 ```
-See also [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/arguments.c|arguments.c]]
+See also [[9_Languages_broken_down/C-language/arguments.c|arguments.c]]
 
 ---
 #### *Arithmetic operators*
-Most programming languages have their own way of using different Arithmetic operators. This is an example of 
-Python can calculate numbers using common mathematical operators, along with some special operators, too:  
+Most programming languages have their own way of using different Arithmetic operators. This is an example of how it looks in python for common mathematical operations.
 
 - `x + y` Addition + operator returns the sum of x plus y
 - `x - y` Subtraction - operator returns the difference of x minus y
@@ -58,12 +57,19 @@ Python can calculate numbers using common mathematical operators, along with som
 - `x // y` Floor division operator returns the integer part of the integer division of x by y
 - `x % y` Modulo operator returns the remainder part of the integer division of x by y
 
+**Common ones for most programming languages:**
+- `+`
+- `-`
+- `*`
+- `/`
+- `%`
+
 ---
 #### *Array*
 an array is a data structure that can store many values of the same data type.
 
 
-see also: [[Note-obsidian-software-programmering/5_Arrays/1-Introduction|Introduction to arrays]]
+see also: [[5_Arrays/1-Introduction|Introduction to arrays]]
 
 ---
 
@@ -77,8 +83,8 @@ Examples:
 - `*=`
 - `%=`
 
-see also [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/augmented_assugnment_operators.c|augmented_assignment_operators.c]]
-see also [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/arithmetic_operators.c|arithmetic_operators.c]]
+see also [[9_Languages_broken_down/C-language/augmented_assugnment_operators.c|augmented_assignment_operators.c]]
+see also [[9_Languages_broken_down/C-language/arithmetic_operators.c|arithmetic_operators.c]]
 
 ---
 
@@ -339,7 +345,7 @@ tekst her
 In python we use something called an **interpreter**, is an program that reads what is in the recipe and translate it into instructions for your computer to follow.
 ![[interpreter.png]]
 Maybe you say well that is the same as an compiler but no. If there is an error in your code an interpreter stops the code when it comes to the error while an compiler will not run at all until the error is fixed.
-[[Note-obsidian-software-programmering/9_Languages_broken_down/python/1-introduction#Interpreter|read more]]
+[[9_Languages_broken_down/python/1-introduction#Interpreter|read more]]
 
 
 ---
@@ -462,10 +468,10 @@ The outer loop controls the rows, and the inner loop prints stars in each row[^2
 
 
 See also:
-[[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/forloops.c|forloops.c]]
-[[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/whileloops.c|whileloops.c]]
-[[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/dowhileloops.c|dowhileloops.c]]
-[[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/nestedloops.c|nestedloops.c]]
+[[9_Languages_broken_down/C-language/forloops.c|forloops.c]]
+[[9_Languages_broken_down/C-language/whileloops.c|whileloops.c]]
+[[9_Languages_broken_down/C-language/dowhileloops.c|dowhileloops.c]]
+[[9_Languages_broken_down/C-language/nestedloops.c|nestedloops.c]]
 
 ---
 
@@ -597,7 +603,7 @@ int function(int x)
 }
 ...
 ```
-See also [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/return_statement.c|return_statement.c]]
+See also [[9_Languages_broken_down/C-language/return_statement.c|return_statement.c]]
 
 ---
 
@@ -679,7 +685,7 @@ struct Player player1;  // Declare a variable 'player1' of type 'struct Player'
 struct Player player2;  // Another variable of the same struct type
 ```
 
-See also: [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/struct.c|struct.c]]
+See also: [[9_Languages_broken_down/C-language/struct.c|struct.c]]
 
 ---
 #### *Syntax*
@@ -716,7 +722,7 @@ else
 ``` 
 
 
-See also [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/ternary_operator.c|ternary_operator.c]]
+See also [[9_Languages_broken_down/C-language/ternary_operator.c|ternary_operator.c]]
 
 ---
 #### *Typedef*
@@ -760,7 +766,7 @@ The benefits of using `typedef` with structs is:
 - **Improves readability** – struct types look more like standard types.
 - **Enhances portability** – aliases can make adapting code easier across platforms.[^2]
 
-See also: [[Note-obsidian-software-programmering/9_Languages_broken_down/C-language/typedef.c|typedef.c]]
+See also: [[9_Languages_broken_down/C-language/typedef.c|typedef.c]]
 
 ---
 ## U
@@ -772,7 +778,7 @@ tekst her
 ## V
 ---
 #### *Variables*
-Allocated space in memory to store a value. We refer to a variable’s name to access the stored value. That variable now behaves as if it was the value it contains. But in most languages we need to declare what [[Note-obsidian-software-programmering/4_Data Types/1-Introduction|datatype]] we are storing [^2]
+Allocated space in memory to store a value. We refer to a variable’s name to access the stored value. That variable now behaves as if it was the value it contains. But in most languages we need to declare what [[4_Data Types/1-Introduction|datatype]] we are storing [^2]
 
 Declaring a variable takes to steps:
 - Declaration
