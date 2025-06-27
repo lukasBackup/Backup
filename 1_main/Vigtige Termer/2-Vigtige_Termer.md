@@ -242,6 +242,20 @@ A **format specifier** (denoted by `%`) is followed by a **type-specific specifi
 - `%-` – Left align
 
 ---
+#### *Functions*
+Functions comes in lot of ways and it very depending on the programming language. 
+In python they are called definitions (def) and in something like C it will look like this:
+``` c
+int function() 
+{
+	body
+}
+```
+But the idea is the same.
+we have in the parentheses we call [[#*Parameter*|parameters]]. what we have inside the curly brackets we call the body of the function. The name is what we have called 
+
+---
+
 #### *Function prototypes*
 When defining a function _after_ the `main` function, issues can arise if the compiler encounters a call to that function before its full definition. One common issue is mismatched or missing arguments. While some compilers may still compile the code, the result may not be what you expect - leading to bugs or unpredictable behavior.
 
