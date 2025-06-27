@@ -557,6 +557,13 @@ An example of an object in C++ is `cout`, which represents the console output.[^
 ## P
 ---
 #### *Parameter*
+We call information between brackets in a function for parameter. They are the data that we use in the function.
+``` python
+def function(parameter)
+	if parameter > 0 
+		print("Parameter is bigger than 0!")
+```
+
 
 
 ---
