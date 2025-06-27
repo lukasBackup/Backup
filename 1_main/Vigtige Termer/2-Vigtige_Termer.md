@@ -252,7 +252,10 @@ int function()
 }
 ```
 But the idea is the same.
-we have in the parentheses we call [[#*Parameter*|parameters]]. what we have inside the curly brackets we call the body of the function. The name is what we have called 
+we have in the parentheses we call [[#*Parameter*|parameters]]. what we have inside the curly brackets we call the body of the function. The name is what we have called `function` in the example here.
+the data type is where we define the function. In languages like C we need to tell it what datatype we need it to return. If we do not need to return anything we usually just use `void`. 
+
+Functions are useful because it makes us able to do a action multiple times without copying a big pile of code again and again. When we want to use a function we can just write the functions name where it is needed. A common practice in some languages is to have the main function on top and define the other functions bellow. There is just one problem with that in some languages the compiler will run 
 
 ---
 
