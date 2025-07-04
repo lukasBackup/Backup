@@ -106,7 +106,7 @@ Bitwise operators are special operators used in low-level programming that perfo
 
 ---
 #### *Branching*
-
+The ability for a program to alter its execution sequence
 
 ---
 ## C
