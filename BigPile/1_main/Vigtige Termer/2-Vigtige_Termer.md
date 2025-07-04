@@ -120,6 +120,12 @@ tekst her
 Windows command processor
 
 ---
+#### *Conditionals*
+- ==
+- 
+---
+
+
 #### *Constants*
 A constant is  a fixed value that connot be altered by the program during its execution.
 A common naming convention with constants is to make all the letters uppercase. Its not a need to but good practise
