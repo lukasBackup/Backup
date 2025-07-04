@@ -1,3 +1,4 @@
+## functions
 If we have no return value in an function in python, we will get none when calling it after storing it in an variable
 ```python
 def function(name)
@@ -25,9 +26,16 @@ def calculate(d):
 # output:
 78.5
 ```
+
 If we refactored this code it could look like this:
 ``` python
 def circle_area(radius):
 	pi = 3.14
-	area = pi * (a)
+	area = pi * (radius**2)
+	print(area)
+	
+# input
+>>> circle_area(5)
+# output:
+78.5
 ```
