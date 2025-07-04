@@ -655,7 +655,7 @@ Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its importa
 
 ---
 #### *SSH - Secure Shell*
-SSH (Secure Shell) is a secure network protocol widely used for remotely accessing and managing servers—especially Linux, Unix, and networking devices like routers. It ensures data confidentiality and integrity through strong encryption, making it a reliable tool for system administrators and developers.
+SSH (Secure Shell) is a secure network protocol widely used for remotely accessing and managing servers, especially Linux, Unix, and networking devices like routers. It ensures data confidentiality and integrity through strong encryption, making it a reliable tool for system administrators and developers.
 
 Operating on the principle of public-key encryption, SSH involves a client (user’s device) connecting to a remote SSH server. Authentication can be done with passwords but is more securely handled using SSH keys: a pair consisting of a public key (shared with the server) and a private key (kept secret by the client). Only the server with the matching private key can decrypt the communication, keeping intercepted data unreadable to outsiders.
 
