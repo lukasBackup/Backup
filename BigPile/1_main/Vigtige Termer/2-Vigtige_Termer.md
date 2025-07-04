@@ -104,6 +104,9 @@ Bitwise operators are special operators used in low-level programming that perfo
 - `<<` - Left shift
 - `>>` - Right shift
 
+---
+#### *Branching*
+
 
 ---
 ## C
@@ -121,8 +124,20 @@ Windows command processor
 
 ---
 #### *Conditionals*
-- ==
-- 
+| Symbol / Keyword | Meaning                     | Example               |
+| ---------------- | --------------------------- | --------------------- |
+| ==               | Equal to                    | `if (a == b)`         |
+| !=               | Not equal to                | `if (a != b)`         |
+| >                | Greater than                | `if (a > b)`          |
+| <                | Less than                   | `if (a < b)`          |
+| >=               | Greater than or equal to    | `if (a >= b)`         |
+| <=               | Less than or equal to       | `if (a <= b)`         |
+| &&               | AND (both must be true)     | `if (a > 0 && b > 0)` |
+| `                |                             | `                     |
+| !                | NOT (negates the condition) | `if (!(a == b))`      |
+[[#*Logical Operators*|Logical Operators]]
+![[ASCII-values.png]]
+
 ---
 
 
