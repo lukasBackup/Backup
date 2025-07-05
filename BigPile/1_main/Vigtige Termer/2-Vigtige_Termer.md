@@ -390,7 +390,7 @@ Example of initializing:
 # the x = 0 is what we call initializing
 x = 0
 while x < 5
-	x++
+	x += 1
 print(x)
 ```
 
