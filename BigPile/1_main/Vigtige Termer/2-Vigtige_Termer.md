@@ -383,6 +383,18 @@ tekst her
 tekst her
 
 ---
+#### *Initializing*
+To give an initial value to a variable
+Example of initializing:
+``` python
+# the x = 0 is what we call initializing
+x = 0
+while x < 5
+	x++
+print(x)
+```
+
+___
 #### *Interpreter*
 In python we use something called an **interpreter**, is an program that reads what is in the recipe and translate it into instructions for your computer to follow.
 ![[interpreter.png]]
@@ -635,6 +647,13 @@ printf("%d\n", *p); // Output: 10 (value at address p is 10)
 
 ## R
 ---
+#### *Recursion*
+
+
+---
+
+
+
 #### *Return statement*
 the return statement returns a value back to the calling function
 
