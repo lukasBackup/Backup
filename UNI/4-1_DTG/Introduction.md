@@ -18,10 +18,17 @@ Teacher:
 ## Goals of Discrete math
 Any great discrete mathematic course should blend these 5 mathematical themes:
 1. Mathematical Reasoning
-	- As a student you need to understand methematical reasoning so you can read, comprehend and conscruct methematical arguments. Mathematical logic is the foundation for the subsequent discussions of methods of prof.
+	- **Mathematical reasoning** is essential → reading, understanding, building arguments
+	- Text begins with **mathematical logic** → foundation for proof methods
+	- Covers both **science & art of proof construction**
+	- **Mathematical induction** emphasized → many examples + explanation of validity
 2. Combinatorial Analysis
-	- its important 
+	- Key skill: **counting/enumerating objects**
+	- Focus: **basic counting techniques**
+	- Goal: use **combinatorial analysis** → solve counting problems & analyze algorithms
+	- Emphasis: **understanding methods**, not just applying formulas
 3. Discrete Structures
+	- 
 4. Algorithmic Thinking
 5. Applications and modeling
 
