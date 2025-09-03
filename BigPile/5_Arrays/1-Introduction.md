@@ -43,7 +43,7 @@ Thankfully, you don’t need to go shopping for a real box. Programming gives us
 ---
 ## What is an array?
 
->An Array is a collection of items. The items could be integers, strings, DVDs, games, books—anything really. The items are stored in neighboring ([[2-Vigtige_Termer#*Contiguous memory*|Contiguous Memory]]) memory locations. Because they're stored together, checking through the entire collection of items is straightforward.[^4]
+>An Array is a collection of items. The items could be integers, strings, DVDs, games, books—anything really. The items are stored in neighboring ([[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Contiguous memory*|Contiguous Memory]]) memory locations. Because they're stored together, checking through the entire collection of items is straightforward.[^4]
 
 #### How does this relate to physical DVDs?
 

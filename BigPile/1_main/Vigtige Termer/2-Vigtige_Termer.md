@@ -11,7 +11,7 @@ Type: information
 ## A
 ---
 #### *Address operator*
-An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
+An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[Git-Backup-notes/BigPile/1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
 
 ---
 #### *AI - Artificial Intelligence*
@@ -167,7 +167,7 @@ Contiguous Memory is defined as **a type of memory allocation where data is sto
 ## D
 --- 
 #### *DVCS - Distributed [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
-Distributed means that each developer has a copy of the whole [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
+Distributed means that each developer has a copy of the whole [[Git-Backup-notes/BigPile/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
 
 ---
 #### *DNS - Domain Name Server*

@@ -14,7 +14,7 @@ git config -l
 - Global
 	- `--global` this user on this computer - all the git projects you are working on
 - local
-	- `--local` only the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|git repository]] in the folder you are inside
+	- `--local` only the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|git repository]] in the folder you are inside
 
 Create a git repository
 ``` bash
@@ -24,7 +24,7 @@ git init
 git clone
 ```
 
-Add a file to [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]], putting our untracked file into the [[2-Vigtige_Termer#*Staging area (index)*|staging area]]
+Add a file to [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]], putting our untracked file into the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]]
 ``` bash
 git add your-file.extension
 ```
@@ -35,7 +35,7 @@ Get information of the current working tree and pending changes
 git status
 ```
 
-Move file from [[2-Vigtige_Termer#*Staging area (index)*|staging area]] to commit area
+Move file from [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]] to commit area
 ``` bash
 git commit
 ```
@@ -50,7 +50,7 @@ git log
 ```
 
 
-read difference between new file before you move it to [[2-Vigtige_Termer#*Staging area (index)*|staging area]]
+read difference between new file before you move it to [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]]
 ``` bash
 git diff File
 ```
@@ -58,7 +58,7 @@ git diff File
 
 
 ## Advanced features in git
-Skipping [[2-Vigtige_Termer#*Staging area (index)*|staging area]]. Sometimes we want to skip the progress of doing `git add` and then commit a file. We can do that using this, **just remember this only works for [[1-Introduction to version control#Tracked and untracked files|tracked]] files**:
+Skipping [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]]. Sometimes we want to skip the progress of doing `git add` and then commit a file. We can do that using this, **just remember this only works for [[1-Introduction to version control#Tracked and untracked files|tracked]] files**:
 ``` bash
 git commit -a
 ```
@@ -85,12 +85,12 @@ git diff
 git diff --staged
 ```
 The format will be the same as when using `diff -u`
-A similar approach is to use this command, with this we get all the changes made and git asks us if we want to move the file to the [[2-Vigtige_Termer#*Staging area (index)*|staging area]].
+A similar approach is to use this command, with this we get all the changes made and git asks us if we want to move the file to the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]].
 ``` bash
 git add -p filename.txt
 ```
 
-To remove files from [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]], as well as stop the tracking of the file
+To remove files from [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]], as well as stop the tracking of the file
 ``` bash
 git rm filename.txt
 ```
@@ -100,7 +100,7 @@ To change the name of an file in [[2-Git|git]] we use this command
 git mv filename.txt new_filename.txt
 ```
 
-To restore file in [[2-Vigtige_Termer#*Working tree*|working tree]] to last [[3-Using git#^gitcommit|commit]] and to restore files in [[2-Vigtige_Termer#*Staging area (index)*|staging area]].
+To restore file in [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Working tree*|working tree]] to last [[3-Using git#^gitcommit|commit]] and to restore files in [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]].
 ``` bash
 # restore files in working tree
 git checkout filename
@@ -110,7 +110,7 @@ git reset HEAD filename
 ```
 ^undoChanges
 
-Amending commits, remember this takes the wrong commit you have made and replace it what in your [[2-Vigtige_Termer#*Staging area (index)*|staging area]] now!
+Amending commits, remember this takes the wrong commit you have made and replace it what in your [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]] now!
 ``` bash
 git commit --amend 
 ```
@@ -175,7 +175,7 @@ git merge --abort
 
 ## Remote commands
 
-Make a local [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]]
+Make a local [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]]
 ``` bash
 git clone https://github.com/user/Repo.git
 ```
@@ -190,13 +190,13 @@ Enable credential helper
 git config --global credential.helper cache
 ```
 
-retrieve new changes from the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
-Fetching from [[4-Remote Repositories|remote Repo]] and then try to merge it with your local [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
+retrieve new changes from the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
+Fetching from [[4-Remote Repositories|remote Repo]] and then try to merge it with your local [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
 ```bash
 git pull
 ```
 
-Get [[4-Remote Repositories#Origins|origin]] of the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] both push and fetch url
+Get [[4-Remote Repositories#Origins|origin]] of the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] both push and fetch url
 ``` bash
 git remote -v
 # Get more information of repo

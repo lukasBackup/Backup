@@ -4,8 +4,8 @@ By hosting on your own network you get the benefit of increased privacy, control
 ![[WorkflowExplained.png]]
 
 ## Origins
-By using the `git remote -v` command we can get the origin of the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] this is normally displayed by the same url for fetching and push. Fetching uses **HTTP** normally to grant read-only access, but the push url uses **SSH** and **HTTPS** for access control. 
-The default name the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] have assigned is `origin`.
+By using the `git remote -v` command we can get the origin of the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] this is normally displayed by the same url for fetching and push. Fetching uses **HTTP** normally to grant read-only access, but the push url uses **SSH** and **HTTPS** for access control. 
+The default name the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] have assigned is `origin`.
 
 When we are working on remote repositories git is using remote branches, these branches is used to keep copies of data that is stored in the remote repo. To look at them we can use the `-r` flag on the `git branch` command
 
@@ -25,7 +25,7 @@ Fetch URL: https://github.com/username/repository.git
   Local ref configured for 'git push':
     main pushes to main (local out of date)
 ```
-To sync the data we can use the `git fetch` command. This command copies the commits done in the remote repository to the remote branches, so we can see what other people have committed. Now we can use the `checkout` to see the [[2-Vigtige_Termer#*Working tree*|working tree]] and the `log` command to see the commit history.
+To sync the data we can use the `git fetch` command. This command copies the commits done in the remote repository to the remote branches, so we can see what other people have committed. Now we can use the `checkout` to see the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Working tree*|working tree]] and the `log` command to see the commit history.
 To get a commit that is behind origin we can do a merge. This merge is a little different than the other merge, this merge is done this way:
 ``` bash
 git merge origin/master

@@ -72,7 +72,7 @@ xcode-select --install
 
 
 
-## Compile inside [[2-Vigtige_Termer#CMD - Command Promt|CMD]]
+## Compile inside [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#CMD - Command Promt|CMD]]
 change active working directory to the location of the `.c` file
 write `gcc your-file.c`
 it will make an `.exe` file 

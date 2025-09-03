@@ -4,7 +4,7 @@ Git was originally created to help manage developing the Linux kernel.
 Git can be used in many ways, you can use it standalone, with a tool like [github](https://www.github.com) or [gitlab](https://about.gitlab.com/free-trial/devsecops/?utm_medium=cpc&utm_source=google&utm_campaign=brand_apac_pr_rsa_br_exact_free-trial&utm_content=free-trial&_bt=654332970148&_bk=gitlab&_bm=e&_bn=g&_bg=75085129886&gad_source=1&gad_campaignid=2062214779&gbraid=0AAAAADcJCbc12x1Jyt37owMwIaffpI0cU&gclid=CjwKCAjw6s7CBhACEiwAuHQckp6qys77G7PyepGJA4adPnIzHzTW6KSgiML-zEhePiUDlhGaS71vCxoCCLcQAvD_BwE), offline or online, with http or with gits own protocol.
 It's a dedicated protocol for accessing Git repositories, primarily for read-only operations. It operates on TCP port 9418 and is known for its simplicity and speed, particularly when dealing with large repositories
 
-The git progress consists of 3 steps, the Working tree, The [[2-Vigtige_Termer#*Staging area (index)*|staging area]] and the Git directory
+The git progress consists of 3 steps, the Working tree, The [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]] and the Git directory
 ![[GitProgress.png]]
 
 ### Tracked & untracked files 
@@ -26,15 +26,15 @@ Tracked files move through **three main states**:
     - Changes are now **permanently saved** in the Git history.
 
 ### Commit ID’s 
-A **Commit ID** is a unique identifier assigned to every [[3-Using git#^gitcommit|commit]] in a [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|git repository]]. This ID is automatically generated using a **SHA-1 [[2-Vigtige_Termer#Hashes|hash]]** algorithm, which creates a 40-character hexadecimal string based on the contents of the commit (including changes, timestamp, author, and parent commits).
+A **Commit ID** is a unique identifier assigned to every [[3-Using git#^gitcommit|commit]] in a [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|git repository]]. This ID is automatically generated using a **SHA-1 [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#Hashes|hash]]** algorithm, which creates a 40-character hexadecimal string based on the contents of the commit (including changes, timestamp, author, and parent commits).
 Example:
 ``` hash
 521747298a3790fde1710f3aa2d03b55020575aa
 ```
-This [[2-Vigtige_Termer#Hashes|hash]] ensures that every commit is uniquely identifiable, even if two commits contain identical changes, the metadata (like the timestamp or parent commit) will still make their IDs different.
+This [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#Hashes|hash]] ensures that every commit is uniquely identifiable, even if two commits contain identical changes, the metadata (like the timestamp or parent commit) will still make their IDs different.
 
 #### Key Points:
-- The ID is **globally unique** across the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
+- The ID is **globally unique** across the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]].
 - You can use the **full hash** or just the **first few characters** (as long as they're unique in the current context) to refer to a commit.
 - Commit IDs allow you to:
     - Navigate the history (`git checkout <commit-id>`)
@@ -128,11 +128,11 @@ git log -p filename
 ```
 The format will be the same as when using `diff -u`
 
-If we want to find specifik commits we can use the `git show` command this takes a commit id as a [[2-Vigtige_Termer#*Parameter*|parameter]] and then display information about the commit and the associated patch.
+If we want to find specifik commits we can use the `git show` command this takes a commit id as a [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Parameter*|parameter]] and then display information about the commit and the associated patch.
 
 ### Delete & rename files
 
-To remove files you can use the `git rm` command this removes the file from the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repo]] and stops tracking the file
+To remove files you can use the `git rm` command this removes the file from the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repo]] and stops tracking the file
 ``` bash
 git rm filename.txt
 ```
@@ -156,13 +156,13 @@ When renaming a file the steps is similar to removing
 4. Then [[3-Using git#^gitcommit|commit]] change with comment
 
 Another thing we can do is ignore specifik files with the `.gitignore` file. 
-To ignore files we just need to add them to this file. That means the only thing we need to do is just create the fill and then [[3-Using git#^addToStag|add]] it to the [[#*Staging area (index)*|staging area]] and the [[3-Using git#^gitcommit|commit]] it to the [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repo]].
+To ignore files we just need to add them to this file. That means the only thing we need to do is just create the fill and then [[3-Using git#^addToStag|add]] it to the [[#*Staging area (index)*|staging area]] and the [[3-Using git#^gitcommit|commit]] it to the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repo]].
 `.gitignore` files have a way of writing so it understands what to ignore. 
 As an example `/` means folder.
 You can view more on this [website](https://git-scm.com/docs/gitignore)
 ### Undo & revert changes
-#### Checkout in [[2-Vigtige_Termer#*Working tree*|working tree]]
-Sometimes we want to change a fill back to last [[3-Using git#^gitcommit|commit]] if we are still in the [[2-Vigtige_Termer#*Working tree*|working tree]], we can do that using the `git checkout` command. We can also use the `git restore` command. 
+#### Checkout in [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Working tree*|working tree]]
+Sometimes we want to change a fill back to last [[3-Using git#^gitcommit|commit]] if we are still in the [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Working tree*|working tree]], we can do that using the `git checkout` command. We can also use the `git restore` command. 
 In `git checkout` we can also revert individual changes with the `-p` flag.
 
 #### Reset in [[#*Staging area (index)*|staging area]]
@@ -204,7 +204,7 @@ commit 2b1ca1379b2d18aa6adde1c03caedab2965927f4 (HEAD -> master)
 ```
 ### Git Branches
 A branch is as its basic niveau a pointer to a particular [[3-Using git#^gitcommit|commit]]
-The default branch git creates when making a new [[2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] is called **master**. The master branch is commonly used to represent the known good state of a project. When you want to make a new feature or just try something new, you will most of the time make an new branch. Making branches make it easy to experiment with new ideas and strategies without damaging the main project.
+The default branch git creates when making a new [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] is called **master**. The master branch is commonly used to represent the known good state of a project. When you want to make a new feature or just try something new, you will most of the time make an new branch. Making branches make it easy to experiment with new ideas and strategies without damaging the main project.
 ### Working with branches
 Because branches is essential to git we can use the `git branch` command to [[3-Using git#^listingBranches|list]], [[3-Using git#^createBranches|create]], delete and manipulate branches. 
 When [[3-Using git#^listingBranches|listing branches]] using the `git branch` command, the branch we are on is indicated by a `*`.

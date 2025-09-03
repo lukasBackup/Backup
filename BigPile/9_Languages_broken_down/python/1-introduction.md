@@ -4,7 +4,7 @@ friends = ['Taylor', 'Alex', 'Pat', 'Eli']
 for friend in friends:
 	print("Hi " + friend)
 ```
-*In this code here we have what we call and [[2-Vigtige_Termer#*Array*|array]], storing all my friends. then after the array we go through an foreach loop. It says “[[2-Vigtige_Termer#^foreach|For each]] friend in the array friends print this: Hi name”.*
+*In this code here we have what we call and [[2-Vigtige_Termer#*Array*|array]], storing all my friends. then after the array we go through an foreach loop. It says “[[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#^foreach|For each]] friend in the array friends print this: Hi name”.*
 
 ## Interpreter
 In python we use something called an **interpreter**, is an program that reads what is in the recipe and translate it into instructions for your computer to follow.

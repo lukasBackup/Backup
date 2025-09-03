@@ -117,7 +117,7 @@ To manage a pipeline effectively, it's important to:
 
 A well-maintained pipeline is essential for delivering high-quality games on time and within scope.
 ## Pitching: Why, then and how
-A tool you can use is: [[2-Vigtige_Termer#*SWOT Analysis - Strengths, Weaknesses, Opportunities, and Threats*|SWOT]]
+A tool you can use is: [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*SWOT Analysis - Strengths, Weaknesses, Opportunities, and Threats*|SWOT]]
 ### Identifying target market
 To design truly engaging games, you need a deep understanding of your target audience—not just their demographics, but who they are at their core. Demographics alone don't capture the motivations, emotions, and preferences that drive player behavior. Redefining your view of the audience can unlock greater creative and commercial potential.
 

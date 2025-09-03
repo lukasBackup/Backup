@@ -4,7 +4,7 @@
 // here the %d is a format specifier see mere about that in the link
 printf("%d", 5);
 ```
-[[2-Vigtige_Termer#*Format specifier*|Format Specifiers]]
+[[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Format specifier*|Format Specifiers]]
 
 
 

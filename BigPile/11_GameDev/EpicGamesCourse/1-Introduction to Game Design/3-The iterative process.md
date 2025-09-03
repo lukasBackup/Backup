@@ -17,7 +17,7 @@ Allows for continues improvement.
 - Trello 
 - Asana
 
-### Source control ([[2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]])
+### Source control ([[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]])
 Tool that could be useful:
 - Git 
 	- [Github](https://github.com/)

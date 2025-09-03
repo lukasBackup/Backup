@@ -10,8 +10,8 @@ The process of turning human-readable C++ code into machine code is called **com
 
 C++ has had a massive influence on the world of programming. It introduced two powerful concepts that are now foundational in many modern languages:
 
-- [[2-Vigtige_Termer#OOP - Object Oriented Programing|Object-Oriented Programming (OOP)]] – A programming paradigm based on objects and classes, promoting modularity, code reuse, and abstraction.
-- [[2-Vigtige_Termer#*Generic Programming*|Generic programming]] – Writing code that works with any data type, often achieved using templates in C++, which boosts code flexibility and reusability.
+- [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#OOP - Object Oriented Programing|Object-Oriented Programming (OOP)]] – A programming paradigm based on objects and classes, promoting modularity, code reuse, and abstraction.
+- [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Generic Programming*|Generic programming]] – Writing code that works with any data type, often achieved using templates in C++, which boosts code flexibility and reusability.
 
 These innovations set the stage for countless programming languages that followed, such as Java, C#, and even parts of Python.
 
