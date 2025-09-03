@@ -136,8 +136,6 @@ $$
 $$
 
 ---
-
-
 ## Degree
 `number^{\circ}`
 
