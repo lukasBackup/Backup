@@ -16,7 +16,11 @@ Teacher:
 
 # From the book
 ## Discrete math themes
-Any great discrete mathematic 
+Any great discrete mathematic course should blend these 5 mathematical themes:
+1. Combinatorial Analysis
+2. Discrete Structures
+3. Algorithmic Thinking
+4. Appli
 
 
 **Combinatorial Analysis:** An important problem-solving skill is the ability to count or enu merate objects. The discussion of enumeration in this book begins with the basic techniques of counting. The stress is on performing combinatorial analysis to solve counting problems and analyze algorithms, not on applying formulae.
