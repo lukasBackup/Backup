@@ -15,12 +15,17 @@ Teacher:
 
 
 # From the book
-## Discrete math themes
+## Goals of Discrete math
 Any great discrete mathematic course should blend these 5 mathematical themes:
-1. Combinatorial Analysis
-2. Discrete Structures
-3. Algorithmic Thinking
-4. Appli
+1. Mathematical Reasoning
+	- As a student you need to understand methematical reasoning so you can read, comprehend and conscruct methematical arguments. Mathematical logic is the foundation for the subsequent discussions of methods of prof.
+2. Combinatorial Analysis
+	- its important 
+3. Discrete Structures
+4. Algorithmic Thinking
+5. Applications and modeling
+
+MathematicalReasoning:Studentsmustunderstandmathematicalreasoninginordertoread, comprehend, and construct mathematical arguments. This text starts with a discussion of mathematicallogic,whichservesasthefoundationforthesubsequentdiscussionsofmethods of proof. Both the science and the art of constructing proofs are addressed. The technique of vii viii Preface mathematical induction is stressed through many different types of examples of such proofs and a careful explanation of why mathematical induction is a valid proof technique.
 
 
 **Combinatorial Analysis:** An important problem-solving skill is the ability to count or enu merate objects. The discussion of enumeration in this book begins with the basic techniques of counting. The stress is on performing combinatorial analysis to solve counting problems and analyze algorithms, not on applying formulae.
