@@ -62,3 +62,23 @@ den situation hvor konsekvenserne er ukendte
 …
 
 
+# Hvad skal nåes i dag
+- PBL concept map og defination
+	- sætte ord på hvad vi syntes om pbl
+	- Hvad dækker PBL over som koncept
+	- kan også bruges til problem analyse
+	- koncepter man ikke forstår kan trækkes ind
+
+- samarbejdsaftale i gruppen
+
+- udkast til samarbejdsaftale med vejler
+
+
+# Hvad er et godt team
+- roles and functions (projectleder)
+
+## få sat scenen for et samarbejde
+
+## find synergi
+
+
