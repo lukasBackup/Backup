@@ -17,4 +17,31 @@ Complex problems
 - Rapid tech dev
 	- Vuca World
 	- Vuca (nextgen center)
-# PB
+# PBL oprindelse
+Giv studerende en case
+kommer fra McMasters i cannada 1969
+kom til aalborg og roskilde i 1972 og 74
+mere gruppe arbejde og færre forlæsning
+De fleste UNI har PBL på en eller anden måde problem orienteret
+
+## PBL videnskabligset
+forgangsperson for PBL John Dewey
+- Learning by doing
+Selvlæring og selvmanagement
+
+### Eksemplaritet
+Mønstergyldighed
+forbillede
+
+Interdisciplinaritet
+have flere vinkler på problemet
+
+# Traditionel metode
+overfør viden (USB stik dirkete til hjernen)
+kunne ting udenad
+definere et pensum man skal huske
+
+# PBL tilgang
+konstruktion af egen viden
+begynd med problem
+vejledes til analyse af problem
