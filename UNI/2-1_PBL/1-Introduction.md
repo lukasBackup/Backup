@@ -17,6 +17,10 @@ Complex problems
 - Rapid tech dev
 	- Vuca World
 	- Vuca (nextgen center)
+
+## Top 10 kompetencer
+….
+
 # PBL oprindelse
 Giv studerende en case
 kommer fra McMasters i cannada 1969
@@ -52,4 +56,9 @@ vejledes til analyse af problem
 en utilfredsstillende situation
 mulighed for forbedringer
 den situation hvor konsekvenserne er ukendte
+
+
+## PBL kompetencer
+…
+
 
