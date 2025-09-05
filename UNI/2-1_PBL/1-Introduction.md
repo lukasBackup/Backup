@@ -36,12 +36,14 @@ forbillede
 Interdisciplinaritet
 have flere vinkler på problemet
 
-# Traditionel metode
-overfør viden (USB stik dirkete til hjernen)
+# Forskellen på Traditionel og PBL
+## Traditionel metode
+overfør viden (USB stik direkte til hjernen)
 kunne ting udenad
 definere et pensum man skal huske
 
-# PBL tilgang
+## PBL tilgang
 konstruktion af egen viden
 begynd med problem
 vejledes til analyse af problem
+
