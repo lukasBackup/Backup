@@ -78,7 +78,20 @@ den situation hvor konsekvenserne er ukendte
 - roles and functions (projectleder)
 
 ## få sat scenen for et samarbejde
+….
 
 ## find synergi
+….
+
+## forskellige typer af møder
+…
+
+# forskellen på en lærer og vejleder
+…
+
+## Typer af vejlder (arketyper)
+Produktvejledning
+Processvejledning
+Laissez-fair-vejleder
 
 
