@@ -35,6 +35,7 @@ forbillede
 
 Interdisciplinaritet
 have flere vinkler på problemet
+flere fag kombineret
 
 # Forskellen på Traditionel og PBL
 ## Traditionel metode
@@ -46,4 +47,9 @@ definere et pensum man skal huske
 konstruktion af egen viden
 begynd med problem
 vejledes til analyse af problem
+
+# Hvad et et problem
+en utilfredsstillende situation
+mulighed for forbedringer
+den situation hvor konsekvenserne er ukendte
 
