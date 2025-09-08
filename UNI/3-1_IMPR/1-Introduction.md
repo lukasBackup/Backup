@@ -5,9 +5,9 @@ Mange bruger C til at køre effektivt
 # programmeringsparadigme og programmeringssprog
 - imperativ programmering 
 	- programmering i bydeform
-- Functionsprogrammering
-	- bruger matematiske functioner til at programmer i
-- OOP 
+- Functions programmering
+	- bruger matematiske funktioner til at programmer i
+- OOP objekt-orienteret programmering
 	- Se programmer som flere forskellige objekter
 - Logikprogrammering 
 	- et program består af logiske regler kan køre både forlæns og baglæns 
