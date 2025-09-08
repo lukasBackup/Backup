@@ -1,7 +1,7 @@
 # Formål
-- planlægge
+formålet med kurset er at give de studerende  planlægge
 - problembaseret projektarbejde
-- samfundsmæssige problemer
+- samfundsmæssige sammenhæng
 
 # hvorfor?
 Complex problems
