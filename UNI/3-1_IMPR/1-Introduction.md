@@ -1,9 +1,37 @@
+# Hvorfor C
+Mange sprog ligner C
+Mange bruger C til at køre effektivt
+
+# programmeringsparadigme og programmeringssprog
+- imperativ programmering 
+	- rpogrammering i bydeform
+- 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Links
 cppreference.com
 https://en.cppreference.com/w/c/language.html
 
 reference card
 https://www.moodle.aau.dk/pluginfile.php/3705591/mod_resource/content/1/c-refcard.pdf
 
-libaries 
+libraries Database
+https://cplusplus.com/reference/clibrary/
+
+Indenting C Programs
+https://www2.cs.arizona.edu/~mccann/indent_c.html
