@@ -35,6 +35,8 @@ opdele et problem i mindre og simpler dele
 	- lav trin-for-trin instruktioner der giver en forudsigelig og pålidelig løsning
 
 
+# LAD VÆR AT BRUGE AI DU LÆRER INGENTING
+Du må gerne bruge AI så længe du forstår hvad du laver og hvad AI fortæller dig, brug det til at fange bugs og forstå fejl sådan de giver mening. Løs dem selv!
 
 
 
