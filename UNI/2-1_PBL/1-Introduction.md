@@ -1,12 +1,11 @@
 # Formål
-formålet med kurset er at give de studerende  planlægge
-- problembaseret projektarbejde
-- samfundsmæssige sammenhæng
+formålet med kurset er at give de studerende metoder til at kunne  planlægge samt udføre problembaseret projektarbejde under hensyntagen til de tilgængelige ressourcer og den samfundsmæssige sammenhæng
 
 # hvorfor?
 Complex problems
 - globalization
 - Industry 4.0 (5.0)
+![[The 5 industrual revolutions.png]]
 	- 1780 1.0
 	- 1870 2.0
 	- 1970 3.0
@@ -14,7 +13,9 @@ Complex problems
 	- 2020 5.0
 - Climate challenges
 	- FNs verdensmål
+![[FNs verdensmål.png]]
 - Rapid tech dev
+![[VUCA.png]]
 	- Vuca World
 	- Vuca (nextgen center)
 
