@@ -12,9 +12,13 @@ Mange bruger C til at køre effektivt
 - Logikprogrammering 
 	- et program består af logiske regler kan køre både forlæns og baglæns 
 
+# aflevering af opgaver 
+Opgaver afleveres i CodeGrade som er individuelle
 
 
-
+# Eksamen
+Eksamen er skriftlig og er en quiz på moodle
+Se flere regler på moodle og mere om eksamen der også
 
 
 
