@@ -26,7 +26,13 @@ Se flere regler på moodle og mere om eksamen der også
 opdele et problem i mindre og simpler dele
 
 - Dekomposition
-	- nedbryd problemet i mind
+	- nedbryd problemet i mindre simplere dele, som problemet består af
+- Mønstergenkendelse
+	- identificer, udforsk og evaluer strukturer og dynamikken indenfor problemet
+- Abstraktion
+	- modeller kun de nødvendige detaljer af problemet og skær overflødige detaljer fra
+- Algoritmedesign
+	- lav trin-for-trin instruktioner der giver en forudsigelig og pålidelig løsning
 
 
 
