@@ -85,7 +85,7 @@ A **format specifier** (denoted by `%`) is followed by a **type-specific specifi
 #### *Imperativ programmering* 
 programmering i bydeform
 
-[[|Se mere]]
+[[Git-Backup-notes/UNI/3-1_IMPR/1-Introduction|Se mere]]
 
 ---
 
