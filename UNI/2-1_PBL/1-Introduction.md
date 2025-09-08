@@ -15,16 +15,16 @@ Complex problems
 	- Vuca (nextgen center)
 
 ## Top 10 kompetencer 2025
-- problem solving
+- Problem solving
 	- Analytical thinking
 	- Complex problem-solving
 	- Critical thinking and analysis
 	- Creativity, originality and initiative
 	- Reasoning, problem-solving and ideation
-- self-management
+- Self-management
 	- Active learning and learning Strategies
 	- Resilience, stress tolerance and flexibility
-- working with people
+- Working with people
 	- Leadership and social influence
 - Technology use and development
 	- Technology use, monitoring and control
