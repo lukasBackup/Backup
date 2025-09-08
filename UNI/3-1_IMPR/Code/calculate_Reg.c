@@ -17,6 +17,7 @@ int main(void) {  // main indikerer programmets udgangspunkt. Det er på denne l
 
     // TODO: Beregn arealet af firkanten, og assign resultatet til variablen 'area'.
     // area = ...
+    area = width * length;
 
     printf("Area = width * length\n");
     printf("     = %.2f * %.2f\n", width, length);
@@ -26,6 +27,7 @@ int main(void) {  // main indikerer programmets udgangspunkt. Det er på denne l
 
     // TODO: Beregn omkredsen af firkanten, og assign resultatet til variablen 'circumference'.
     // ...
+    circumference = (length + width) * 2;
 
     printf("Circumference = %.2f\n", circumference);
 
