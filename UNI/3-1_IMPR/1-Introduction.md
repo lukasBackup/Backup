@@ -22,6 +22,12 @@ Se flere regler på moodle og mere om eksamen der også
 
 
 
+# Computational thinking
+opdele et problem i mindre og simpler dele
+
+- Dekomposition
+	- nedbryd problemet i mind
+
 
 
 
