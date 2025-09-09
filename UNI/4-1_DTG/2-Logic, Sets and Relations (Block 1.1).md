@@ -101,28 +101,31 @@ Truth table:
 | $\leftrightarrow$ | 5          |
 
 $$
-\lnot p \quad \lor \quad q \quad \land \quad \rightarrow \quad s,\quad p \rightarrow q \leftrightarrow r \rightarrow s, p \land \lnot q
+\lnot p  \lor q \land  \rightarrow  s,\quad p \rightarrow  q  \leftrightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
 $$
 
 
 
-## Compound Proposition Truth table
-Kig slide
+# Compound Propositions
 
-We found a really complicated way to say q here
-its not q but it have the same value. so not the same but same answer
+Sometimes different expressions evaluate to the same result.
+
+Example:  
+$(p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q$
 
 
-## With bits (bit operations)
-here they are 1 if they are different and 0 if they are the same
+# With Bits (bit operations)
+
+Logical operators can also be applied to bits.
+XOR example:
 
 $$
 01100 \oplus 00111 = 01011
 $$
 
-## tautology and contradiction
-A compound proposition that is always true is called *tautology*
-a compound proposition that is always false is called a *contradiction*
+# Tautology and Contradiction
+- A compound proposition that is **always true** = _tautology_.
+- A compound proposition that is **always false** = _contradiction_.
 
 Example
 
