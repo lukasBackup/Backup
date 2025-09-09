@@ -174,5 +174,19 @@ $\mathbb{N} = \{1,2,3 ...\}$
 
 
 ## Set builder notation
-such that = $|$
+such that is shown by $|$
 
+
+## intervals
+Predefined sets
+- $I_1 = [a,b] = \{x \in\mathbb{R} \}$
+
+## Subset
+A is inside B
+
+$A \subseteq B$
+
+smallest posible subset
+$ \subseteq S$
+biggest posible subset
+$S \subseteq S$
