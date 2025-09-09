@@ -42,14 +42,21 @@ Truth Table:
 
 Truth Table:
 
-| $p$ | $q$ | $p $ |
-| --- | --- | ---- |
-|     |     |      |
+| $p$ | $q$ | $p \lor q$ |
+| --- | --- | ---------- |
+| T   | T   | T          |
+| T   | F   | T          |
+| F   | T   | T          |
+| F   | F   | F          |
 
 
 ### Exclusive OR = XOR $p\oplus q$
 
 Truth Table:
+
+|     |     |
+| --- | --- |
+|     |     |
 
 
 ### Implication = IF…., Then …  $p\rightarrow q$ 
