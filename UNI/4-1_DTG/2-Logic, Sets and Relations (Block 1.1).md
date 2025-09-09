@@ -256,6 +256,16 @@ A set can also contain other sets.
 - $\mathbb{C}$ = Complex numbers
 - $\mathbb{Q}$ = Rational numbers (fractions)
 
+## Set Builder notation
+such that is shown by $|$ 
+Not all sets can be described by listing the elements (or using . . . ). We then can use the set builder notation to describe which elements belong to the set. Let D be a domain of discourse and P a propositional function, then S = {e ⇓ D | Q(e)} is the set of all elements in D for which Q(e) is true. Example i) P = {p ⇓ N | p is a prime} ii) Q = { p q | p, q ⇓ Z, q →= &}
+
+
+## intervals Predefined sets 
+- $I_1 = [a,b] = \{x \in\mathbb{R} | a\eq< \}$
+- $I_2 = [a,b] = \{x \in\mathbb{R} \}$
+- $I_3 = [a,b] = \{x \in\mathbb{R} \}$
+- $I_4 = [a,b] = \{x \in\mathbb{R} \}$
 ## Subsets
 
 - $A \subseteq B$: $A$ is a subset of $B$
@@ -291,8 +301,7 @@ $A \cup B$
 ## Intersection of sets
 $A \cap B$
 
-## difference of sets
-
+## Difference of sets
 $A \setminus B$
 
 ## Set identities
