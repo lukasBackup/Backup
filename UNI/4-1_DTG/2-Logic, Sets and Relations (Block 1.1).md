@@ -19,7 +19,7 @@ F is false
 ### NOT $\lnot p$
 
 
--|p
+$\lnot p$
 Truth table:
 
 
@@ -126,7 +126,7 @@ $$
 
 ## Other Equivalences
 Double negation: $\lnot (\lnot p) \equiv p$
-Associativity of disjunciton:
+Associativity of disjunction:
 associativity of Conjunction: 
 
 # Propositional Functions
@@ -212,7 +212,7 @@ $A \cap B$
 
 ## difference of sets
 
-$A \ B$
+$A \setminus B$
 
 ## Set identities
 Membership tables
