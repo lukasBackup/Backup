@@ -66,6 +66,17 @@ F T T
 F F T
 
 
+``` C
+if (p) 
+{
+	return q;
+}
+else 
+{
+	return true;
+}
+```
+
 ### BI-Implication $p \leftrightarrow q$
 
 
