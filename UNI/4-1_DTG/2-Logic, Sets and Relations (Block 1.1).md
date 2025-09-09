@@ -9,6 +9,21 @@ Example
 kig i slides
 
 ## To know symbols
+
+small letters (usually p,q,r) 
+
+$p:Copengagen \quad is \quad the \quad capital \quad of \quad Denmark$
+$q: 2+2=5$
+
+Examples is 
+$T$ for `True`
+$F$ for `False`
+
+to denote propositions, e.g. p:"Copenhagen is the capital of denmark q:"2 + 2 = 5” We will use T (true) and F (False) for the truth values a proposition can have.
+
+
+
+
 {p,q,r} 
 
 -|p = not p
