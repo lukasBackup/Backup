@@ -186,7 +186,22 @@ A is inside B
 
 $A \subseteq B$
 
+not a subset
+$A \subsetneq B$
+
 smallest posible subset
-$ \subseteq S$
+$\varnothing \subseteq S$
 biggest posible subset
 $S \subseteq S$
+
+
+
+## Cardinality of sets
+Count the elements
+
+---
+# Operations on sets
+not very different to sets
+
+## Union of sets
+$a \union B$
