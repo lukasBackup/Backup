@@ -209,6 +209,15 @@ p \lor (q \land r) \equiv (p\lor q) \land (p\lor r)
 $$
 Proving this with this table:
 
+| $p$ | $q$ | $r$ | $q \lor r$ | $p \lor (p\land r)$ | $p\lor q$ | $p\lor r$ | $(p \lor q) \land (p\lor r)$ |
+| --- | --- | --- | ---------- | ------------------- | --------- | --------- | ---------------------------- |
+| T   | T   | T   |            |                     |           |           |                              |
+| T   | T   | F   |            |                     |           |           |                              |
+| T   | F   | T   |            |                     |           |           |                              |
+| T   | F   | F   |            |                     |           |           |                              |
+| F   | T   | T   |            |                     |           |           |                              |
+| F   | T   | F   |            |                     |           |           |                              |
+
 $$
 p \land (q \lor r) \equiv (p \land q) \lor (p \land r)
 $$
