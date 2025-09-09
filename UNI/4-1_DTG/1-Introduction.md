@@ -10,13 +10,15 @@ Teacher:
 ---
 # Datalogiens Teoretiske Grundlag
 4 blocks
-- workshops
+- Workshops
 
-## what we go though
+## What we go though
 - Logic, sets and relations
-- functions and complexity
-- induction and recursion
-- proof, number theory and combinatorics
+- Functions and complexity
+- Induction and recursion
+- Proof, number theory and combinatorics
+
+
 
 
 
