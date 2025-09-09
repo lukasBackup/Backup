@@ -263,11 +263,9 @@ Not all sets can be described by listing the elements (or using $\dots$ ). We th
 $$
 S = \{e \in D \ | \ Q(e) \ \}
 $$
+is the set of all elements in `D` for which `Q(e)` is true.
 - $P = \{p \in \mathbb{N} \ | \ p \ is \ a \ prime$
-- 
-
-S = {e ⇓ D | Q(e)} is the set of all elements in D for which Q(e) is true. Example i) P = {p ⇓ N | p is a prime} ii) Q = { p q | p, q ⇓ Z, q →= &}
-
+- $\mathbb{Q}= \{ \frac{p}{q} \ | \ p,q \in \mathbb{Z}, q \neq 0 \}$
 
 ## intervals Predefined sets 
 Assume $a, b \in\mathbb{R}$ and $a \leq$ then the following are non-empty sets
@@ -286,7 +284,6 @@ If a > b then these intervals are all the empty set.
 
 ## Cardinality
 The **cardinality** of a set is the number of elements in it.
-
 
 # Operations on Sets
 - Union: $A \cup B$ (all elements in $A$ or $B$)
