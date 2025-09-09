@@ -140,7 +140,14 @@ $\forall$
 see slide
 
 
-$$
+Z is for all integers $\mathbb{Z}$
+R $\mathbb{R}$
 
-$$
-Z is for all integers
+Examples
+
+### Existential Quantor
+i can at least find one example where its true
+
+$\exists$ = exists
+$\exists !$  = Exists exactly one
+
