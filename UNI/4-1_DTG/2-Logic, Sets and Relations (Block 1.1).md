@@ -67,13 +67,25 @@ $$
 
 
 
-## Compund Proposition Truth table
+## Compound Proposition Truth table
 Kig slide
 
 We found a really complicated way to say q here
 its not q but it have the same value. so not the same but same answer
 
 
-## with bits (bit operations)
+## With bits (bit operations)
 here they are 1 if they are different and 0 if they are the same
 
+$$
+01100 \oplus 00111 = 01011
+$$
+
+## tautology and contradiction
+A compound proposition that is always true is called *tautology*
+a compound proposition that is always false is called a *contradiction*
+
+Example
+
+## Logical equivalence
+if two compound propositions p and q have the same truth values for all possible cases, we call these propositions equivalent. We denote this by $p \equiv q$
