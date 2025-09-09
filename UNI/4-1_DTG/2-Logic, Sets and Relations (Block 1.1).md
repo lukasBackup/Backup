@@ -155,12 +155,14 @@ Example
 Two propositions $p$ and $q$ are **equivalent** if they always have the same truth values.  
 We denote this by $p \equiv q$
 
-*truth table here*
+truth table:
 
-| $p$ | $q$ | $p \rightarrow q$ | $q \rightarrow p$ | $(p\)\land()$ |     |
-| --- | --- | ----------------- | ----------------- | ------------- | --- |
-|     |     |                   |                   |               |     |
-
+| $p$ | $q$ | $p \rightarrow q$ | $q \rightarrow p$ | $(p\rightarrow q)\land(q\rightarrow p)$ | $\equiv$ | $p \leftrightarrow q$ |
+| --- | --- | ----------------- | ----------------- | --------------------------------------- | -------- | --------------------- |
+| T   | T   | T                 | T                 | T                                       |          | T                     |
+| T   | F   | F                 | T                 | F                                       |          | F                     |
+| F   | T   | T                 | F                 | F                                       |          | F                     |
+| F   | F   | T                 | T                 | T                                       |          | T                     |
 
 $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
