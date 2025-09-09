@@ -54,4 +54,17 @@ F F T
 
 
 
-Precedence
+## Precedence
+not 1
+and 2
+or 3
+if 4
+Bi 5
+
+$$
+\lnot p \quad \lor \quad q \quad \land \quad \rightarrow \quad s
+$$
+
+
+
+## Compund Proposition Truth table
