@@ -96,7 +96,7 @@ truth table here
 $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
 $$
-## De Morgans laws
+## **De Morgans laws**
 De Morgans laws are some usefil equivalences that can be used to simplify propositions
 
 Turns an AND into an OR or an OR into an AND
@@ -121,5 +121,13 @@ $$
 Proving this with this table:
 
 $$
-p \land (q \lor r) 
+p \land (q \lor r) \equiv (p \land q) \lor (p \land r)
 $$
+
+## Other Equivalences
+Double negation: $\lnot (\lnot p) \equiv p$
+Associativity of disjunciton:
+associativity of Conjunction: 
+
+# Propositional Functions
+see slides
