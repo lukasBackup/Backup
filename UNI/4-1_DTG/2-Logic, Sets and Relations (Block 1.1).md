@@ -89,3 +89,19 @@ Example
 
 ## Logical equivalence
 if two compound propositions p and q have the same truth values for all possible cases, we call these propositions equivalent. We denote this by $p \equiv q$
+
+truth table here
+
+
+$$
+(p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
+$$
+## De Morgans laws
+De Morgans laws are some usefil equivalences that can be used to simplify propositions
+
+Turns an AND into an OR or an OR into an AND
+
+It looks like this:
+$$
+\lnot(q \lor p) \equiv \lnot p \land \lnot q , \lnot(q \land p) \equiv \lnot p \lor \lnot q
+$$
