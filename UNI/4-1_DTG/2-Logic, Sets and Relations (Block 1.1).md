@@ -103,5 +103,23 @@ Turns an AND into an OR or an OR into an AND
 
 It looks like this:
 $$
-\lnot(q \lor p) \equiv \lnot p \land \lnot q , \lnot(q \land p) \equiv \lnot p \lor \lnot q
+\lnot(q \lor p) \equiv \lnot (p \land \lnot q) , \lnot(q \land p) \equiv \lnot (p \lor \lnot q)
+$$
+
+## Conditional Disjunction equivalence
+See slides
+
+Truth table
+
+
+
+## A Distributive Law
+$$
+p \lor (q \land r) \equiv (p\lor q) \land (p\lor r)
+
+$$
+Proving this with this table:
+
+$$
+p \land (q \lor r) 
 $$
