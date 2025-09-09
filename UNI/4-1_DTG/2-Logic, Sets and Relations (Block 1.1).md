@@ -10,7 +10,7 @@ kig i slides
 
 ## To know symbols
 
-small letters (usually p,q,r) 
+`small letters (usually p,q,r)`
 
 $p:Copengagen \quad is \quad the \quad capital \quad of \quad Denmark$
 $q: 2+2=5$
