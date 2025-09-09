@@ -143,7 +143,8 @@ see slide
 Z is for all integers $\mathbb{Z}$
 R $\mathbb{R}$
 
-Examples
+Examples:
+
 
 ### Existential Quantor
 i can at least find one example where its true
@@ -151,3 +152,11 @@ i can at least find one example where its true
 $\exists$ = exists
 $\exists !$  = Exists exactly one
 
+example:
+
+
+---
+# Sets
+a set is not an array, list or tuple 
+
+a set is an unordered collection of distinct objects, called elements or members. we write $e\in S$ if the element $e$ is in the set S
