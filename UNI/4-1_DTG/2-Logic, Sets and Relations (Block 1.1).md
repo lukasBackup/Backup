@@ -143,17 +143,24 @@ $$
 
 Example
 
-| $p$ | $\lnot p$ | $p \lor \lnot p$ | $p \land p$ |
-| --- | --------- | ---------------- | ----------- |
-|     |           |                  |             |
+|     |           | Tautology        | Contradiction     |
+| --- | --------- | ---------------- | ----------------- |
+| $p$ | $\lnot p$ | $p \lor \lnot p$ | $p \land \lnot p$ |
+| T   | F         | T                | F                 |
+| F   | T         | T                | F                 |
 
 
 # Logical Equivalence
 
 Two propositions $p$ and $q$ are **equivalent** if they always have the same truth values.  
 We denote this by $p \equiv q$
------------------------
+
 *truth table here*
+
+| $p$ | $q$ | $p \rightarrow q$ | $q \rightarrow p$ | $(p\)\land()$ |     |
+| --- | --- | ----------------- | ----------------- | ------------- | --- |
+|     |     |                   |                   |               |     |
+
 
 $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
