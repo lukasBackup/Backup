@@ -14,9 +14,28 @@ We determan propositions with p
 T is true
 F is false
 -|p: $2+2\not=4$ 
-$\implies$
-conjunction = AND
+
+-|p
+Truth table:
 
 
 
-Truth Tables
+### conjunction = AND $\land$
+
+Truth Table:
+
+
+Disjunction = OR $\lor$
+
+Truth Table:
+
+
+Exclusive OR = XOR 
+
+Truth Table:
+
+
+Implication = IF…., Then …  $p\rightarrow q$
+
+Truth table:
+
