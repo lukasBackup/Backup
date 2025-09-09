@@ -54,14 +54,24 @@ Truth Table:
 
 Truth Table:
 
-|     |     |
-| --- | --- |
-|     |     |
+| $p$ | $q$ | $p \oplus q$ |
+| --- | --- | ------------ |
+| T   | T   | F            |
+| T   | F   | T            |
+| F   | T   | T            |
+| F   | F   | F            |
 
 
 ### Implication = IF…., Then …  $p\rightarrow q$ 
 
 Truth table:
+
+| $p$ | $q$ | $p \rightarrow q$ |
+| --- | --- | ----------------- |
+| T   | T   | T                 |
+| T   | F   | F                 |
+| F   | T   | T                 |
+| F   | F   | T                 |
 
 T T T
 T F F
