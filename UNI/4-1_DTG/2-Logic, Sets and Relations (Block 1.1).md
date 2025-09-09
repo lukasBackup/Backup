@@ -28,7 +28,6 @@ $\lnot p$: $2+2\neq 4$ (F)
 
 
 ### Conjunction = AND $p\land q$
-
 Truth Table:
 
 | $p$ | $q$ | $p \land q$ |
@@ -39,7 +38,6 @@ Truth Table:
 | F   | F   | F           |
 
 ### Disjunction = OR $p\lor q$
-
 Truth Table:
 
 | $p$ | $q$ | $p \lor q$ |
@@ -51,7 +49,6 @@ Truth Table:
 
 
 ### Exclusive OR = XOR $p\oplus q$
-
 Truth Table:
 
 | $p$ | $q$ | $p \oplus q$ |
@@ -63,7 +60,6 @@ Truth Table:
 
 
 ### Implication = IF…., Then …  $p\rightarrow q$ 
-
 Truth table:
 
 | $p$ | $q$ | $p \rightarrow q$ |
@@ -72,12 +68,6 @@ Truth table:
 | T   | F   | F                 |
 | F   | T   | T                 |
 | F   | F   | T                 |
-
-T T T
-T F F
-F T T
-F F T
-
 
 ``` C
 if (p) 
@@ -91,19 +81,27 @@ else
 ```
 
 ### BI-Implication $p \leftrightarrow q$
+Truth table:
 
-
-
+| $p$ | $q$ | $p \leftrightarrow q$ |
+| --- | --- | --------------------- |
+| T   | T   | T                     |
+| T   | F   | F                     |
+| F   | T   | F                     |
+| F   | F   | T                     |
 
 ## Precedence
-not 1
-and 2
-or 3
-if 4
-Bi 5
+
+| Operator          | Precedence |
+| ----------------- | ---------- |
+| $\lnot$           | 1          |
+| $\land$           | 2          |
+| $\lor$            | 3          |
+| $\rightarrow$     | 4          |
+| $\leftrightarrow$ | 5          |
 
 $$
-\lnot p \quad \lor \quad q \quad \land \quad \rightarrow \quad s
+\lnot p \quad \lor \quad q \quad \land \quad \rightarrow \quad s,\quad p \rightarrow q \leftrightarrow r \rightarrow s, p \land \lnot q
 $$
 
 
