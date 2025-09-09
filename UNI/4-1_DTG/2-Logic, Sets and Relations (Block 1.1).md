@@ -229,102 +229,65 @@ $$
 - Associativity of $\land$: $(p \land q) \land r \equiv p \land (q \land r)$
 
 # Propositional Functions and Quantifiers
-
 A **propositional function** is a statement depending on a variable (e.g., $P(x)$).
 
 - Universal quantifier ($\forall$): “For all”  
-    Example: $\forall x \in \mathbb{Z}, ; x+0 = x$
-    
+	- Example: $\forall x \in \mathbb{Z}, ; x+0 = x$
 - Existential quantifier ($\exists$): “There exists at least one”  
-    Example: $\exists x \in \mathbb{R}, ; x^2 = 4$
-    
+	- Example: $\exists x \in \mathbb{R}, ; x^2 = 4$
 - Unique existence ($\exists !$): “There exists exactly one”
 
----
-
 # Sets
-
 A **set** is an unordered collection of distinct objects.  
 If $e$ is in $S$, we write $e \in S$.
 
 Examples:
-
 - $B = {0,1}$
-    
 - Empty set: $\varnothing$
-    
 
 A set can also contain other sets.
-
----
 
 ## Some important sets
 
 - $\mathbb{N_0} = {0,1,2,3, \dots}$ (natural numbers incl. 0)
-    
 - $\mathbb{N} = {1,2,3, \dots}$ (natural numbers excl. 0)
-    
 - $\mathbb{Z}$ = integers
-    
 - $\mathbb{R}$ = real numbers
-    
-
----
+- $\mathbb{C}$ = Complex numbers
+- $\mathbb{Q}$ = Rational numbers (fractions)
 
 ## Subsets
 
 - $A \subseteq B$: $A$ is a subset of $B$
-    
 - $A \subsetneq B$: $A$ is a _proper_ subset of $B$
-    
 - $\varnothing \subseteq S$: empty set is subset of every set
-    
 - $S \subseteq S$: every set is subset of itself
-    
-
----
 
 ## Cardinality
-
 The **cardinality** of a set is the number of elements in it.
 
----
 
 # Operations on Sets
-
 - Union: $A \cup B$ (all elements in $A$ or $B$)
-    
 - Intersection: $A \cap B$ (all elements in both $A$ and $B$)
-    
 - Difference: $A \setminus B$ (all elements in $A$ but not $B$)
-    
-
----
 
 ## Set Identities
-
 These behave like logical laws.
 
 Example:
-
 - $A \cup \varnothing = A$
-    
 - $A \cap U = A$ (where $U$ is the universal set)
-    
 - Membership tables can be used to prove equivalences.
 
 
 ## Cardinality of sets
 Count the elements
 
----
 # Operations on sets
 not very different to sets
-
 ## Union of sets
 $A \cup B$
-
-
 ## Intersection of sets
 $A \cap B$
 
@@ -334,5 +297,4 @@ $A \setminus B$
 
 ## Set identities
 Membership tables
-
 1 is in the set 0 its not in the set
