@@ -1,6 +1,6 @@
 [pdf guide For math](https://tug.ctan.org/info/short-math-guide/short-math-guide.pdf)
 [[TemplateLaTeX.tex|LaTeX my Document Template]]
-
+[Wiki list](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 ## Align items / break line
 
 - `\begin{aligned}`

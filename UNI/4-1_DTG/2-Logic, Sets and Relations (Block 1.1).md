@@ -262,10 +262,10 @@ Not all sets can be described by listing the elements (or using . . . ). We then
 
 
 ## intervals Predefined sets 
-- $I_1 = [a,b] = \{x \in\mathbb{R} | a\eq< \}$
-- $I_2 = [a,b] = \{x \in\mathbb{R} \}$
-- $I_3 = [a,b] = \{x \in\mathbb{R} \}$
-- $I_4 = [a,b] = \{x \in\mathbb{R} \}$
+- $I_1 = [a,b] = \{x \in\mathbb{R} | a\leq x \leq b\}$                 $a\in I_n$    $b\in I_n$
+- $I_2 = [a,b] = \{x \in\mathbb{R} | a\leq x < b \}$
+- $I_3 = [a,b] = \{x \in\mathbb{R} | a < x \leq b \}$
+- $I_4 = [a,b] = \{x \in\mathbb{R} | < \}$
 ## Subsets
 
 - $A \subseteq B$: $A$ is a subset of $B$
