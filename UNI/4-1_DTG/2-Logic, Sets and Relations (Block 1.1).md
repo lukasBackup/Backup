@@ -167,7 +167,7 @@ truth table:
 $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
 $$
-## **De Morgans laws**
+# **De Morgans laws**
 De Morgans laws are some useful equivalences that can be used to simplify propositions
 
 Turns an AND into an OR or an OR into an AND
@@ -188,7 +188,7 @@ Truth table:
 | F   | T   | T          | F                 | T         | F         | F                       |
 | F   | F   | F          | T                 | T         | T         | T                       |
 
-## Conditional Disjunction equivalence
+# Conditional Disjunction equivalence
 See slides
 
 Truth table
@@ -202,7 +202,7 @@ Truth table
 
 
 
-## A Distributive Law
+# A Distributive Law
 $$
 p \lor (q \land r) \equiv (p\lor q) \land (p\lor r)
 
@@ -217,81 +217,101 @@ Proving this with this table:
 | T   | F   | F   |            |                     |           |           |                              |
 | F   | T   | T   |            |                     |           |           |                              |
 | F   | T   | F   |            |                     |           |           |                              |
+| F   | F   | T   |            |                     |           |           |                              |
+| F   | F   | F   |            |                     |           |           |                              |
 
 $$
 p \land (q \lor r) \equiv (p \land q) \lor (p \land r)
 $$
+# Other Equivalences
+- Double negation: $\lnot(\lnot p) \equiv p$
+- Associativity of $\lor$: $(p \lor q) \lor r \equiv p \lor (q \lor r)$
+- Associativity of $\land$: $(p \land q) \land r \equiv p \land (q \land r)$
 
-## Other Equivalences
-Double negation: $\lnot (\lnot p) \equiv p$
-Associativity of disjunction:
-associativity of Conjunction: 
+# Propositional Functions and Quantifiers
 
-# Propositional Functions
-see slides
+A **propositional function** is a statement depending on a variable (e.g., $P(x)$).
 
-## Universal quantor
+- Universal quantifier ($\forall$): “For all”  
+    Example: $\forall x \in \mathbb{Z}, ; x+0 = x$
+    
+- Existential quantifier ($\exists$): “There exists at least one”  
+    Example: $\exists x \in \mathbb{R}, ; x^2 = 4$
+    
+- Unique existence ($\exists !$): “There exists exactly one”
 
-upside a means FORALL
-$\forall$ 
+---
 
-see slide
+# Sets
 
-
-Z is for all integers $\mathbb{Z}$
-R $\mathbb{R}$
+A **set** is an unordered collection of distinct objects.  
+If $e$ is in $S$, we write $e \in S$.
 
 Examples:
 
+- $B = {0,1}$
+    
+- Empty set: $\varnothing$
+    
 
-### Existential Quantor
-i can at least find one example where its true
-
-$\exists$ = exists
-$\exists !$  = Exists exactly one
-
-example:
-
+A set can also contain other sets.
 
 ---
-# Sets
-a set is not an array, list or tuple 
-
-a set is an unordered collection of distinct objects, called elements or members. we write $e\in S$ if the element $e$ is in the set S
-
-We usually denote a set by listing its elements
-$B = \{0,1\}()$
-
-The empty set is the set that contains no elements
-
-A set can contain other sets
 
 ## Some important sets
-$\mathbb{N_0} = \{0,1,2,3 ...\}$
-$\mathbb{N} = \{1,2,3 ...\}$
 
+- $\mathbb{N_0} = {0,1,2,3, \dots}$ (natural numbers incl. 0)
+    
+- $\mathbb{N} = {1,2,3, \dots}$ (natural numbers excl. 0)
+    
+- $\mathbb{Z}$ = integers
+    
+- $\mathbb{R}$ = real numbers
+    
 
-## Set builder notation
-such that is shown by $|$
+---
 
+## Subsets
 
-## intervals
-Predefined sets
-- $I_1 = [a,b] = \{x \in\mathbb{R} \}$
+- $A \subseteq B$: $A$ is a subset of $B$
+    
+- $A \subsetneq B$: $A$ is a _proper_ subset of $B$
+    
+- $\varnothing \subseteq S$: empty set is subset of every set
+    
+- $S \subseteq S$: every set is subset of itself
+    
 
-## Subset
-A is inside B
+---
 
-$A \subseteq B$
+## Cardinality
 
-not a subset
-$A \subsetneq B$
+The **cardinality** of a set is the number of elements in it.
 
-smallest possible subset
-$\varnothing \subseteq S$
-biggest possible subset
-$S \subseteq S$
+---
 
+# Operations on Sets
+
+- Union: $A \cup B$ (all elements in $A$ or $B$)
+    
+- Intersection: $A \cap B$ (all elements in both $A$ and $B$)
+    
+- Difference: $A \setminus B$ (all elements in $A$ but not $B$)
+    
+
+---
+
+## Set Identities
+
+These behave like logical laws.
+
+Example:
+
+- $A \cup \varnothing = A$
+    
+- $A \cap U = A$ (where $U$ is the universal set)
+    
+- Membership tables can be used to prove equivalences.
 
 
 ## Cardinality of sets
