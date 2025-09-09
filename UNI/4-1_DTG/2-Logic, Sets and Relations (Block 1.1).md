@@ -100,15 +100,9 @@ Truth table:
 | $\rightarrow$     | 4          |
 | $\leftrightarrow$ | 5          |
 
-\Bigr(\frac{1}{4}\Bigr)
-(\frac{1}{4})
-
 $$
-\left\Bigr(\Bigr((\lnot p)  \lor (q \land r)\Bigr)  \rightarrow  s\Bigr),\quad (p \rightarrow  q)  \leftrightarrow  (r \rightarrow  s), \quad \Bigr((p \land  \lnot  q)  \lor r\Bigr)  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
-$$
-
-
-$$
+\biggl(\Bigl((\lnot p)  \lor (q \land r)\Bigr)  \rightarrow  s\biggr),\quad (p \rightarrow  q)  \leftrightarrow  (r \rightarrow  s), \quad \Bigr((p \land  \lnot  q)  \lor r\Bigr)  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
+$$$$
 \lnot p  \lor q \land r \rightarrow  s,\quad p \rightarrow  q  \leftrightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
 $$
 

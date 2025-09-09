@@ -48,12 +48,14 @@ $$
 
 ---
 ## Bigger Brackets
+https://www.overleaf.com/learn/latex/Brackets_and_Parentheses
 
-`\Bigr`
+`\bigl` , `\Bigl` , `\biggl` , `\Biggl`
+`\Bigr` , `\Bigr` , `\biggr` , `\Biggr`
 
 Sometimes you would like you brackets to fit your math equation.
 ``` EXAMPLE
-\Bigr(\frac{1}{4}\Bigr)
+\Bigl(\frac{1}{4}\Bigr)
 (\frac{1}{4})
 ```
 $$
