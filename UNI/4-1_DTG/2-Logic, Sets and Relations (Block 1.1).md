@@ -115,22 +115,38 @@ Sometimes different expressions evaluate to the same result.
 Example:  
 $(p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q$
 
+Truth table:
+
 
 # With Bits (bit operations)
 
 Logical operators can also be applied to bits.
+
+truth table:
+
+| $p$ | $q$ | $p \lor q$ | $p \land q$ | $p \oplus q$ |
+| --- | --- | ---------- | ----------- | ------------ |
+| 1   | 1   | 1          | 1           | 0            |
+| 1   | 0   | 1          | 0           | 1            |
+| 0   | 1   | 1          | 0           | 1            |
+| 0   | 0   | 0          | 0           | 0            |
+
 XOR example:
 
 $$
 01100 \oplus 00111 = 01011
 $$
-
 # Tautology and Contradiction
 
 - A compound proposition that is **always true** = _tautology_.
 - A compound proposition that is **always false** = _contradiction_.
 
 Example
+
+| $p$ | $\lnot p$ | $p \lor \lnot p$ | $p \land p$ |
+| --- | --------- | ---------------- | ----------- |
+|     |           |                  |             |
+
 
 # Logical Equivalence
 
