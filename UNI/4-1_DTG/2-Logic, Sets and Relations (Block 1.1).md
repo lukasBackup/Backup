@@ -107,7 +107,7 @@ Example
 ## Logical equivalence
 if two compound propositions p and q have the same truth values for all possible cases, we call these propositions equivalent. We denote this by $p \equiv q$
 
-truth table here
+*truth table here*
 
 
 $$
