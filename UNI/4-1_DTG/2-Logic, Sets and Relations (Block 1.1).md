@@ -124,16 +124,18 @@ $$
 $$
 
 # Tautology and Contradiction
+
 - A compound proposition that is **always true** = _tautology_.
 - A compound proposition that is **always false** = _contradiction_.
 
 Example
 
-## Logical equivalence
-if two compound propositions p and q have the same truth values for all possible cases, we call these propositions equivalent. We denote this by $p \equiv q$
+# Logical Equivalence
+
+Two propositions $p$ and $q$ are **equivalent** if they always have the same truth values.  
+We denote this by $p \equiv q$
 
 *truth table here*
-
 
 $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
