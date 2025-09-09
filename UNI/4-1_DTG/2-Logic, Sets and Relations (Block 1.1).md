@@ -160,3 +160,19 @@ example:
 a set is not an array, list or tuple 
 
 a set is an unordered collection of distinct objects, called elements or members. we write $e\in S$ if the element $e$ is in the set S
+
+We usually denote a set by listing its elements
+$B = \{0,1\}()$
+
+The empty set is the set that contains no elements
+
+A set can contain other sets
+
+## Some important sets
+$\mathbb{N_0} = \{0,1,2,3 ...\}$
+$\mathbb{N} = \{1,2,3 ...\}$
+
+
+## Set builder notation
+such that = $|$
+
