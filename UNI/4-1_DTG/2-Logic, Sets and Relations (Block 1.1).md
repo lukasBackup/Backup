@@ -15,27 +15,43 @@ T is true
 F is false
 -|p: $2+2\not=4$ 
 
+
+### NOT $\lnot p$
+
+
 -|p
 Truth table:
 
 
 
-### conjunction = AND $\land$
+### Conjunction = AND $p\land q$
 
 Truth Table:
 
 
-Disjunction = OR $\lor$
+### Disjunction = OR $p\lor q$
 
 Truth Table:
 
 
-Exclusive OR = XOR 
+### Exclusive OR = XOR 
 
 Truth Table:
 
 
-Implication = IF…., Then …  $p\rightarrow q$
+### Implication = IF…., Then …  $p\rightarrow q$ 
 
 Truth table:
 
+T T T
+T F F
+F T T
+F F T
+
+
+### BI-Implication $p \leftrightarrow q$
+
+
+
+
+Precedence
