@@ -3,12 +3,20 @@ title: Introduction
 tags:
   - DTG
   - Math
-Made: 20-02-2025
+Made: 09-09-2025
 Book:
 Teacher:
 ---
 ---
+# Datalogiens Teoretiske Grundlag
+4 blocks
+- workshops
 
+## what we go though
+- Logic, sets and relations
+- functions and complexity
+- induction and recursion
+- proof, number theory and combinatorics
 
 
 
