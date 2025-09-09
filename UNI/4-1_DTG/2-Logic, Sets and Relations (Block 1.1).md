@@ -104,7 +104,7 @@ Truth table:
 (\frac{1}{4})
 
 $$
-(\lnot p)  \lor (q \land r)  \rightarrow  s,\quad p \rightarrow  q  \leftr\letightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
+\left\Bigr(\Bigr((\lnot p)  \lor (q \land r)\Bigr)  \rightarrow  s\Bigr),\quad (p \rightarrow  q)  \leftrightarrow  (r \rightarrow  s), \quad \Bigr((p \land  \lnot  q)  \lor r\Bigr)  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
 $$
 
 
