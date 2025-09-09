@@ -217,4 +217,4 @@ $A \ B$
 ## Set identities
 Membership tables
 
-1 is in 
+1 is in the set 0 its not in the set
