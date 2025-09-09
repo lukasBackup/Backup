@@ -18,20 +18,33 @@ Negation flips the truth value.
 
 Truth Table:
 
-
-$\lnot p$
-Truth table:
-
+| $p$ | $\lnot p$ |
+| --- | --------- |
+| T   | F         |
+| F   | T         |
+Example:  
+$p$: $2+2=4$ (T)  
+$\lnot p$: $2+2\neq 4$ (F)
 
 
 ### Conjunction = AND $p\land q$
 
 Truth Table:
 
+| $p$ | $q$ | $p \land q$ |
+| --- | --- | ----------- |
+| T   | T   | T           |
+| T   | F   | F           |
+| F   | T   | F           |
+| F   | F   | F           |
 
 ### Disjunction = OR $p\lor q$
 
 Truth Table:
+
+| $p$ | $q$ | $p $ |
+| --- | --- | ---- |
+|     |     |      |
 
 
 ### Exclusive OR = XOR $p\oplus q$
