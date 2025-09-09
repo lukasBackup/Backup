@@ -131,3 +131,16 @@ associativity of Conjunction:
 
 # Propositional Functions
 see slides
+
+## Universal quantor
+
+upside a means FORALL
+$\forall$ 
+
+see slide
+
+
+$$
+
+$$
+Z is for all integers
