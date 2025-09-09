@@ -34,7 +34,7 @@ Truth Table:
 Truth Table:
 
 
-### Exclusive OR = XOR 
+### Exclusive OR = XOR $p\oplus q$
 
 Truth Table:
 
@@ -68,3 +68,12 @@ $$
 
 
 ## Compund Proposition Truth table
+Kig slide
+
+We found a really complicated way to say q here
+its not q but it have the same value. so not the same but same answer
+
+
+## with bits (bit operations)
+here they are 1 if they are different and 0 if they are the same
+
