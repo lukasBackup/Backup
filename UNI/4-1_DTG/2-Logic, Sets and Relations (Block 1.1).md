@@ -168,14 +168,23 @@ $$
 (p \rightarrow q) \land (q \rightarrow p) \equiv p \leftrightarrow q 
 $$
 ## **De Morgans laws**
-De Morgans laws are some usefil equivalences that can be used to simplify propositions
+De Morgans laws are some useful equivalences that can be used to simplify propositions
 
 Turns an AND into an OR or an OR into an AND
 
 It looks like this:
 $$
-\lnot(q \lor p) \equiv \lnot (p \land \lnot q) , \lnot(q \land p) \equiv \lnot (p \lor \lnot q)
+\begin{array}{l}
+\lnot(q \lor p) \equiv \lnot (p \land \lnot q) \\
+\lnot(q \land p) \equiv \lnot (p \lor \lnot q)
+\end{array}
 $$
+Truth table:
+
+| $p$ | $q$ | $p \lor q$ | $\lnot(q \lor p)$ | $\lnot p$ | $\lnot q$ | $\lnot p \land \lnot q$ |
+| --- | --- | ---------- | ----------------- | --------- | --------- | ----------------------- |
+| T   | T   | T          | F                 | F         | F         | F                       |
+| T   | F   | T          | F                 | F         | T         | F                       |
 
 ## Conditional Disjunction equivalence
 See slides
