@@ -1,39 +1,22 @@
 # Propositions
 
-a Propositions is a situation where you can say one is true and one is false
-$2+2=4$ False
-$2+2=5$ True
+A **proposition** is a statement that can be either **true (T)** or **false (F)**, but not both.
+Examples:
+- $2+2=4$ → **True**
+- $2+2=5$ → **False**
 
-Why we need this:
-Example 
-kig i slides
+We use small letters (usually $p, q, r$) to denote propositions.
 
-## To know symbols
-
-`small letters (usually p,q,r)`
-
-$p:Copengagen \quad is \quad the \quad capital \quad of \quad Denmark$
-$q: 2+2=5$
-
-Examples is 
-$T$ for `True`
-$F$ for `False`
-
-to denote propositions, e.g. p:"Copenhagen is the capital of denmark q:"2 + 2 = 5” We will use T (true) and F (False) for the truth values a proposition can have.
+Examples:
+- $p$: "Copenhagen is the capital of Denmark" (T)
+- $q$: "2+2=5" (F)
 
 
 
+## Negation (NOT) $\lnot p$
+Negation flips the truth value.
 
-{p,q,r} 
-
--|p = not p
-We determan propositions with p
-T is true
-F is false
--|p: $2+2\not=4$ 
-
-
-### NOT $\lnot p$
+Truth Table:
 
 
 $\lnot p$
