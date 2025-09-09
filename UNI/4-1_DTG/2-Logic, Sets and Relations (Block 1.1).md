@@ -262,10 +262,13 @@ Not all sets can be described by listing the elements (or using . . . ). We then
 
 
 ## intervals Predefined sets 
-- $I_1 = [a,b] = \{x \in\mathbb{R} | a\leq x \leq b\}$                 $a\in I_n$    $b\in I_n$
-- $I_2 = [a,b] = \{x \in\mathbb{R} | a\leq x < b \}$
-- $I_3 = [a,b] = \{x \in\mathbb{R} | a < x \leq b \}$
-- $I_4 = [a,b] = \{x \in\mathbb{R} | < \}$
+Assume $a, b \in\mathbb{R}$ and $a \leq$ then the following are non-empty sets
+
+- $I_1 = [a,b] = \{x \in\mathbb{R} | a\leq x \leq b\}$                 $a\in I_1$    $b\in I_1$
+- $I_2 = [a,b] = \{x \in\mathbb{R} | a\leq x < b \}$                 $a \in I_2$    $b\not\in I_2$
+- $I_3 = [a,b] = \{x \in\mathbb{R} | a < x \leq b \}$                 $a\not\in I_3$    $b \in I_3$
+- $I_4 = [a,b] = \{x \in\mathbb{R} | a < x < b \}$                 $a\not\in I_4$    $b\not\in I_4$
+If a > b then these intervals are all the empty set.
 ## Subsets
 
 - $A \subseteq B$: $A$ is a subset of $B$
