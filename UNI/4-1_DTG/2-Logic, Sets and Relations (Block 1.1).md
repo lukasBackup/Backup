@@ -204,4 +204,17 @@ Count the elements
 not very different to sets
 
 ## Union of sets
-$a \union B$
+$A \cup B$
+
+
+## Intersection of sets
+$A \cap B$
+
+## difference of sets
+
+$A \ B$
+
+## Set identities
+Membership tables
+
+1 is in 
