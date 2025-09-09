@@ -100,8 +100,16 @@ Truth table:
 | $\rightarrow$     | 4          |
 | $\leftrightarrow$ | 5          |
 
+\Bigr(\frac{1}{4}\Bigr)
+(\frac{1}{4})
+
 $$
-\lnot p  \lor q \land  \rightarrow  s,\quad p \rightarrow  q  \leftrightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
+(\lnot p)  \lor (q \land r)  \rightarrow  s,\quad p \rightarrow  q  \leftr\letightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
+$$
+
+
+$$
+\lnot p  \lor q \land r \rightarrow  s,\quad p \rightarrow  q  \leftrightarrow  r \rightarrow  s, \quad p \land  \lnot  q  \lor r  \rightarrow  s, \quad p  \rightarrow q \rightarrow r
 $$
 
 
@@ -134,7 +142,7 @@ Example
 
 Two propositions $p$ and $q$ are **equivalent** if they always have the same truth values.  
 We denote this by $p \equiv q$
-
+-----------------------
 *truth table here*
 
 $$
