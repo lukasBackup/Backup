@@ -276,7 +276,6 @@ Assume $a, b \in\mathbb{R}$ and $a \leq$ then the following are non-empty sets
 - $I_4 = [a,b] = \{x \in\mathbb{R} | a < x < b \}$                 $a\not\in I_4$    $b\not\in I_4$
 If a > b then these intervals are all the empty set.
 ## Subsets
-
 - $A \subseteq B$: $A$ is a subset of $B$
 - $A \subsetneq B$: $A$ is a _proper_ subset of $B$
 - $\varnothing \subseteq S$: empty set is subset of every set
