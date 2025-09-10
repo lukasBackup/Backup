@@ -12,7 +12,6 @@ Examples:
 - $q$: "2+2=5" (F)
 
 
-
 ## Negation (NOT) $\lnot p$
 Negation flips the truth value.
 
