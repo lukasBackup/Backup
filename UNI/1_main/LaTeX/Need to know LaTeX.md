@@ -26,7 +26,7 @@ $$
 \end{aligned}
 $$
 Sometimes we dont want the text to stay centered there is a fix for that we can use 
-`array` list insed
+`array` list instead
 - `begin{array}{l}`
 
 ``` EXAMPLE
