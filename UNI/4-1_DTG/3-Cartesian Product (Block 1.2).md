@@ -2,6 +2,7 @@
 $(a, b)$ is a set
 
 Like we see in graphing with 
+
 This is how we will describe a set instead of a point
 $(1,2) = \{\{1\},\{1,2\}\}$ 
 $(2,1) = \{\{2\},\{2,1\}\}$
