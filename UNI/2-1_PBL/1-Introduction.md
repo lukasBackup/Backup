@@ -34,7 +34,7 @@ Complex problems
 # PBL oprindelse
 Giv studerende en case
 kommer fra McMasters i Canada 1969
-kom til aalborg og roskilde i 1972 og 74
+kom til Aalborg og Roskilde i 1972 og 74
 mere gruppe arbejde og færre forlæsning
 De fleste UNI har PBL på en eller anden måde problem orienteret
 
