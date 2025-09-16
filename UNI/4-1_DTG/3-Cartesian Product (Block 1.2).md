@@ -24,4 +24,6 @@ $X = \{0,1,2\}$ and $Y=\{0,1\}$
 $X \times Y$ would in this senario look like this:
 $x \times y = \{(0,0),(0,1),(1,0),(1,1),(2,0),(2,1)\}$
 if we say $Y \times X$ instead it would get reversed
-$Y \times X = \{(0,0),(1,0),(0,1),(1,1),(2,0),(2,1)\}$
+$Y \times X = \{##\}$
+
+## Find the size of cartesian product
