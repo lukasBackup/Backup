@@ -4,7 +4,19 @@ $(a, b)$ is a set
 Like we see in graphing with 
 
 This is how we will describe a set instead of a point
-$(a,b) = \Bigl\{\{a\},\{a,b\}\Bigr\}$
-$(1,2) = \{\{1\},\{1,2\}\Bigr\}$ 
-$(2,1) = \{\{2\},\{2,1\}\Bigr\}$
-$(-2,0) = \{\{-2\},\{-2,0\}\Bigr\}$
+$(a,b) = \Bigl\{\{a\},\{a,b\}\Bigr\}$                 $\leftarrow$ This is how you define a set
+$(1,2) = \Bigl\{\{1\},\{1,2\}\Bigr\}$ 
+$(2,1) = \Bigl\{\{2\},\{2,1\}\Bigr\}$
+$(-2,0) = \Bigr\{\{-2\},\{-2,0\}\Bigr\}$
+
+
+<Graph here]
+
+
+## Example
+
+$A \times B$ is the set
+First element comes from $x$ second set comes from $y$
+With this idea we can make alot for sets
+
+If we like say that 
