@@ -19,4 +19,9 @@ $A \times B$ is the set
 First element comes from $x$ second set comes from $y$
 With this idea we can make alot for sets
 
-If we like say that 
+If we like say that:
+$X = \{0,1,2\}$ and $Y=\{0,1\}$
+$X \times Y$ would in this senario look like this:
+$x \times y = \{(0,0),(0,1),(1,0),(1,1),(2,0),(2,1)\}$
+if we say $Y \times X$ instead it would get reversed
+$Y \times X = \{(0,0),(1,0),(0,1),(1,1),(2,0),(2,1)\}$
