@@ -104,3 +104,31 @@ exit(-1)    // kan indikere at programmet terminerer med en fejl
 ```
 man kan bruge exit_failure men det er 
 
+
+# det betingede udtryk
+minder om if else
+logicalexpression ? expression1 : expression2
+
+først bergenes logicalexpression
+hvis værdien er sand beregnes expression1 ellers bregnes expression2
+
+det er ikke helt det samme som if else
+`if else` = kommandoer (statement)
+`? :` udtryk (expressions) 
+
+`if else` gør det mere læsbart mens `? :` gør teksten kortere
+
+example
+``` c
+int main(void) { 
+	int x; 
+	scanf("%d", &x); 
+	(x < 0) ? printf("negative"): 
+		((x == 0) ? printf("neutral") : printf("positive")); 
+	return 0; 
+}
+```
+samme kode
+``` c
+
+```
