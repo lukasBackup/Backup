@@ -105,7 +105,7 @@ exit(-1)    // kan indikere at programmet terminerer med en fejl
 man kan bruge exit_failure men det er 
 
 
-# det betingede udtryk
+# Det betingede udtryk
 minder om if else
 logicalexpression ? expression1 : expression2
 
