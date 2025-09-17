@@ -107,7 +107,7 @@ man kan bruge exit_failure men det er
 
 # Det betingede udtryk
 minder om if else
-logicalexpression ? expression1 : expression2
+`logicalexpression ? expression1 : expression2`
 
 først bergenes logicalexpression
 hvis værdien er sand beregnes expression1 ellers bregnes expression2
