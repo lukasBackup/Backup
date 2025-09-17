@@ -107,6 +107,9 @@ man kan bruge exit_failure men det er
 
 # Det betingede udtryk
 minder om if else
+
+conditional operators
+
 `logicalexpression ? expression1 : expression2`
 
 først bergenes logicalexpression
