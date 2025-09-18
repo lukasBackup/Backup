@@ -58,7 +58,7 @@ $$
 
 # Composite of relations
 it can be compared a little to functions going to each other
-$A \rightarrow B \rightarrow C  \quad\quad g f(x)$
+$A \rightarrow B \rightarrow C  \quad\quad g \circ f(x)$
 
 ## Boolean Product of Matrices
 the first matrix must have as many columns and rows as the other one but do not have to be the same size
@@ -94,7 +94,7 @@ $$
 
 The 2 tells us there is 2 different ways to get there. i am not interrested in how many ways there are from a to c but is there a way to get from a to c
 $$
-M * N =
+M \cdot N =
 \begin{bmatrix}  
 1 & 2 & 1\\  
 0 & 1 & 1  
