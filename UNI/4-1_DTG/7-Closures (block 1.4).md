@@ -8,8 +8,8 @@
 
 
 
-# Reflexive Colosure
-the reflexive closure of a relation R on A is agiven by adding all elements $(a, a)$ for $a \in A$
+# Reflexive Closure
+the reflexive closure of a relation R on A is given by adding all elements $(a, a)$ for $a \in A$
 Let $\Delta = \{(a,a) : a \in A \}$
 DELTA for diagonal
 
