@@ -37,7 +37,17 @@ just flip it around the diagonal
 
 # Transitive Closure
 i need to be able to go directly from a to c when i have: 
-`*` is usually the meaning of transitive
+`*` is usually the meaning of transitive closure
 by adding the first generation of arrows i have the second generation of arrows to add 
 
 ## Examples:
+with drawing
+
+### Graph example
+We have to shortcut it 
+Shortcut any length path
+
+### Graph example 2
+check where i can go at first and add missing links that makes the route you already can go faster
+
+# Power og relations
