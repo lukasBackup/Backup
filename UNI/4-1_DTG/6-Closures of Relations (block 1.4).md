@@ -40,4 +40,15 @@ Not from a set A to a set B
 ## Example
 here
 
-# 
+# Operations on relations
+
+
+entrie wise
+$M_{\mathbb{R} \ \cup \ \mathbb{S}} = M_\mathbb{R} \lor M_\mathbb{S}$
+
+## Example
+
+
+
+
+# Composite of relations
