@@ -429,9 +429,10 @@ $$
 $$
 ## Logical operators math
 
-| Term | Symbol | LaTeX |
-| ---- | ------ | ----- |
-|      |        |       |
+| Term | Symbol  | LaTeX |
+| ---- | ------- | ----- |
+|      | $\lnot$ | \lnot |
+|      | $\$     |       |
 
 
 
