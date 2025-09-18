@@ -101,5 +101,13 @@ M * N =
 \end{bmatrix}
 $$
 $$
-M 
+M \odot N =
+\begin{bmatrix}  
+1 & 1 & 1\\  
+0 & 1 & 1  
+\end{bmatrix}
 $$
+# Representation of composites
+
+
+## Example
