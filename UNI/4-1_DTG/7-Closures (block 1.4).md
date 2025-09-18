@@ -50,4 +50,10 @@ Shortcut any length path
 ### Graph example 2
 check where i can go at first and add missing links that makes the route you already can go faster
 
-# Power og relations
+## Power og relations
+
+### Example
+the ones tells us where there is a path
+
+## transitive closure and powers
+we draw when finding trans closure machines calculates.
