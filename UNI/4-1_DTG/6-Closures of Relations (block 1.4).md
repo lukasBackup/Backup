@@ -73,5 +73,33 @@ The boolean product
 
 Example + trick
 $$
+m =
+\begin{bmatrix}  
+1 & 1\\  
+0 & 1   
+\end{bmatrix}
+, n =
+\begin{bmatrix}  
+1 & 1 & 0\\  
+0 & 1 & 1  
+\end{bmatrix}
+$$
 
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.18 - 8.52am.writing"
+}
+```
+
+The 2 tells us there is 2 different ways to get there. i am not interrested in how many ways there are from a to c but is there a way to get from a to c
+$$
+M * N =
+\begin{bmatrix}  
+1 & 2 & 1\\  
+0 & 1 & 1  
+\end{bmatrix}
+$$
+$$
+M 
 $$
