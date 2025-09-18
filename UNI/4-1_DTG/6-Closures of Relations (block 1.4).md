@@ -64,3 +64,14 @@ $A \rightarrow B \rightarrow C  \quad\quad g f(x)$
 the first matrix must have as many columns and rows as the other one but do not have to be the same size
 
 Given an $r \times s$ matroces 
+
+$$
+P_{ij} := \sum{s}{k=1} m_{ik} * n_{kj} = m_{i1}*n_{1j} + m_{i2}*n_{2j} + ... + m_{is}*n_{sj}
+$$
+
+The boolean product 
+
+Example + trick
+$$
+
+$$
