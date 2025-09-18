@@ -429,17 +429,33 @@ $$
 $$
 ## Logical operators math
 
-| Term | Symbol            | LaTeX           |
-| ---- | ----------------- | --------------- |
-|      | $\lnot$           | \lnot           |
-|      | $\land$           | \land           |
-|      | $\lor$            | \lor            |
-|      | $\oplus$          | \oplus          |
-|      | $\rightarrow$     | \rightarrow     |
-|      | $\leftrightarrow$ | \leftrightarrow |
-|      | $\circ$           | \circ           |
-|      | $\odot$           | \odot           |
-### 
+| Term                       | Symbol            | LaTeX           |
+| -------------------------- | ----------------- | --------------- |
+|                            | $\lnot$           | \lnot           |
+|                            | $\land$           | \land           |
+|                            | $\lor$            | \lor            |
+| Logical XOR (exclusive or) | $\oplus$          | \oplus          |
+|                            | $\rightarrow$     | \rightarrow     |
+|                            | $\leftrightarrow$ | \leftrightarrow |
+|                            | $\circ$           | \circ           |
+|                            | $\odot$           | \odot           |
+|                            | $\emptyset$       | \emptyset       |
+|                            | $\empty$          |                 |
+|                            |                   |                 |
+### Unions
+
+| Term                 | Symbol | LaTeX |
+| -------------------- | ------ | ----- |
+| Union of sets        | $\cup$ | \cup  |
+| Intersection of sets | $\cap$ | \cap  |
+
+### Sets
+
+| Term | Symbol    | LaTeX   |
+| ---- | --------- | ------- |
+|      | $\subset$ | \subset |
+|      |           |         |
+
 
 
 

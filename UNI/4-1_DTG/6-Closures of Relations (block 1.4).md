@@ -92,7 +92,7 @@ $$
 }
 ```
 
-The 2 tells us there is 2 different ways to get there. i am not interrested in how many ways there are from a to c but is there a way to get from a to c
+The 2 tells us there is 2 different ways to get there. i am not interested in how many ways there are from a to c but is there a way to get from a to c
 $$
 M \cdot N =
 \begin{bmatrix}  
