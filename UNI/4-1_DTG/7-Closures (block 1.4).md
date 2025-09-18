@@ -57,3 +57,5 @@ the ones tells us where there is a path
 
 ## transitive closure and powers
 we draw when finding trans closure machines calculates.
+
+## Transitive closure matrices
