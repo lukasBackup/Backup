@@ -440,7 +440,7 @@ $$
 |                            | $\circ$           | \circ           |
 |                            | $\odot$           | \odot           |
 |                            | $\emptyset$       | \emptyset       |
-|                            | $\empty$          |                 |
+|                            | $\varnothing$     | \varnothing     |
 |                            |                   |                 |
 ### Unions
 
@@ -451,10 +451,10 @@ $$
 
 ### Sets
 
-| Term | Symbol    | LaTeX   |
-| ---- | --------- | ------- |
-|      | $\subset$ | \subset |
-|      |           |         |
+| Term | Symbol      | LaTeX   |
+| ---- | ----------- | ------- |
+|      | $\subset$   | \subset |
+|      | $\subseteq$ |         |
 
 
 
