@@ -15,11 +15,29 @@ we can represent a relation R by a matrix $M_R$ , whose entries are either 0 or 
 here
 
 ## Matrix reflexive
-a relation on A is reflexive if $()$
+a relation on A is reflexive if $(a,a) \in \mathbb{R}$ for all $a \in A$
+a relation
+if all 1 on the diagonal line
+### Example
+
+## Matrix symmetric
+ignore the diagonal line
+
+### Example
+
+## matrix anti-symmetric
+ignore the diagonal line
+there just need to be a 1 and a 0 on each side
+
+A relation R is antisymmetric if for all
+$a \neq b, (a,b) \in \mathbb{R} \rightarrow (b,a) \in \mathbb{R}$
+A relation R is anti-symeetric if at most one of the two entries 
+### Example
+
 # Comparision with graph representation
 Note that graphs are only used to represent relations on a set A. 
 Not from a set A to a set B
 ## Example
 here
 
-
+# 
