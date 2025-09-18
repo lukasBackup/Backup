@@ -21,19 +21,23 @@ DELTA for diagonal
 
 
 # Symmetric closure 
-- The symmetric colsure of R is given by adding all elements $(a,b)$ to R, if $(a,b) \in \mathbb{R}$
+- The symmetric closure of R is given by adding all elements $(a,b)$ to R, if $(a,b) \in \mathbb{R}$
 - Define a new relation $\mathbb{R}^{-1} :=$
 
 ## Example
 
-## Symmetric colsure graphs
+## Symmetric closure graphs
 everywhere i go i also need to be able to go back
 
 
-## Symmetric colsure matrices
+## Symmetric closure matrices
 just flip it around the diagonal
 
 
 
 # Transitive Closure
 i need to be able to go directly from a to c when i have: 
+`*` is usually the meaning of transitive
+by adding the first generation of arrows i have the second generation of arrows to add 
+
+## Examples:
