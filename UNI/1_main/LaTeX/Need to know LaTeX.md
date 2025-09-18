@@ -427,7 +427,11 @@ $$
 \cos x
 \end{array}
 $$
-## 
+## Logical operators math
+
+| Term | Symbol | LaTeX |
+| ---- | ------ | ----- |
+|      |        |       |
 
 
 
