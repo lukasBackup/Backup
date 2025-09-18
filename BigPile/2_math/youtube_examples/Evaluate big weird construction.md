@@ -15,6 +15,8 @@ Author: AndyMath
 \end{array}
 }
 $$
+
+
 Lets break this one up in parts
 # part 1. [[Power tower|powertower]]
 $$

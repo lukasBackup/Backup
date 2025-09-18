@@ -34,7 +34,7 @@ $a \neq b, (a,b) \in \mathbb{R} \rightarrow (b,a) \in \mathbb{R}$
 A relation R is anti-symeetric if at most one of the two entries 
 ### Example
 
-# Comparision with graph representation
+# Comparaison with graph representation
 Note that graphs are only used to represent relations on a set A. 
 Not from a set A to a set B
 ## Example

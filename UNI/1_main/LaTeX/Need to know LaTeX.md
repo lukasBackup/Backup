@@ -429,10 +429,16 @@ $$
 $$
 ## Logical operators math
 
-| Term | Symbol  | LaTeX |
-| ---- | ------- | ----- |
-|      | $\lnot$ | \lnot |
-|      | $\$     |       |
+| Term | Symbol            | LaTeX           |
+| ---- | ----------------- | --------------- |
+|      | $\lnot$           | \lnot           |
+|      | $\land$           | \land           |
+|      | $\lor$            | \lor            |
+|      | $\oplus$          | \oplus          |
+|      | $\rightarrow$     | \rightarrow     |
+|      | $\leftrightarrow$ | \leftrightarrow |
+|      | $\circ$           | \circ           |
+|      | $\odot$           | \odot           |
 
 
 
