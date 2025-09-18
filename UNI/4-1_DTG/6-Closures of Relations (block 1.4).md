@@ -47,8 +47,20 @@ entrie wise
 $M_{\mathbb{R} \ \cup \ \mathbb{S}} = M_\mathbb{R} \lor M_\mathbb{S}$
 
 ## Example
-
+$$
+\begin{bmatrix}  
+1 & 2 & 3\\  
+a & b & c  
+\end{bmatrix}
+$$
 
 
 
 # Composite of relations
+it can be compared a little to functions going to each other
+$A \rightarrow B \rightarrow C  \quad\quad g f(x)$
+
+## Boolean Product of Matrices
+the first matrix must have as many columns and rows as the other one but do not have to be the same size
+
+Given an $r \times s$ matroces 
