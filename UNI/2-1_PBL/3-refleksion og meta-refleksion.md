@@ -39,9 +39,14 @@ Kolbs Læringscirkel
 	- Processen hen mod problemformuleringen (Problemorienterede kompetencer) 
 	- Gruppesamarbejdet og vejledersamarbejdet (inter)
 	- s
-- MetaRefleksion
+- Meta Refleksion
 	- er i blevet klogere?
 	- er der noget der fylder mere eller mindre
 	- noget man skal være ekstra opmærksom på
-	- Hvis i skulle tegne jeres PBL conceptmap vil det så se anderledes ud?
-- Konklus
+	- Hvis i skulle tegne jeres PBL concept map vil det så se anderledes ud?
+- Konklusionen
+	- Kort opsamling på de forskellige måder
+- Dokumentation
+	- Bilag
+	- billeder 
+	- logbog
