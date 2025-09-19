@@ -22,4 +22,26 @@ Det at overveje noget have en eftertanke.
 Hvad gik godt?    Hvorfor
 Hvad gik skidt?    Hvorfor
 
-colps læringscirkel
+Kolbs Læringscirkel
+![[Kolbs-læringscirkel.png]]
+
+# Double loop og single loop
+
+
+# Procesanalyse
+- Introduktion
+	- Formålet
+	- Analyseramme
+- Refleksion
+	- Hvad skete der (hvad skete der og hvad var konsekvensen)
+	- forklar (Hvorfor skete det)
+	- perspektivere det (hvad gør vi/gør vi ikke en anden gang)
+	- Processen hen mod problemformuleringen (Problemorienterede kompetencer) 
+	- Gruppesamarbejdet og vejledersamarbejdet (inter)
+	- s
+- MetaRefleksion
+	- er i blevet klogere?
+	- er der noget der fylder mere eller mindre
+	- noget man skal være ekstra opmærksom på
+	- Hvis i skulle tegne jeres PBL conceptmap vil det så se anderledes ud?
+- Konklus
