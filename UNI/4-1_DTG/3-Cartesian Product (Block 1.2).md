@@ -24,6 +24,15 @@ $X = \{0,1,2\}$ and $Y=\{0,1\}$
 $X \times Y$ would in this senario look like this:
 $x \times y = \{(0,0),(0,1),(1,0),(1,1),(2,0),(2,1)\}$
 if we say $Y \times X$ instead it would get reversed
-$Y \times X = \{##\}$
+$Y \times X = \{(0,0),(1,0),(0,1),(1,1),(0,2),(1,2)\}$  Double check lige!
 
 ## Find the size of cartesian product
+What is the cardinality of $A \times B$
+What is the size
+
+if $|A| = m$ and $|B| = n$
+$|A \times B| = m \cdot n$
+
+lets say $|x| = 3$
+and $|y| = 2$
+then $|x \times y| = 3 \$
