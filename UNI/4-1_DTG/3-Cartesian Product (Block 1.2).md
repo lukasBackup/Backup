@@ -45,7 +45,14 @@ $$
 - n-tuple
 	- is the same but infinite
 
-## 
+## Crossing example
 if we have an set A that includes a and b and we have an set B that includes c og d
 $A = \{a,b\}$             $B=\{c,d\}$
-then if we cross A and 
+then if we cross A and B
+$A \times B = \{(a,c),(a,d),(b,c),(b,d)\}$
+We can also look at $B^2$ how that would look
+$B^2 = B \times B = \{(c,c),(c,d),(d,c),(d,d)\}$
+what if we cross empty with our set we get nothing
+$\emptyset \times A = \emptyset$
+
+$$
