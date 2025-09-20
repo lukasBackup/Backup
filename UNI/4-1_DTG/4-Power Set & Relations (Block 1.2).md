@@ -30,5 +30,13 @@ $A = \{c,d\} \subseteq \{c,d\}$   True
 	"filepath": "Ink/Writing/2025.9.20 - 7.47am.writing"
 }
 ```
+$A = \{a\} \not\subseteq B= \Bigl\{\{a\}\Bigr\}$   False
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.20 - 7.51am.writing"
+}
+```
 
 # Powersets
