@@ -54,5 +54,15 @@ We can also look at $B^2$ how that would look
 $B^2 = B \times B = \{(c,c),(c,d),(d,c),(d,d)\}$
 what if we cross empty with our set we get nothing
 $\emptyset \times A = \emptyset$
+$|\emptyset \times A| = |\emptyset| \cdot |A| = 0 \cdot 2 = 0$
 
-$$
+lets try to look at another example
+if $|B| = m$ and $|A|=n$
+then 
+$|A \times B| = n \cdot m$
+$|A^2|=n\cdot n=n^2$
+then if we use another number instead of 2 we can get something like this
+$|B^{32}\times A^{19}|=m^{32}\cdot n^{19}$
+
+
+# Subsets
