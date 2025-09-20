@@ -64,5 +64,3 @@ $|A^2|=n\cdot n=n^2$
 then if we use another number instead of 2 we can get something like this
 $|B^{32}\times A^{19}|=m^{32}\cdot n^{19}$
 
-
-# Subsets

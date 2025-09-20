@@ -451,10 +451,11 @@ $$
 
 ### Sets
 
-| Term | Symbol      | LaTeX   |
-| ---- | ----------- | ------- |
-|      | $\subset$   | \subset |
-|      | $\subseteq$ |         |
+| Term | Symbol       | LaTeX      |
+| ---- | ------------ | ---------- |
+|      | $\subset$    | \subset    |
+|      | $\subseteq$  | \subseteq  |
+|      | $\subsetneq$ | \subsetneq |
 
 
 
