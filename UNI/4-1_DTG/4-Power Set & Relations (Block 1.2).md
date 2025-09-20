@@ -4,10 +4,15 @@ If A is a subset of B $A \subseteq B$ , then every element in A must also be in 
 ```handwritten-ink
 {
 	"versionAtEmbed": "0.3.4",
-	"filepath": "Ink/Writing/2025.9.20 - 7.36am.writing"
+	"filepath": "Ink/Writing/2025.9.20 - 7.37am.writing"
 }
 ```
 
+A propper subset is defined by:
+$A \subset B$ This means that A must be smaller than B
 
+## True false
+we need to find elements that fit in the other set
+$A = \{a,b\} \subseteq B = \{a,b,c\}$
 
 # Powersets
