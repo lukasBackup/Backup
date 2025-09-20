@@ -35,4 +35,17 @@ $|A \times B| = m \cdot n$
 
 lets say $|x| = 3$
 and $|y| = 2$
-then $|x \times y| = 3 \$
+then $|x \times y| = 3 \cdot 2 = 6$
+
+## Tuples
+- 3-tuple
+$$
+A \times B \times C = \{(a,b,c) | a \in A, b \in B, c \in C\}
+$$
+- n-tuple
+	- is the same but infinite
+
+## 
+if we have an set A that includes a and b and we have an set B that includes c og d
+$A = \{a,b\}$             $B=\{c,d\}$
+then if we cross A and 
