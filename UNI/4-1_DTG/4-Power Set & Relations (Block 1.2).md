@@ -13,6 +13,22 @@ $A \subset B$ This means that A must be smaller than B
 
 ## True false
 we need to find elements that fit in the other set
-$A = \{a,b\} \subseteq B = \{a,b,c\}$
+$A = \{a,b\} \subseteq B = \{a,b,c\}$     True
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.20 - 7.43am.writing"
+}
+```
+
+$A = \{c,d\} \subseteq \{c,d\}$   True
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.20 - 7.47am.writing"
+}
+```
 
 # Powersets
