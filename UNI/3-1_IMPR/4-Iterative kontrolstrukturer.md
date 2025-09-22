@@ -17,6 +17,7 @@ while(True)
 ``` C
 /* 
 draw :
+
 0*******
 1*******
 2*******
@@ -29,11 +30,19 @@ draw :
 int main(void) {
 	// erklæring af variable
 	// og intialisere dem selvom de bliver overskrevet senere
-	int n = 0, m = 0;
+	int n = 0, m = 0; // n er rows og m er coloumns
 	
 	// indlæs n og m
+	printf("Vælg firkant størrelse (n og m): ");
 	scanf("%d %d", &n, &m);
-	printf("Firkant størrelse")
+	printf("Firkant størrelse N = %d og M = %d", &n, &m);
+	
+	// lav firkant
+	// for-loop for rows
+	for (int i = 0; i < n; i++) {
+		// for loop coloumns (med printet nummer)
+		for (int j = 0; j < m; j++) {}
+	}
 }
 ```
 
