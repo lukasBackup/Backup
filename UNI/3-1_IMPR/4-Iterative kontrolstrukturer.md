@@ -40,8 +40,12 @@ int main(void) {
 	// lav firkant
 	// for-loop for rows
 	for (int i = 0; i < n; i++) {
-		// for loop coloumns (med printet nummer)
-		for (int j = 0; j < m; j++) {}
+		// udskriv numre
+		printf("%d", i);
+		// for loop coloumns (af stjerner)
+		for (int j = 0; j < m; j++) {
+			printf("*");
+		}
 	}
 }
 ```
