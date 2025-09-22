@@ -74,28 +74,24 @@ draw :
   
 int main(void) {  
     // erklæring af variable  
-    // og intialisere dem selvom de bliver overskrevet senere    
-    int n = 0; // n er rows og m er coloumns  
+    // og intialisere dem selvom de bliver overskrevet senere    int n = 0; // n er rows og m er coloumns  
   
-    // indlæs n    
-    printf("Vælg firkant størrelse (n og m): ");  
-    scanf("%d %d", &n, &m);  
-    printf("Firkant størrelse N = %d og M = %d", &n, &m);  
+    // indlæs n    printf("Vælg firkant størrelse (n og m): ");  
+    scanf("%d", &n);  
+    printf("Firkant størrelse N = %d og M = %d", &n);  
   
     // lav firkant  
-    // for-loop for rows    
-    for (int i = 0; i < n; i++) {  
+    // for-loop for rows    for (int i = 0; i < n; i++) {  
         // udskriv numre  
         printf("%d", i);  
         // for loop coloumns (af stjerner)  
-        for (int j = 0; j <= i; j++) {  
+        for (int j = 0; j < i; j++) {  
             printf("*");  
         }  
         printf("\n");  
     }  
     return 0;  
 }
-
 
 ```
 
