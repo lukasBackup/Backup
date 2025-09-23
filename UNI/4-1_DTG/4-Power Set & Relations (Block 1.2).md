@@ -39,4 +39,9 @@ $A = \{a\} \not\subseteq B= \Bigl\{\{a\}\Bigr\}$   False
 }
 ```
 
+$\emptyset \subseteq \{x,y,z\}$   True
+$= \{ \ \ \ \} \subseteq \{x,y,z\}$
+$\emptyset$ er et subset af alle set
 # Powersets
+
+Powersets is defined with $P(A)$ 
