@@ -89,4 +89,17 @@ Is $A \subseteq P(A)$ for any A   NO
 Is $A \in P(A)$ for any A    YES
 *It is an element therefor YES*
 
-Let $|C|=k$ and $|D|=j$, Then what is 
+Let $|C|=k$ and $|D|=j$, Then what is $|P(C\times D)|$
+$|C\times D|=|C|\cdot |D|$                  $|P(C\times D)|=2^{|C\times D|}=2^{kj}$
+	$=kj$ 
+---
+Lets try to list the elements of $P(P(\emptyset))$
+$P(\{\emptyset\})=\Bigl\{\emptyset,\{\emptyset\}\Bigr\}$
+
+What if we look at this instead
+If $|A|=m$ , what is $\Biggl|P\Biggl(P\Bigl(P(A)\Bigr)\Biggr)\Biggr|$
+We can simplify it like this:
+$$
+\begin{array}{l}
+
+$$
