@@ -64,4 +64,11 @@ the power set would look like this:
 $|P(A)| = 2^{|A|}=2^6 = 64$
 
 ## Tricky question
-what is the powerset of an em
+what is the powerset of an empty set?
+$P(\emptyset)=\{\emptyset\}=\Bigl\{\{ \ \ \}\Bigr\}$
+We can see it like this:
+$|\emptyset| = 0$
+$|P(\emptyset)|=2^0=1$
+---
+What if we have a 
+
