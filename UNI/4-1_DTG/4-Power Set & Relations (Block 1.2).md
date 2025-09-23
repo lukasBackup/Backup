@@ -76,6 +76,7 @@ We can look at it like this:
 $|\{\emptyset\}|=1$
 $|P(\{\emptyset\})|=2^1=2$
 
+We can draw an graph like this:
 ```handwritten-ink
 {
 	"versionAtEmbed": "0.3.4",
@@ -83,5 +84,9 @@ $|P(\{\emptyset\})|=2^1=2$
 }
 ```
 
+A subset is the element of the powerset
+Is $A \subseteq P(A)$ for any A   NO
+Is $A \in P(A)$ for any A    YES
+*It is an element therefor YES*
 
-
+Let $|C|=k$ and $|D|=j$, Then what is 
