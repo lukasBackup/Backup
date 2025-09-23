@@ -70,5 +70,18 @@ We can see it like this:
 $|\emptyset| = 0$
 $|P(\emptyset)|=2^0=1$
 ---
-What if we have a 
+What if we have a set of an empty set in a powerset?
+$P(\{\emptyset\}) = \Bigl\{\emptyset,\{\emptyset\}\Bigr\}$
+We can look at it like this:
+$|\{\emptyset\}|=1$
+$|P(\{\emptyset\})|=2^1=2$
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.23 - 17.53pm.writing"
+}
+```
+
+
 
