@@ -25,6 +25,11 @@ if $A=\{1,2,3,4\}$, then list the ordered pairs in set R (Relation) if
 $R=\Bigl\{(a,b)| a \ \ divides \ \ b \Bigr\}$
 
 List the relation that would would be in the set if a , b means that a divides b
-$R=\Bigl\{(1,1),(1,2),(1,3),(1,4)$
+$R=\Bigl\{(1,1),(1,2),(1,3),(1,4),(2,2),(2,4),(3,3),(4,4)\Bigr\}$
 1 divides 1,2,3,4
 2 divides 2,4
+3 divides 3
+4 divides 4
+
+### Questions
+Consider the relation below. 
