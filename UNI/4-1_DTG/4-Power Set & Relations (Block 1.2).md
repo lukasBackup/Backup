@@ -101,5 +101,12 @@ If $|A|=m$ , what is $\Biggl|P\Biggl(P\Bigl(P(A)\Bigr)\Biggr)\Biggr|$
 We can simplify it like this:
 $$
 \begin{array}{l}
-
+= 2^{|P(P(A))|} \\
+= 2^{2^{|P(A)|}} \\
+= 2^{2^{2^{2^{|A|}}}}
+\end{array}
 $$
+
+
+
+# Relations
