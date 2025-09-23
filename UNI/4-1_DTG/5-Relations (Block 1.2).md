@@ -1,0 +1,14 @@
+If we have a set called A that looks like this:
+$A=\{1,2,3\}$ 
+and we have a set called B that looks like this:
+$B=\{a,b,c\}$
+what is their Relation?
+$R=\Bigl\{(1,a),(1,b),(2,b),(2,c),(3,a)\Bigr\}$
+This is the relation from A to B
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.23 - 19.01pm.writing"
+}
+```
