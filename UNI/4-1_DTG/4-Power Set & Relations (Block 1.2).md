@@ -45,3 +45,16 @@ $\emptyset$ er et subset af alle set
 # Powersets
 
 Powersets is defined with $P(A)$ 
+A powerset is all possible sets of A
+
+lets say we have a set named A that looks like this:
+$A = \{a,b\}$
+$P(A)=\Bigl\{\emptyset,\{a\},\{b\},\{a,b\}\Bigr\}$
+We can display that in a graph
+
+```handwritten-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Writing/2025.9.23 - 17.31pm.writing"
+}
+```
