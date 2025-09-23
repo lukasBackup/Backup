@@ -12,3 +12,11 @@ This is the relation from A to B
 	"filepath": "Ink/Writing/2025.9.23 - 19.01pm.writing"
 }
 ```
+
+Given Relation from A to B
+$A = \{adam,kevin\}$ and 
+$B = \{discrete math, professor\}$
+
+then the relation would look like this:
+$R=$
+
