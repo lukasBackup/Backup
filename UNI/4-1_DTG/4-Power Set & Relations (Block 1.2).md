@@ -58,3 +58,10 @@ We can display that in a graph
 	"filepath": "Ink/Writing/2025.9.23 - 17.31pm.writing"
 }
 ```
+If $|A|=n$, Then $|P(A)|=2^{|A|} =2^n$
+That means that if $|A| =6$
+the power set would look like this:
+$|P(A)| = 2^{|A|}=2^6 = 64$
+
+## Tricky question
+what is the powerset of an em
