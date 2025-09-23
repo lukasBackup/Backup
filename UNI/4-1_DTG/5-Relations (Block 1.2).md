@@ -22,5 +22,9 @@ then the relation would look like this:
 $R=\Bigl\{(adam,discrete \ math), (adam, programming), (adam Nutrition), (kevin, discrete \ math), (kevin,composition)\Bigr\}$
 ## A set upon itself
 if $A=\{1,2,3,4\}$, then list the ordered pairs in set R (Relation) if
-$R=$
+$R=\Bigl\{(a,b)| a \ \ divides \ \ b \Bigr\}$
 
+List the relation that would would be in the set if a , b means that a divides b
+$R=\Bigl\{(1,1),(1,2),(1,3),(1,4)$
+1 divides 1,2,3,4
+2 divides 2,4
