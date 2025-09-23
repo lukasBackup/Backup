@@ -9,7 +9,12 @@ while(True)
 
 ## Do while loop
 ``` C
-
+int number;
+do {
+	printf("say a number: ");
+	scanf("%d", &number);
+} while (number != 1);
+printf("your number was 1");
 ```
 ## For loop
 
