@@ -13,10 +13,14 @@ This is the relation from A to B
 }
 ```
 
-Given Relation from A to B
+If adam takes discret math, programming and nutrition, and kevin takes discrete math and composition then:
+Give Relation from A to B
 $A = \{adam,kevin\}$ and 
-$B = \{discrete math, programming,Nutrition,composition\}$
+$B = \{discrete \ math, programming,Nutrition,composition\}$
 
 then the relation would look like this:
+$R=\Bigl\{(adam,discrete \ math), (adam, programming), (adam Nutrition), (kevin, discrete \ math), (kevin,composition)\Bigr\}$
+## A set upon itself
+if $A=\{1,2,3,4\}$, then list the ordered pairs in set R (Relation) if
 $R=$
 
