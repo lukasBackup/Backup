@@ -1,8 +1,7 @@
 # Loops
 ## While loop
 ``` C
-while(True) 
-{
+while(True) {
 	printf("Perfect while");
 }
 ```
@@ -13,10 +12,16 @@ int number;
 do {
 	printf("say a number: ");
 	scanf("%d", &number);
+	
 } while (number != 1);
 printf("your number was 1");
 ```
 ## For loop
+``` c
+for (int i = 0; i < 10; i++) {
+	printf("%d", i);
+}
+```
 
 ## Example med ascii
 
