@@ -15,7 +15,7 @@ This is the relation from A to B
 
 Given Relation from A to B
 $A = \{adam,kevin\}$ and 
-$B = \{discrete math, professor\}$
+$B = \{discrete math, programming,Nutrition,composition\}$
 
 then the relation would look like this:
 $R=$
