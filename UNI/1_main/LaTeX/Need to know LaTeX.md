@@ -429,6 +429,7 @@ $$
 $$
 ## Logical operators math
 
+
 | Term                       | Symbol            | LaTeX           |
 | -------------------------- | ----------------- | --------------- |
 |                            | $\lnot$           | \lnot           |
@@ -441,7 +442,7 @@ $$
 |                            | $\odot$           | \odot           |
 |                            | $\emptyset$       | \emptyset       |
 |                            | $\varnothing$     | \varnothing     |
-|                            |                   |                 |
+|                            | $\exists$         | \exists         |
 ### Unions
 
 | Term                 | Symbol | LaTeX |
