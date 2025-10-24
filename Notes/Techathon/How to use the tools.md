@@ -38,6 +38,23 @@ phase 3 : refine
 - check against your inventory (is it posible)
 - adjust the scope maybe not this but maybe this insead
 - demo the coolest part not everything
-- s
-- **Do not make it to complex!**
+- schope calibration
+	- **Do not make it to complex!**
 phase 4: build
+- start with heighest value x higest risk
+- Test things first and then choose
+- confident about something safe that for last
+- prototyping
+	- Faking, first of type, give small examples (**only core examples**)
+	- Demo the experience
+- Pivot protocol
+	- strip down
+	- concept demo
+
+# Resources & help
+got struck ask for help
+ask the museum staff (The have experience)
+try your best to make it work
+take feedback in but make your own dessions with that knowlagde they have
+
+- Demo > complete
