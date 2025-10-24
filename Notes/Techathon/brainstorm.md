@@ -1,5 +1,5 @@
 Interaktiv block flytte ting. inde i det halvtomme sted. 
-måske et bord med mulighed for at flutte noget og så vil der så ske en ting.
+måske et bord med mulighed for at flytte noget og så vil der så ske en ting.
 
 optimering af det store bord sådan det er mere inturitivt. 
 - Blueprint. 
@@ -29,3 +29,8 @@ more node in same area ?
 
 
 
+
+
+Tracking device on people.
+- bluetooth node at specific areas. (aktivt virke til oplevelsen)
+- 
