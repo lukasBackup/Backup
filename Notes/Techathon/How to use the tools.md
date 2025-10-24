@@ -1,10 +1,10 @@
 
 # What is a hackathon
 hacking + marathon 
-short periode to make something.
+short period to make something.
 
 ## What to do and what not to do
-Perfect is the enemy of good. Dont make the finished product but make something that shows princible. **Demonstrate the core princible**
+Perfect is the enemy of good. Do not make the finished product but make something that shows principle. **Demonstrate the core principle**
 - DO NOT
 	- 
 - DO THIS
@@ -16,8 +16,8 @@ Perfect is the enemy of good. Dont make the finished product but make something 
 
 ## Categories to win in
 Best museum experince
-best use of bluetooht
-best user experience - en awesome bluetooth experience
+best use of Bluetooth
+best user experience - en awesome Bluetooth experience
 best technical execution - most technical impressive effort
 
 ## Process
@@ -28,20 +28,20 @@ Phase 1: inventory
 - where are you what was on the tour
 - how much time do you have?
 phase 2: ideate
-- di crutuqeúe during
+- do crutuqeúe during
 - quantity > quality
 - technique: crazy 
 - write everything down
 phase 3 : refine
 - pick one idea
 - vote if you cant agree
-- check against your inventory (is it posible)
-- adjust the scope maybe not this but maybe this insead
+- check against your inventory (is it possible)
+- adjust the scope maybe not this but maybe this instead
 - demo the coolest part not everything
-- schope calibration
+- scope calibration
 	- **Do not make it to complex!**
 phase 4: build
-- start with heighest value x higest risk
+- start with highest value x highest risk
 - Test things first and then choose
 - confident about something safe that for last
 - prototyping
@@ -55,6 +55,9 @@ phase 4: build
 got struck ask for help
 ask the museum staff (The have experience)
 try your best to make it work
-take feedback in but make your own dessions with that knowlagde they have
+take feedback in but make your own decisions with that knowledge they have
 
 - Demo > complete
+- Prototype > product
+- learning > winning 
+- Wild ideas > safe ideas
