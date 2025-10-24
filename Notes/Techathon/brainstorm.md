@@ -40,6 +40,7 @@ Tracking device on people.
 	- brugeren kan se data på hvor meget de har nået (score? progress %)
 - gå herhen sker noget vildt
 - Vis hvor alle er på en skærm
+	- skærm som folk kan se med og pille ved
 - lukker når noden går og låser aktiviteten fast når noden har rørt ved det.
 - brummer når du går glip af noget
 - tilknytning af navn og data
