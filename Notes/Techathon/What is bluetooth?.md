@@ -37,7 +37,7 @@ Go this way!
 CH37
 CH38
 CH39
-
+![[Pasted image 20251024212801.png]]
 ## Master and servant (client-server methodology)
 read request
 GATT Generic atibyte DAtabase?
