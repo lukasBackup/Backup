@@ -32,8 +32,8 @@ more node in same area ?
 
 
 Tracking device on people.
-- bluetooth node at specific areas. (aktivt virke til oplevelsen)
-	- navngivning, special interactions, specific promt (jeg har hjerteproblmer?)
+- Bluetooth node at specific areas. (aktivt virke til oplevelsen)
+	- navngivning, special interactions, specific prompt (jeg har hjerteproblmer?)
 - Heat map over museum, hvor folk har gået og hvor folk er mest
 	- Til museumet, data til optimering
 	- til bruger, så de kan se tilbage på hvor de har været henne eller hvad de har misset
