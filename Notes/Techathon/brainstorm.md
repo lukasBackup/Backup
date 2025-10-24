@@ -12,4 +12,5 @@ ultra sonic lyd direkte mod personer. En gang hvor hvert enkle person for en for
 
 devie der kan spore hvor du er og hvor du har været (måsje som et kort?)
 
-screen bordet, forskellige modeller som kan display forskellige ting, vide hvad det er
+screen bordet, forskellige modeller som kan display forskellige ting. Figur blive sat på bordet. Forskellige mulige scener. 
+
