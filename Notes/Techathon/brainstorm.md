@@ -10,3 +10,6 @@ få mennesker med. i spillet hoppe rundt folk skal trykke med hænder noget i de
 
 ultra sonic lyd direkte mod personer. En gang hvor hvert enkle person for en forskellig opleves alt efter hvor de er
 
+devie der kan spore hvor du er og hvor du har været (måsje som et kort?)
+
+screen bordet, forskellige modeller som kan display forskellige ting, vide hvad det er
