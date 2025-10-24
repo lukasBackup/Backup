@@ -38,4 +38,4 @@ Tracking device on people.
 	- Til museumet, data til optimering
 	- til bruger, så de kan se tilbage på hvor de har været henne eller hvad de har misset
 	- brugeren kan se data på hvor meget de har nået (score? progress %)
-- 
+- gå herhen sker noget vildt
