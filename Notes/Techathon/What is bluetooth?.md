@@ -53,8 +53,12 @@ Custom service:
 
 ## Profile, services
 JUST THE DATABASE IN ANOTHER WAY
+
+---
+
 ![[Pasted image 20251024195744.png]]
 
 ![[Pasted image 20251024195758.png]]
 
 ---
+ambient iot
