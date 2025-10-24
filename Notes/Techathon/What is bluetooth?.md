@@ -29,4 +29,18 @@ Low power/IOT
 - called bluetooth smart 2011-2016
 - uses 40 challenges for frequency hopping (2MHz widht)
 - two modes isochronous & GATT
-- uses advertisiong on channegs 27,28
+- uses advertisiong on channegs 37,38,39
+
+### Beacons 
+Go this way!
+#### Advertisements is a small package
+CH37
+CH38
+CH39
+
+## Master and servant (client-server methodology)
+read request
+GATT Generic atibyte DAtabase?
+
+one client -> server GATT database
+cha
