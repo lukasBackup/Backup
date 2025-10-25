@@ -16,7 +16,7 @@ Circle is a user
 ```handdrawn-ink
 {
 	"versionAtEmbed": "0.3.4",
-	"filepath": "Ink/Drawing/2025.10.25 - 15.27pm_1",
+	"filepath": "Ink/Drawing/2025.10.25 - 15.30pm",
 	"width": 500,
 	"aspectRatio": 1
 }
