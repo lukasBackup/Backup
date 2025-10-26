@@ -47,6 +47,8 @@ Circle is a user
 ```
 
 # Master and servant (client-server)
+We do this so we can triangulate where the Reflactor is (The user)
+We can do this with the server (Cordinator / initiator) calling the clients (Initiator) 
 
 ```handdrawn-ink
 {
@@ -56,3 +58,18 @@ Circle is a user
 	"aspectRatio": 1.459305784890882
 }
 ```
+
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2025.10.26 - 9.20am.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+
+# Heat map Example
+
+
+![[Pasted image 20251026091848.png]]
