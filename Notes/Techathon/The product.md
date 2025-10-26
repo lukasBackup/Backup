@@ -48,7 +48,7 @@ Circle is a user
 
 # Master and servant (client-server)
 We do this so we can triangulate where the Reflactor is (The user)
-We can do this with the server (Cordinator / initiator) calling the clients (Initiator) 
+We can do this with the server (Cordinator / initiator) calling the clients (Initiator) each client sends back where they believe the Reflector is. Then the server asks where the reflactor where it think it is.
 
 ```handdrawn-ink
 {
