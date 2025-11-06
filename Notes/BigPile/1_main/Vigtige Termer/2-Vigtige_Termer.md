@@ -698,6 +698,10 @@ Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its importa
 #### *Sets*
 #DTG
 
+Types of sets
+- The empty set $\emptyset$
+	The empty set is shown with $\emptyset = \{ \}$
+	
 
 ---
 #### *SSH - Secure Shell*

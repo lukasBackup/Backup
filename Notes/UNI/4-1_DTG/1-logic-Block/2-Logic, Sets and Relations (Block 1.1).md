@@ -323,6 +323,13 @@ Example:
 
 ## Cardinality of sets
 Count the elements
+let $C=\{yellow,blue,red\}$
+1. yellow is an element of C                   $yellow \in C$
+2. Green is not an element of C             $Green \not\in C$
+3. The cardinality of C is 3                     $|C|=3$
+
+here is C an example
+The absolut value / size of an set is shown by $|C|$
 
 # Operations on sets
 not very different to sets
