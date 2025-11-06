@@ -695,13 +695,7 @@ When talking about programming we say the Semantics is the effect the instructio
 Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its important to know the difference.
 
 ----
-#### *Sets*
-#DTG
 
-Types of sets
-- The empty set $\emptyset$
-	The empty set is shown with $\emptyset = \{ \}$
-	
 
 ---
 #### *SSH - Secure Shell*

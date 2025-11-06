@@ -111,6 +111,9 @@ The ability for a program to alter its execution sequence
 ---
 ## C
 ---
+#### *Cardinality*
+
+---
 #### *CDN - Content Delivery Network*
 tekst her
 
@@ -693,6 +696,16 @@ The definition of a semantic is described as “The actual meaning of statements
 When talking about programming we say the Semantics is the effect the instructions have.
 Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its important to know the difference.
 
+---
+#### *Sets*
+#DTG
+
+Types of sets
+- The empty set $\emptyset$
+	The empty set is shown with $\emptyset = \{ \}$
+	The cardinality of the set is then 0 because it is nothing $|\emptyset| = 0$
+	then the cardinality of a set containing an emptyset would be 1 $|\{\emptyset\}| = 1$
+	that is because it is an set that includes an element where the element is just emptyset
 ---
 #### *SSH - Secure Shell*
 SSH (Secure Shell) is a secure network protocol widely used for remotely accessing and managing servers, especially Linux, Unix, and networking devices like routers. It ensures data confidentiality and integrity through strong encryption, making it a reliable tool for system administrators and developers.
