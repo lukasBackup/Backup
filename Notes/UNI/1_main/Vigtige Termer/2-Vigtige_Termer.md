@@ -113,6 +113,10 @@ The ability for a program to alter its execution sequence
 ---
 #### *Cardinality*
 
+Cardinality is a way to discribe size of an [[#*Sets*|set]]
+
+[[4-1_DTG|see also]]
+
 ---
 #### *CDN - Content Delivery Network*
 tekst her
@@ -703,7 +707,7 @@ Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its importa
 Types of sets
 - The empty set $\emptyset$
 	The empty set is shown with $\emptyset = \{ \}$
-	The cardinality of the set is then 0 because it is nothing $|\emptyset| = 0$
+	The [[#*Cardinality*|cardinality]] of the set is then 0 because it is nothing $|\emptyset| = 0$
 	then the cardinality of a set containing an emptyset would be 1 $|\{\emptyset\}| = 1$
 	that is because it is an set that includes an element where the element is just emptyset
 ---

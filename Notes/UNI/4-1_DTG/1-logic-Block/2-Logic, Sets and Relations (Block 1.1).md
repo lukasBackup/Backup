@@ -279,7 +279,8 @@ A set can also contain other sets.
 - $\mathbb{Q}$ = Rational numbers (fractions)
 
 ## Set Builder notation
-such that is shown by `|`
+"such that" is shown by `|`
+It is basically just a rule given to us
 
 Not all sets can be described by listing the elements (or using $\dots$ ). We then can use the set builder notation to describe which elements belong to the set. Let `D` be a domain of discourse and `P` a propositional function, then 
 $$
@@ -329,7 +330,7 @@ let $C=\{yellow,blue,red\}$
 3. The cardinality of C is 3                     $|C|=3$
 
 here is C an example
-The absolut value / size of an set is shown by $|C|$
+The absolute value / size of an set is shown by $|C|$
 
 # Operations on sets
 not very different to sets
