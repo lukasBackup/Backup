@@ -251,6 +251,18 @@ A **propositional function** is a statement depending on a variable (e.g., $P(x)
 A **set** is an unordered collection of distinct objects.  
 If $e$ is in $S$, we write $e \in S$.
 
+## examples of representing a set
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2025.11.6 - 15.34pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+
+
 Examples:
 - $B = {0,1}$
 - Empty set: $\emptyset$
