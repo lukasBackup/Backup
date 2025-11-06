@@ -18,10 +18,12 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 
 ---
 #### *API - Application Programming Interface*
+#coding
 An **API** is a set of rules that allows software applications to communicate with each other. It defines how data and functionality are exchanged between systems. To control and secure access, many APIs use **API keys**—unique identifiers included with each API request. These keys help **authenticate** (verify who or what is making the request) and **authorize** (determine what they’re allowed to access) users or applications. API keys are typically sent via HTTP headers or URL parameters and should never be hardcoded into public code, as this exposes them to misuse. While widely used, API keys are gradually being replaced by more secure methods like OAuth, which requires explicit user permission.
 
 ---
 #### *Arguments*
+#coding #C
 Everything you are parsing to a function is known as arguments.
 Name does not need to be the same it just need to be the same datatype and same order.
 
@@ -44,6 +46,7 @@ See also [[arguments.c|arguments.c]]
 
 ---
 #### *Arithmetic operators*
+#coding
 Most programming languages have their own way of using different Arithmetic operators. This is an example of how it looks in python for common mathematical operations.
 
 - `x + y` Addition + operator returns the sum of x plus y
@@ -66,6 +69,7 @@ Most programming languages have their own way of using different Arithmetic oper
 
 ---
 #### *Array*
+#coding
 an array is a data structure that can store many values of the same data type.
 
 
@@ -74,6 +78,7 @@ see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]
 ---
 
 #### *Augmented assignment operators*
+#coding
 Augmented assignment operators is used to replace a statement where an operator takes a variable as one of its arguments and the assigns the result back to the same variable
 
 Examples:
@@ -96,6 +101,7 @@ tekst her
 
 ---
 #### *Bitwise operators*
+#coding
 Bitwise operators are special operators used in low-level programming that perform operations directly on the binary representations of integers. These operators manipulate individual bits of data, making them highly efficient for tasks like setting, clearing, toggling, or checking specific bits. Understanding how binary numbers work is essential for using bitwise operators effectively
 
 - `&` - AND
@@ -106,13 +112,14 @@ Bitwise operators are special operators used in low-level programming that perfo
 
 ---
 #### *Branching*
+
 The ability for a program to alter its execution sequence
 
 ---
 ## C
 ---
 #### *Cardinality*
-
+#DTG
 Cardinality is a way to describe size of an [[#*Sets*|set]]
 Or rather just a way to describe the amount of elements once
 [[2-Logic, Sets and Relations (Block 1.1)|see also]]
@@ -131,6 +138,8 @@ Windows command processor
 
 ---
 #### *Conditionals*
+#coding 
+
 | Symbol / Keyword | Meaning                     | Example               |
 | ---------------- | --------------------------- | --------------------- |
 | ==               | Equal to                    | `if (a == b)`         |
@@ -149,6 +158,7 @@ Windows command processor
 
 
 #### *Constants*
+#C #coding
 A constant is  a fixed value that connot be altered by the program during its execution.
 A common naming convention with constants is to make all the letters uppercase. Its not a need to but good practise
 
@@ -164,6 +174,7 @@ Contiguous Memory is defined as **a type of memory allocation where data is sto
 
 ---
 #### *Continue and Break statement*
+#coding
 - continue = skips the rest of code & forces the next iteration of the loop
 - break = exits a loop/switch
 
@@ -390,7 +401,12 @@ tekst her
 tekst her
 
 ---
+#### *Induction*
+#DTG #Proof #coding
+
+----
 #### *Initializing*
+#coding #python
 To give an initial value to a variable
 Example of initializing:
 ``` python
@@ -403,6 +419,7 @@ print(x)
 
 ___
 #### *Interpreter*
+#coding #codeToExe
 In python we use something called an **interpreter**, is an program that reads what is in the recipe and translate it into instructions for your computer to follow.
 ![[Backup/Notes/BigPile/99_assets/Img/interpreter.png]]
 Maybe you say well that is the same as an compiler but no. If there is an error in your code an interpreter stops the code when it comes to the error while an compiler will not run at all until the error is fixed.
