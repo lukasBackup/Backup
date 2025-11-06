@@ -303,10 +303,6 @@ If a > b then these intervals are all the empty set.
 - $A \subsetneq B$: $A$ is a _proper_ subset of $B$
 - $\emptyset \subseteq S$: empty set is subset of every set
 - $S \subseteq S$: every set is subset of itself
-
-## Cardinality
-The **cardinality** of a set is the number of elements in it.
-
 # Operations on Sets
 - Union: $A \cup B$ (all elements in $A$ or $B$)
 - Intersection: $A \cap B$ (all elements in both $A$ and $B$)

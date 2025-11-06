@@ -113,9 +113,9 @@ The ability for a program to alter its execution sequence
 ---
 #### *Cardinality*
 
-Cardinality is a way to discribe size of an [[#*Sets*|set]]
-
-[[4-1_DTG|see also]]
+Cardinality is a way to describe size of an [[#*Sets*|set]]
+Or rather just a way to describe the amount of elements once
+[[2-Logic, Sets and Relations (Block 1.1)|see also]]
 
 ---
 #### *CDN - Content Delivery Network*
