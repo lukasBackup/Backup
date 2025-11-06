@@ -682,6 +682,7 @@ tekst her
 
 ---
 #### *Script*
+#coding 
 In programming it can be very hard to know the difference between scripts and programs, but en general we say that a script is a program with a short **development cycle** that can be created and deployed rapidly. 
 
 In other words *“A script is a program that is short, simple, and can be written very quickly”*
@@ -692,6 +693,11 @@ The definition of a semantic is described as “The actual meaning of statements
 
 When talking about programming we say the Semantics is the effect the instructions have.
 Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its important to know the difference.
+
+----
+#### *Sets*
+#DTG
+
 
 ---
 #### *SSH - Secure Shell*

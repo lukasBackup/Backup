@@ -261,7 +261,7 @@ If $e$ is in $S$, we write $e \in S$.
 	"aspectRatio": 1.3473755451177296
 }
 ```
-
+There is no order in a set and repeted elements are only shown once
 
 Examples:
 - $B = {0,1}$
