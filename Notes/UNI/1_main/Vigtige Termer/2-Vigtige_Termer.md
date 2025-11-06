@@ -170,6 +170,7 @@ See also [[constants.c|constants.c]]
 
 ---
 #### *Contiguous memory*
+#Computer #coding
 Contiguous Memory is defined as **a type of memory allocation where data is stored in a sequential and uninterrupted manner in the system's memory**. It allows for efficient read/write operations due to its continuous storage structure. [^1]
 
 ---
@@ -189,11 +190,12 @@ Distributed means that each developer has a copy of the whole [[Git-Backup-notes
 
 ---
 #### *DNS - Domain Name Server*
-
+#network
 
 ---
 
 #### *[[#*DNS - Domain Name Server*|DNS]] zone file*
+#network
 A configuration file that specifies the mappings between IP addresses and host names in your network[^5]
 
 ---
@@ -205,9 +207,10 @@ tekst her
 ## E
 ---
 #### *Enum*
+#coding
 An _enum_ (short for _enumeration_) is a user-defined data type in many programming languages that consists of a set of named integer constants. Each name in the enum is associated with a specific integer value, typically starting from 0 by default unless otherwise specified. Enums are useful for improving the readability, maintainability, and clarity of code by allowing developers to use meaningful names instead of arbitrary numbers when representing a fixed set of related values.
 
-**Example in :**
+**Example in C:**
 ``` c
 enum Color {     
 	RED,    // 0     
@@ -228,6 +231,7 @@ Instead of writing code like `if (color == 1)` which is unclear, you can write `
 ---
 
 #### *Escape Sequence*
+#coding 
 Character combinationn consitiong of a backslash `\`
 followed by a letter or combination of digits. They specify actions within a line or string of text
 

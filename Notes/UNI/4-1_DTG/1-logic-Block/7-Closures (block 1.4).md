@@ -1,4 +1,4 @@
-
+ 
 # Intuition
 - Every subset of $A \times A$ is a relation, hence $\ohm = A \times A$ is a relation as well.
 - Every relation is a subset of $\ohm = A \times A$
