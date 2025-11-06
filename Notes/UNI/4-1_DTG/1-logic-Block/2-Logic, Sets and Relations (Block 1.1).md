@@ -257,8 +257,8 @@ If $e$ is in $S$, we write $e \in S$.
 {
 	"versionAtEmbed": "0.3.4",
 	"filepath": "Ink/Drawing/2025.11.6 - 15.34pm.drawing",
-	"width": 500,
-	"aspectRatio": 1
+	"width": 497.7109375,
+	"aspectRatio": 1.3473755451177296
 }
 ```
 
