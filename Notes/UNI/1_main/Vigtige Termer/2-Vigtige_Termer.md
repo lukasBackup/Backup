@@ -610,6 +610,13 @@ Objects are essentially entities that describe or represent something.
 An example of an object in C++ is `cout`, which represents the console output.[^3]
 
 ---
+#### *Ordered pair*
+#DTG 
+
+[[3-Cartesian Product (Block 1.2)#An ordered pair|see also]]
+
+---
+
 
 ## P
 ---
@@ -655,7 +662,11 @@ printf("%d\n", *p); // Output: 10 (value at address p is 10)
 ## R
 ---
 #### *Recursion*
+#coding #DTG 
 
+---
+#### Relations
+#DTG
 
 ---
 
