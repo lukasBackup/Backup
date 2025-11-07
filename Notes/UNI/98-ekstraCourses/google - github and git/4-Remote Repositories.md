@@ -1,4 +1,4 @@
-Remote repositories comes in all sorts of ways. Github, gitlab, gitbucket and so on. Likewise its possible to host it yourself on your own server.
+Remote repositories comes in all sorts of ways. GitHub, gitlab, gitbucket and so on. Likewise its possible to host it yourself on your own server.
 By hosting on your own network you get the benefit of increased privacy, control, and customization.
 
 ![[Backup/Notes/BigPile/99_assets/Img/WorkflowExplained.png]]

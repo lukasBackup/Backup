@@ -1,4 +1,4 @@
-Here we will look at more specifik tools that is used in github, but they still work most of the other tools.
+Here we will look at more specific tools that is used in GitHub, but they still work most of the other tools.
 
 ## Editing others projects
 We can edit others projects if we want to contribute. We can do that by using the pencil in github. When we do that github makes a `fork` for us.

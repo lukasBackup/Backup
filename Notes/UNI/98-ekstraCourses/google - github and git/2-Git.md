@@ -1,7 +1,7 @@
 ## What is Git?
 Git is an popular VCS tool created by Linus Torvalds, in 2005. He is a Finnish software engineer also known for starting Linux kernel. 
 Git was originally created to help manage developing the Linux kernel.
-Git can be used in many ways, you can use it standalone, with a tool like [github](https://www.github.com) or [gitlab](https://about.gitlab.com/free-trial/devsecops/?utm_medium=cpc&utm_source=google&utm_campaign=brand_apac_pr_rsa_br_exact_free-trial&utm_content=free-trial&_bt=654332970148&_bk=gitlab&_bm=e&_bn=g&_bg=75085129886&gad_source=1&gad_campaignid=2062214779&gbraid=0AAAAADcJCbc12x1Jyt37owMwIaffpI0cU&gclid=CjwKCAjw6s7CBhACEiwAuHQckp6qys77G7PyepGJA4adPnIzHzTW6KSgiML-zEhePiUDlhGaS71vCxoCCLcQAvD_BwE), offline or online, with http or with gits own protocol.
+Git can be used in many ways, you can use it standalone, with a tool like [github](https://www.github.com) or [gitlab](https://about.gitlab.com/free-trial/devsecops/?utm_medium=cpc&utm_source=google&utm_campaign=brand_apac_pr_rsa_br_exact_free-trial&utm_content=free-trial&_bt=654332970148&_bk=gitlab&_bm=e&_bn=g&_bg=75085129886&gad_source=1&gad_campaignid=2062214779&gbraid=0AAAAADcJCbc12x1Jyt37owMwIaffpI0cU&gclid=CjwKCAjw6s7CBhACEiwAuHQckp6qys77G7PyepGJA4adPnIzHzTW6KSgiML-zEhePiUDlhGaS71vCxoCCLcQAvD_BwE), offline or online, with HTTP or with gits own protocol.
 It's a dedicated protocol for accessing Git repositories, primarily for read-only operations. It operates on TCP port 9418 and is known for its simplicity and speed, particularly when dealing with large repositories
 
 The git progress consists of 3 steps, the Working tree, The [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*Staging area (index)*|staging area]] and the Git directory
