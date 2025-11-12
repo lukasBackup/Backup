@@ -41,3 +41,24 @@ cat your public key
 ``` bash
 cat ~/.ssh/id_ed25519.pub
 ```
+
+now add it to github
+**GitHub → Settings → SSH and GPG keys → New SSH key**
+Use authentication
+add a label
+and then paste your public key
+
+then test if you are connected
+``` bash
+`ssh -T git@github.com`
+```
+
+Now it should work :)
+if it does not it is properly because you have something in your repo if that is the case then go to step #
+else just do this:
+``` bash
+git push -u origin main
+```
+
+
+if you have something in your repo that is not in your remote repo then pull everything down.
