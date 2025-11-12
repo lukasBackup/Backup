@@ -213,6 +213,11 @@ Sync data, review changes that have been done in the [[4-Remote Repositories|rem
 git fetch
 ```
 
+Check the fetched data on a HEAD 
+``` bash
+
+```
+
 Merge origin master into local master
 ``` bash
 git merge origin/master
