@@ -245,4 +245,3 @@ git rebase --abort
 git rebase -i branchName
 ```
 
-
