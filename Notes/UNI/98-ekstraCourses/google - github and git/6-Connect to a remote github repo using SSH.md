@@ -17,7 +17,7 @@ if you have one of these files you already have one:
 id_rsa.pub
 id_ed25519.pub
 ```
-Then you can go to step #
+Then you can go to step [[#^5|5]]
 
 if you dont do this
 ``` bash
@@ -28,6 +28,7 @@ then write a passphrase: password1234
 and write it again
 
 then setup your agent
+^5
 ``` bash
 eval "$(ssh-agent -s)"
 ```
@@ -54,7 +55,7 @@ then test if you are connected
 ```
 
 Now it should work :)
-if it does not it is properly because you have something in your repo if that is the case then go to step #
+if it does not it is properly because you have something in your repo if that is the case then go to step [[#^2|2]]
 else just do this:
 ``` bash
 git push -u origin main
@@ -62,3 +63,15 @@ git push -u origin main
 
 
 if you have something in your repo that is not in your remote repo then pull everything down.
+``` bash
+git pull -u origin main
+```
+
+if there is an merge conflict then fuck. If it matters you need to merge it in if it is not important try things in this order! 
+^2
+``` bash
+git push --set-upstream origin main
+git pull origin main --no-rebase
+git push origin main --rebase
+git push origin main --force
+```
