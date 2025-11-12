@@ -51,3 +51,7 @@ Insted of using a merge when we are having a [[2-Git#Merging|three-way merge]], 
 A typical approach to check if a teammate have make some changes to the remote branch is by fetching the content, then we would be able to see if there will appear a [[2-Git#Merging|three-way merge]]. If it does we can try to `rebase` but that can make an conflict. If that happens we will look at the effected files.
 After everything is okay we can [[3-Using git#^addToStag|add]] the file again and then continue the rebase, 
 `git rebase --continue`. 
+
+
+
+
