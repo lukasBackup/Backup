@@ -13,6 +13,31 @@ ls -la ~/.ssh
 ``` 
 
 if you have one of these files you already have one:
+```
+id_rsa.pub
+id_ed25519.pub
+```
+Then you can go to step #
 
+if you dont do this
+``` bash
+ssh-keygen -t ed25519 -C "YourMain@mail.com"
+```
+Then press enter once
+then write a passphrase: password1234
+and write it again
 
-``
+then setup your agent
+``` bash
+eval "$(ssh-agent -s)"
+```
+
+then add the key / making public key
+``` bash
+ssh-add ~/.ssh/id_ed25519 
+```
+
+cat your public key
+``` bash
+cat ~/.ssh/id_ed25519.pub
+```
