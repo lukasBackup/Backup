@@ -55,7 +55,7 @@ then test if you are connected
 ```
 
 Now it should work :)
-if it does not it is properly because you have something in your repo if that is the case then go to step [[#^2|2]]
+if it does not it is properly because you have something in your repo if that is the case then go to step [[#^12|12]]
 else just do this:
 ``` bash
 git push -u origin main
@@ -68,7 +68,7 @@ git pull -u origin main
 ```
 
 if there is an merge conflict then fuck. If it matters you need to merge it in if it is not important try things in this order! 
-^2
+^12
 ``` bash
 git push --set-upstream origin main
 git pull origin main --no-rebase
