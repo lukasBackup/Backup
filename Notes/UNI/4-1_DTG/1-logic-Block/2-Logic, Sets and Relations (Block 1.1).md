@@ -499,3 +499,20 @@ lets take the same examples of elements.
 its important to understand we can see them as and gate and or gates.
 we can see $A \cap (B \cup C)$ as $A \land (B \lor C)$ That means when we look at elements we just say:
 "When B or C has the elements ($B \cup C$) = true and then to make the full sentence true we just need to add the A so: **When A is present and ether B or C is present $A \cap (B \cup C) = TRUE$** ".
+
+
+
+
+
+
+
+
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2025.11.14 - 12.47pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
