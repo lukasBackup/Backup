@@ -508,11 +508,3 @@ we can see $A \cap (B \cup C)$ as $A \land (B \lor C)$ That means when we look a
 
 
 
-```handdrawn-ink
-{
-	"versionAtEmbed": "0.3.4",
-	"filepath": "Ink/Drawing/2025.11.14 - 12.47pm.drawing",
-	"width": 500,
-	"aspectRatio": 1
-}
-```
