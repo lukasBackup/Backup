@@ -55,6 +55,10 @@ then test if you are connected
 ```
 
 Now it should work :)
+``` bash
+git remote add origin git@github.com:username/repo.git
+```
+
 if it does not it is properly because you have something in your repo if that is the case then go to step [[#^12|12]]
 else just do this:
 ``` bash
