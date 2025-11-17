@@ -79,3 +79,12 @@ git pull origin main --no-rebase
 git push origin main --rebase
 git push origin main --force
 ```
+
+``` mermaid
+mindmap
+	root((example))
+		nicolai
+		lukas
+			gruppe 6	
+``` 
+
