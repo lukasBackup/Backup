@@ -85,3 +85,29 @@ git push origin main --force
 
 
 
+```mermaid
+flowchart TD
+
+A([Start Application]) --> B[Load Parking Lot Matrix]
+B --> C[Load Taken Spots From File]
+C --> D[Initialize Raylib GUI]
+
+D --> E[/User Inputs Car Data: plate size type/]
+E --> F[Fetch Car Details From Database]
+
+F --> G{Run Car Fit Checker}
+G -->|Not Fit| H[Show Error Message]
+G -->|Fit| I[Calculate Lot Scores]
+
+I --> J[Select Best Lot]
+J --> K[Mark Lot As Taken And Save]
+
+K --> L[Update GUI With Assigned Spot]
+L --> M[Predict Busy Hours Optional]
+
+M --> N[Next Action]
+N -->|Add Another Car| E
+N -->|Exit Program| O([Save And Close])
+
+``` 
+
