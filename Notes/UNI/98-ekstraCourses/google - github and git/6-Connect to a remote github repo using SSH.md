@@ -86,3 +86,98 @@ git push origin main --force
 
 
 
+``` mermaid
+flowchart TD
+
+%% Input Phase
+A[Start Application] --> B[Load Parking Lot Matrix]
+B --> C[Load taken spots from CSV / file]
+C --> D[Initialize Raylib GUI]
+
+D --> E[User Inputs Car Data\n- plate\n- size (small/med/large)\n- type (normal/EV/handicapped)\n- prefs]
+E --> F[Fetch car details\nfrom plate API/db]
+
+F --> G[Car Fit Checker]
+G -->|Invalid / cannot fit| H[Show error in GUI\nUser must change settings]
+G -->|Valid| I[Calculate lot scores]
+
+I --> J[Assigner selects best lot\n(highest score)]
+J --> K[Mark lot as taken\nin matrix + file]
+
+K --> L[Update GUI\nhighlight assigned spot]
+L --> M[Predict busy hours\n(optional ML/statistics)]
+
+M --> N[Wait for next action]
+N -->|Add another car| E
+N -->|Exit| O[Save all data and stop]
+
+```
+
+
+``` mermaid
+classDiagram
+
+class Car {
+    +char plate[16]
+    +bool is_small
+    +bool is_medium
+    +bool is_large
+    +int distance_to_uni
+    +int distance_to_exit
+    +enum Type { NORMAL, EV, HANDICAPPED }
+}
+
+class ParkingLot {
+    +int rows
+    +int cols
+    +LotCell matrix[][]
+    +load_from_file()
+    +save_to_file()
+    +mark_taken(row, col)
+}
+
+class LotCell {
+    +enum Type { ROAD, OBSTACLE, NORMAL, EV, HANDICAPPED }
+    +bool taken
+    +int score
+}
+
+class CarFitChecker {
+    +bool can_fit(Car, LotCell)
+    +bool is_correct_type(Car, LotCell)
+}
+
+class Assigner {
+    +int calculate_score(Car, LotCell)
+    +LotCell* find_best_lot(Car, ParkingLot)
+}
+
+class GUIManager {
+    +init_window()
+    +draw_parking_matrix()
+    +draw_car_input_form()
+    +show_error()
+    +highlight_spot()
+}
+
+class BusyHourPredictor {
+    +load_history()
+    +predict_peak_hours()
+}
+
+class Main {
+    +main()
+}
+
+Car --> CarFitChecker : "checked by"
+Car --> Assigner : "used by"
+Assigner --> ParkingLot : "scans matrix"
+ParkingLot --> LotCell : "* contains *"
+Main --> GUIManager : "initializes"
+Main --> ParkingLot : "loads"
+Main --> Assigner : "calls"
+Main --> BusyHourPredictor : "optional statistics"
+GUIManager --> ParkingLot : "visualizes"
+GUIManager --> LotCell : "renders"
+
+``` 
