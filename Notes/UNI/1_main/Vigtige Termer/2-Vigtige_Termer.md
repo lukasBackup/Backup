@@ -665,6 +665,11 @@ def function(parameter)
 ```
 
 ---
+#### *PCNF - Principle Conjunctive Normal Form*
+#DTG
+
+See a
+----
 #### *PDNF - Principal Disjunctive Normal form*
 #DTG 
 

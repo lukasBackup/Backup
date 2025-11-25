@@ -19,10 +19,16 @@ Principal Disjunctive Normal form
 ## With truth table
 What it to be true when one of them is true
 
+Same as saying P and True (T)
+
 
 ----
 # Definition of [[Backup/Notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*CNF - Conjunctive Normal Form*|CNF]]
 Conjunctive Normal Form
+
+----
+# Definition of PCNF
+Principle Conjunctive Normal Form
 
 
 ---
