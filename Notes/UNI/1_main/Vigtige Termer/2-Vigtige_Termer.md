@@ -668,7 +668,10 @@ def function(parameter)
 #### *PCNF - Principle Conjunctive Normal Form*
 #DTG
 
-See a
+
+
+[[3-Normal forms (4.4)|See also ]]
+
 ----
 #### *PDNF - Principal Disjunctive Normal form*
 #DTG 

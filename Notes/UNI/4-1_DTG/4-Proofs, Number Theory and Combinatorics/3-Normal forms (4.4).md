@@ -27,7 +27,7 @@ Same as saying P and True (T)
 Conjunctive Normal Form
 
 ----
-# Definition of PCNF
+# Definition of [[Backup/Notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*PCNF - Principle Conjunctive Normal Form*|PCNF]]
 Principle Conjunctive Normal Form
 
 
