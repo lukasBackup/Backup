@@ -37,3 +37,19 @@ Principle Conjunctive Normal Form
 > Minimal of times it is true
 
 
+```mermaid
+architecture-beta
+    service client(computer)[Client]
+
+    group api(cloud)[API]
+        service server(server)[API Server]
+        service db(database)[Car Database]
+    end
+
+    %% DATA FLOW
+    client:R -- L:server : "GET /cars?plate=ABC123"
+    server:B -- T:db : "Query: Find car by license plate"
+    db:T -- B:server : "Result: Car info"
+    server:L -- R:client : "JSON response"
+
+``` 
