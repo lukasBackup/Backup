@@ -431,15 +431,15 @@ $$
 
 | Term                       | Symbol            | LaTeX           |
 | -------------------------- | ----------------- | --------------- |
-|                            | $\lnot$           | \lnot           |
-|                            | $\land$           | \land           |
-|                            | $\lor$            | \lor            |
+| Logical NOT                | $\lnot$           | \lnot           |
+| Logical AND                | $\land$           | \land           |
+| Logical OR                 | $\lor$            | \lor            |
 | Logical XOR (exclusive or) | $\oplus$          | \oplus          |
-|                            | $\rightarrow$     | \rightarrow     |
-|                            | $\leftrightarrow$ | \leftrightarrow |
+| IF ... THEN                | $\rightarrow$     | \rightarrow     |
+| IF and ONLY IF             | $\leftrightarrow$ | \leftrightarrow |
 |                            | $\circ$           | \circ           |
 |                            | $\odot$           | \odot           |
-|                            | $\emptyset$       | \emptyset       |
+| Nothing                    | $\emptyset$       | \emptyset       |
 |                            | $\varnothing$     | \varnothing     |
 |                            | $\exists$         | \exists         |
 |                            | $\equiv$          | \equiv          |
