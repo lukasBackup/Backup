@@ -439,10 +439,10 @@ $$
 | IF and ONLY IF             | $\leftrightarrow$ | \leftrightarrow |
 |                            | $\circ$           | \circ           |
 |                            | $\odot$           | \odot           |
-| Nothing                    | $\emptyset$       | \emptyset       |
-|                            | $\varnothing$     | \varnothing     |
+| Empty element in set { }   | $\emptyset$       | \emptyset       |
+| Empty element in set { }   | $\varnothing$     | \varnothing     |
 |                            | $\exists$         | \exists         |
-|                            | $\equiv$          | \equiv          |
+| Equivalent                 | $\equiv$          | \equiv          |
 |                            |                   |                 |
 ### Unions
 
@@ -453,10 +453,10 @@ $$
 
 ### Sets
 
-| Term | Symbol       | LaTeX      |
-| ---- | ------------ | ---------- |
-|      | $\subset$    | \subset    |
-|      | $\subseteq$  | \subseteq  |
-|      | $\subsetneq$ | \subsetneq |
+| Term                     | Symbol       | LaTeX      |
+| ------------------------ | ------------ | ---------- |
+| In subset with           | $\subset$    | \subset    |
+| int subset or equal with | $\subseteq$  | \subseteq  |
+| Not in subset with       | $\subsetneq$ | \subsetneq |
 
 

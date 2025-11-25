@@ -664,7 +664,12 @@ def function(parameter)
 		print("Parameter is bigger than 0!")
 ```
 
+---
+#### *PDNF - Principal Disjunctive Normal form*
+#DTG 
 
+
+[[3-Normal forms (4.4)|See also]]
 
 ---
 #### *Pointers*
