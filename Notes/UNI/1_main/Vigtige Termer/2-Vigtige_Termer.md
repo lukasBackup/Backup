@@ -137,6 +137,14 @@ tekst her
 Windows command processor
 
 ---
+#### *CNF - Conjunctive Normal Form*
+#DTG
+
+[[3-Normal forms (4.4)|see more]]
+
+---
+
+
 #### *Conditionals*
 #coding 
 
@@ -190,6 +198,7 @@ Distributed means that each developer has a copy of the whole [[Git-Backup-notes
 
 ---
 #### *DNF - Disjunctive Normal Form*
+#DTG 
 
 [[3-Normal forms (4.4)|See more]]
 
