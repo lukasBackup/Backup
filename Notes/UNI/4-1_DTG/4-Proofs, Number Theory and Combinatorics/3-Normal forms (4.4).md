@@ -1,3 +1,5 @@
+[[NotesNormalforms.pdf|CheetSheet]]
+
 
 # Elementary conjuction 
 Types of propersitions

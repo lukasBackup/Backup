@@ -189,6 +189,12 @@ Contiguous Memory is defined as **a type of memory allocation where data is sto
 Distributed means that each developer has a copy of the whole [[Git-Backup-notes/BigPile/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
 
 ---
+#### *DNF - Disjunctive Normal Form*
+
+[[3-Normal forms (4.4)|See more]]
+
+----
+
 #### *DNS - Domain Name Server*
 #network
 
