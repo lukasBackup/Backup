@@ -36,3 +36,4 @@ Principle Conjunctive Normal Form
 > A minterm of n variables (...)
 > Minimal of times it is true
 
+
