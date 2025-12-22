@@ -172,7 +172,7 @@
 - **Relation**: A subset of the Cartesian product of sets. See [[11-Relations]]
 - **Relatively Prime**: Two integers with GCD equal to 1. See [[Number-Theory]]
 - **Rooted Tree**: A tree with a designated root vertex. See [[Trees]]
-- **RSA Cryptosystem**: A public-key cryptographic system. See [[Cryptography]]
+- **RSA Cryptosystem**: A public-key cryptographic system. See [[15-Cryptography]]
 
 ## S
 

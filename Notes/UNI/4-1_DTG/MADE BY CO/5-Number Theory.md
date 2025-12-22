@@ -471,7 +471,7 @@ ISBNs, credit cards, etc. use modular arithmetic for error detection.
 
 ### Cryptography
 
-See [[Cryptography]] for RSA and other applications.
+See [[15-Cryptography]] for RSA and other applications.
 
 ## Practice Problems
 
@@ -504,5 +504,5 @@ See [[Cryptography]] for RSA and other applications.
 
 - [[Logic-and-Proofs]] - Proof techniques used throughout
 - [[Induction-and-Recursion]] - Euclidean Algorithm is recursive
-- [[Cryptography]] - RSA encryption
+- [[15-Cryptography]] - RSA encryption
 - [[Algorithms]] - Efficient computation methods
