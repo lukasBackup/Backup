@@ -422,4 +422,4 @@ See [[Set-Theory]] for the set version.
 - [[Advanced-Counting]] - Generating functions
 - [[Sequences-and-Summations]] - Binomial theorem
 - [[Graph-Theory]] - Counting paths and structures
-- [[Relations]] - Counting relations
+- [[11-Relations]] - Counting relations

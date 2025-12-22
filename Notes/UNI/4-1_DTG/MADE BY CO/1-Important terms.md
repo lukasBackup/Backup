@@ -5,7 +5,7 @@
 ## A
 
 - **Algorithm**: A finite set of precise instructions for performing a computation or solving a problem
-- **Antisymmetric Relation**: A relation R on a set A where if (a,b) ∈ R and (b,a) ∈ R, then a = b.  See [[Relations]]
+- **Antisymmetric Relation**: A relation R on a set A where if (a,b) ∈ R and (b,a) ∈ R, then a = b.  See [[11-Relations]]
 - **Argument**: A sequence of statements that end with a conclusion
 - **Arithmetic Sequence**: A sequence where each term differs from the previous by a constant.  See [[Sequences-and-Summations]]
 - **Asymptotic Notation**:  Notation used to describe the limiting behavior of a function.  See [[Algorithms]]
@@ -15,7 +15,7 @@
 - **Basis Step**: The initial step in a proof by mathematical induction.  See [[Induction-and-Recursion]]
 - **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[Logic-and-Proofs]]
 - **Bijection**: A function that is both one-to-one and onto. See [[4-Functions]]
-- **Binary Relation**: A relation between two sets.  See [[Relations]]
+- **Binary Relation**: A relation between two sets.  See [[11-Relations]]
 - **Binary Tree**: A rooted tree where each vertex has at most two children. See [[Trees]]
 - **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[Counting-Principles]]
 - **Binomial Theorem**: $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. See [[Advanced-Counting]]
@@ -66,8 +66,8 @@
 
 - **Edge**: A connection between two vertices in a graph.  See [[Graph-Theory]]
 - **Empty Set**: The set with no elements, denoted ∅. See [[Set-Theory]]
-- **Equivalence Class**: The set of all elements related to a given element under an equivalence relation. See [[Relations]]
-- **Equivalence Relation**: A relation that is reflexive, symmetric, and transitive. See [[Relations]]
+- **Equivalence Class**: The set of all elements related to a given element under an equivalence relation. See [[11-Relations]]
+- **Equivalence Relation**: A relation that is reflexive, symmetric, and transitive. See [[11-Relations]]
 - **Euclidean Algorithm**: An algorithm for computing the GCD of two integers. See [[Number-Theory]]
 - **Euler Circuit**: A circuit that uses every edge exactly once. See [[Graph-Theory]]
 - **Euler Path**: A path that uses every edge exactly once. See [[Graph-Theory]]
@@ -95,7 +95,7 @@
 - **Hamilton Circuit**: A circuit that visits every vertex exactly once. See [[Graph-Theory]]
 - **Hamilton Path**: A path that visits every vertex exactly once. See [[Graph-Theory]]
 - **Hashing**: A technique for storing and retrieving data. See [[Algorithms]]
-- **Hasse Diagram**: A graphical representation of a partial order. See [[Relations]]
+- **Hasse Diagram**: A graphical representation of a partial order. See [[11-Relations]]
 - **Huffman Coding**: An optimal prefix code for data compression. See [[Trees]]
 
 ## I
@@ -106,7 +106,7 @@
 - **Injection (One-to-One)**: A function where different inputs map to different outputs. See [[4-Functions]]
 - **Intersection**:  A ∩ B = {x | x ∈ A and x ∈ B}. See [[Set-Theory]]
 - **Inverse Function**: If f:  A → B is bijective, f^{-1}: B → A reverses the mapping. See [[4-Functions]]
-- **Inverse Relation**: The relation R^{-1} = {(b,a) | (a,b) ∈ R}. See [[Relations]]
+- **Inverse Relation**: The relation R^{-1} = {(b,a) | (a,b) ∈ R}. See [[11-Relations]]
 - **Isomorphism**: A structure-preserving bijection between graphs. See [[Graph-Theory]]
 
 ## K
@@ -126,7 +126,7 @@
 
 - **Master Theorem**: A method for solving recurrence relations. See [[Algorithms]]
 - **Mathematical Induction**: A proof technique for statements indexed by natural numbers. See [[Induction-and-Recursion]]
-- **Matrix**: A rectangular array of numbers. See [[Relations]]
+- **Matrix**: A rectangular array of numbers. See [[11-Relations]]
 - **Modular Arithmetic**: Arithmetic performed with congruences. See [[Number-Theory]]
 - **Modus Ponens**: From p → q and p, we can conclude q. See [[Logic-and-Proofs]]
 - **Modus Tollens**: From p → q and ¬q, we can conclude ¬p. See [[Logic-and-Proofs]]
@@ -135,7 +135,7 @@
 ## N
 
 - **Negation**: The logical NOT operation, denoted ¬p. See [[Logic-and-Proofs]]
-- **n-ary Relation**: A relation among n sets. See [[Relations]]
+- **n-ary Relation**: A relation among n sets. See [[11-Relations]]
 
 ## O
 
@@ -144,13 +144,13 @@
 
 ## P
 
-- **Partial Order**: A relation that is reflexive, antisymmetric, and transitive. See [[Relations]]
+- **Partial Order**: A relation that is reflexive, antisymmetric, and transitive. See [[11-Relations]]
 - **Partition**:  A collection of disjoint nonempty subsets whose union is the entire set. See [[Set-Theory]]
 - **Path**: A sequence of edges connecting vertices.  See [[Graph-Theory]]
 - **Permutation**: An ordered arrangement of r objects from n objects, denoted P(n,r). See [[Counting-Principles]]
 - **Pigeonhole Principle**: If n+1 objects are placed in n boxes, some box contains at least 2 objects. See [[Counting-Principles]]
 - **Planar Graph**: A graph that can be drawn without edge crossings. See [[Graph-Theory]]
-- **Poset (Partially Ordered Set)**: A set with a partial order. See [[Relations]]
+- **Poset (Partially Ordered Set)**: A set with a partial order. See [[11-Relations]]
 - **Power Set**: The set of all subsets of a set A, denoted P(A). See [[Set-Theory]]
 - **Predicate**: A statement involving variables that becomes a proposition when values are assigned. See [[Logic-and-Proofs]]
 - **Prime Number**: An integer greater than 1 divisible only by 1 and itself. See [[Number-Theory]]
@@ -168,8 +168,8 @@
 - **Range**: The set of outputs of a function. See [[4-Functions]]
 - **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[Induction-and-Recursion]]
 - **Recursion**:  Defining something in terms of itself. See [[Induction-and-Recursion]]
-- **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[Relations]]
-- **Relation**: A subset of the Cartesian product of sets. See [[Relations]]
+- **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[11-Relations]]
+- **Relation**: A subset of the Cartesian product of sets. See [[11-Relations]]
 - **Relatively Prime**: Two integers with GCD equal to 1. See [[Number-Theory]]
 - **Rooted Tree**: A tree with a designated root vertex. See [[Trees]]
 - **RSA Cryptosystem**: A public-key cryptographic system. See [[Cryptography]]
@@ -185,14 +185,14 @@
 - **Summation**: $\sum_{i=m}^{n} a_i = a_m + a_{m+1} + ...  + a_n$. See [[Sequences-and-Summations]]
 - **Surjection**: See Onto
 - **Symmetric Difference**: A ⊕ B = (A - B) ∪ (B - A). See [[Set-Theory]]
-- **Symmetric Relation**: A relation R where if (a,b) ∈ R, then (b,a) ∈ R. See [[Relations]]
+- **Symmetric Relation**: A relation R where if (a,b) ∈ R, then (b,a) ∈ R. See [[11-Relations]]
 
 ## T
 
 - **Tautology**: A proposition that is always true. See [[Logic-and-Proofs]]
 - **Topological Sorting**: A linear ordering of vertices in a directed acyclic graph. See [[Graph-Theory]]
-- **Total Order**: A partial order where every pair of elements is comparable. See [[Relations]]
-- **Transitive Relation**: A relation R where if (a,b) ∈ R and (b,c) ∈ R, then (a,c) ∈ R. See [[Relations]]
+- **Total Order**: A partial order where every pair of elements is comparable. See [[11-Relations]]
+- **Transitive Relation**: A relation R where if (a,b) ∈ R and (b,c) ∈ R, then (a,c) ∈ R. See [[11-Relations]]
 - **Tree**: A connected graph with no cycles. See [[Trees]]
 - **Truth Table**: A table showing truth values of a compound proposition. See [[Logic-and-Proofs]]
 
@@ -216,4 +216,4 @@
 
 ## Z
 
-- **Zero-One Matrix**: A matrix with entries only 0 or 1, used to represent relations. See [[Relations]]
+- **Zero-One Matrix**: A matrix with entries only 0 or 1, used to represent relations. See [[11-Relations]]

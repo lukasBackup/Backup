@@ -357,7 +357,7 @@ See [[Algorithms]] for Big-O notation and comparing function growth rates.
 ## Related Topics
 
 - [[Set-Theory]] - Functions map between sets
-- [[Relations]] - Functions are special relations
+- [[11-Relations]] - Functions are special relations
 - [[Sequences-and-Summations]] - Sequences are functions
 - [[Algorithms]] - Function growth rates
 - [[Graph-Theory]] - Graph as a term has multiple meanings

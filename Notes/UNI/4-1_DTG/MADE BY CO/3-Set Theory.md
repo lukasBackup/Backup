@@ -408,6 +408,6 @@ To prove A = B, show A ⊆ B and B ⊆ A.
 
 - [[Logic-and-Proofs]] - Logical foundations for set operations
 - [[4-Functions]] - Sets are domains and codomains
-- [[Relations]] - Relations are subsets of Cartesian products
+- [[11-Relations]] - Relations are subsets of Cartesian products
 - [[Counting-Principles]] - Counting elements in sets
 - [[Discrete-Probability]] - Sample spaces are sets
