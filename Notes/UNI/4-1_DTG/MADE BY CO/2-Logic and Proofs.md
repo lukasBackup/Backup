@@ -23,6 +23,7 @@
 > The **negation** of a proposition p, denoted ¬p, has the opposite truth value of p. 
 
 **Truth Table:**
+
 | p | ¬p |
 |---|-----|
 | T | F   |
@@ -54,7 +55,6 @@
 | T   | F   | T     |
 | F   | T   | T     |
 | F   | F   | F     |
-|     |     |       |
 
 #### Conditional (→)
 
