@@ -47,12 +47,14 @@
 > The **disjunction** of p and q, denoted p ∨ q (read "p or q"), is true when at least one of p or q is true. 
 
 **Truth Table:**
-| p | q | p ∨ q |
-|---|---|-------|
-| T | T | T     |
-| T | F | T     |
-| F | T | T     |
-| F | F | F     |
+
+| p   | q   | p ∨ q |
+| --- | --- | ----- |
+| T   | T   | T     |
+| T   | F   | T     |
+| F   | T   | T     |
+| F   | F   | F     |
+|     |     |       |
 
 #### Conditional (→)
 
