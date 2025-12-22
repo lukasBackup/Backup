@@ -1,0 +1,219 @@
+
+> [!note] Comprehensive Glossary
+> Key terms and definitions from Discrete Mathematics and Its Applications by Kenneth Rosen
+
+## A
+
+- **Algorithm**: A finite set of precise instructions for performing a computation or solving a problem
+- **Antisymmetric Relation**: A relation R on a set A where if (a,b) ∈ R and (b,a) ∈ R, then a = b.  See [[Relations]]
+- **Argument**: A sequence of statements that end with a conclusion
+- **Arithmetic Sequence**: A sequence where each term differs from the previous by a constant.  See [[Sequences-and-Summations]]
+- **Asymptotic Notation**:  Notation used to describe the limiting behavior of a function.  See [[Algorithms]]
+
+## B
+
+- **Basis Step**: The initial step in a proof by mathematical induction.  See [[Induction-and-Recursion]]
+- **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[Logic-and-Proofs]]
+- **Bijection**: A function that is both one-to-one and onto. See [[Functions]]
+- **Binary Relation**: A relation between two sets.  See [[Relations]]
+- **Binary Tree**: A rooted tree where each vertex has at most two children. See [[Trees]]
+- **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[Counting-Principles]]
+- **Binomial Theorem**: $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. See [[Advanced-Counting]]
+- **Bipartite Graph**: A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. See [[Graph-Theory]]
+- **Boolean Algebra**: An algebraic structure that captures essential properties of set and logic operations. See [[Boolean-Algebra]]
+- **Boolean Variable**: A variable that can have only two values: true (1) or false (0). See [[Boolean-Algebra]]
+
+## C
+
+- **Cardinality**: The number of elements in a set. See [[Set-Theory]]
+- **Cartesian Product**: For sets A and B, A × B = {(a,b) | a ∈ A and b ∈ B}.  See [[Set-Theory]]
+- **Ceiling Function**: ⌈x⌉ is the smallest integer greater than or equal to x. See [[Functions]]
+- **Chinese Remainder Theorem**: A theorem about solving systems of congruences. See [[Number-Theory]]
+- **Chromatic Number**: The minimum number of colors needed to color a graph.  See [[Graph-Theory]]
+- **Circuit**: A path that begins and ends at the same vertex. See [[Graph-Theory]]
+- **Combination**: A selection of r objects from n objects without regard to order, denoted $\binom{n}{r}$ or C(n,r). See [[Counting-Principles]]
+- **Complement**: The complement of a set A (denoted Ā) contains all elements not in A. See [[Set-Theory]]
+- **Complete Graph**: A graph where every pair of distinct vertices is connected by an edge (denoted K_n). See [[Graph-Theory]]
+- **Composite Number**: An integer greater than 1 that is not prime. See [[Number-Theory]]
+- **Composition of Functions**: If f:  A → B and g: B → C, then g ∘ f: A → C. See [[Functions]]
+- **Conditional Statement**: A statement of the form "if p, then q", denoted p → q. See [[Logic-and-Proofs]]
+- **Congruence**:  a ≡ b (mod m) means m divides (a - b). See [[Number-Theory]]
+- **Conjunction**: The logical AND operation, denoted p ∧ q. See [[Logic-and-Proofs]]
+- **Connected Graph**: A graph where there is a path between every pair of vertices. See [[Graph-Theory]]
+- **Contradiction**: A proposition that is always false. See [[Logic-and-Proofs]]
+- **Contrapositive**: The contrapositive of p → q is ¬q → ¬p. See [[Logic-and-Proofs]]
+- **Converse**: The converse of p → q is q → p. See [[Logic-and-Proofs]]
+- **Countable Set**: A set that is finite or has the same cardinality as the set of positive integers. See [[Set-Theory]]
+- **Cycle**: A circuit that does not repeat vertices (except first and last). See [[Graph-Theory]]
+
+## D
+
+- **De Morgan's Laws**: ¬(p ∧ q) ≡ ¬p ∨ ¬q and ¬(p ∨ q) ≡ ¬p ∧ ¬q. See [[Logic-and-Proofs]]
+- **Degree of a Vertex**: The number of edges incident with a vertex. See [[Graph-Theory]]
+- **Depth-First Search (DFS)**: A graph traversal algorithm.  See [[Graph-Theory]]
+- **Derangement**: A permutation where no element appears in its original position. See [[Advanced-Counting]]
+- **Difference of Sets**: A - B = {x | x ∈ A and x ∉ B}.  See [[Set-Theory]]
+- **Digraph**: A directed graph. See [[Graph-Theory]]
+- **Dijkstra's Algorithm**: An algorithm for finding shortest paths.  See [[Algorithms]]
+- **Direct Proof**: A proof that starts with hypotheses and uses logical steps to reach the conclusion. See [[Logic-and-Proofs]]
+- **Disjunction**: The logical OR operation, denoted p ∨ q. See [[Logic-and-Proofs]]
+- **Disjoint Sets**: Sets with no elements in common. See [[Set-Theory]]
+- **Divide and Conquer**: An algorithm design technique.  See [[Algorithms]]
+- **Divisibility**: a divides b (written a | b) if b = ak for some integer k. See [[Number-Theory]]
+- **Domain**: The set of inputs for a function. See [[Functions]]
+
+## E
+
+- **Edge**: A connection between two vertices in a graph.  See [[Graph-Theory]]
+- **Empty Set**: The set with no elements, denoted ∅. See [[Set-Theory]]
+- **Equivalence Class**: The set of all elements related to a given element under an equivalence relation. See [[Relations]]
+- **Equivalence Relation**: A relation that is reflexive, symmetric, and transitive. See [[Relations]]
+- **Euclidean Algorithm**: An algorithm for computing the GCD of two integers. See [[Number-Theory]]
+- **Euler Circuit**: A circuit that uses every edge exactly once. See [[Graph-Theory]]
+- **Euler Path**: A path that uses every edge exactly once. See [[Graph-Theory]]
+- **Existential Quantifier**: ∃x P(x) means "there exists an x such that P(x) is true". See [[Logic-and-Proofs]]
+
+## F
+
+- **Factorial**:  n! = n × (n-1) × ... × 2 × 1. See [[Counting-Principles]]
+- **Fermat's Little Theorem**: If p is prime and a is not divisible by p, then $a^{p-1} ≡ 1 \pmod{p}$. See [[Number-Theory]]
+- **Fibonacci Sequence**: F_0 = 0, F_1 = 1, F_n = F_{n-1} + F_{n-2}. See [[Sequences-and-Summations]]
+- **Floor Function**: ⌊x⌋ is the largest integer less than or equal to x.  See [[Functions]]
+- **Function**: A relation where each element of the domain is related to exactly one element of the codomain. See [[Functions]]
+- **Fundamental Theorem of Arithmetic**: Every integer greater than 1 can be uniquely factored into primes. See [[Number-Theory]]
+
+## G
+
+- **GCD (Greatest Common Divisor)**: The largest integer that divides both a and b. See [[Number-Theory]]
+- **Generating Function**: A formal power series used in counting.  See [[Advanced-Counting]]
+- **Geometric Sequence**: A sequence where each term is a constant multiple of the previous term. See [[Sequences-and-Summations]]
+- **Graph**: A structure G = (V, E) consisting of vertices V and edges E. See [[Graph-Theory]]
+- **Greedy Algorithm**: An algorithm that makes locally optimal choices.  See [[Algorithms]]
+
+## H
+
+- **Hamilton Circuit**: A circuit that visits every vertex exactly once. See [[Graph-Theory]]
+- **Hamilton Path**: A path that visits every vertex exactly once. See [[Graph-Theory]]
+- **Hashing**: A technique for storing and retrieving data. See [[Algorithms]]
+- **Hasse Diagram**: A graphical representation of a partial order. See [[Relations]]
+- **Huffman Coding**: An optimal prefix code for data compression. See [[Trees]]
+
+## I
+
+- **Inclusion-Exclusion Principle**: A counting technique for unions of sets. See [[Counting-Principles]]
+- **Induction Hypothesis**: The assumption in the inductive step of a proof by induction. See [[Induction-and-Recursion]]
+- **Inductive Step**: The step in mathematical induction where we prove P(k) → P(k+1). See [[Induction-and-Recursion]]
+- **Injection (One-to-One)**: A function where different inputs map to different outputs. See [[Functions]]
+- **Intersection**:  A ∩ B = {x | x ∈ A and x ∈ B}. See [[Set-Theory]]
+- **Inverse Function**: If f:  A → B is bijective, f^{-1}: B → A reverses the mapping. See [[Functions]]
+- **Inverse Relation**: The relation R^{-1} = {(b,a) | (a,b) ∈ R}. See [[Relations]]
+- **Isomorphism**: A structure-preserving bijection between graphs. See [[Graph-Theory]]
+
+## K
+
+- **Königsberg Bridge Problem**: The historical problem that led to graph theory. See [[Graph-Theory]]
+- **Kruskal's Algorithm**: A greedy algorithm for finding minimum spanning trees. See [[Trees]]
+
+## L
+
+- **LCM (Least Common Multiple)**: The smallest positive integer divisible by both a and b. See [[Number-Theory]]
+- **Leaf**:  A vertex of degree 1 in a tree.  See [[Trees]]
+- **Linear Congruence**: An equation of the form ax ≡ b (mod m). See [[Number-Theory]]
+- **Logic Gate**: An electronic circuit implementing a Boolean operation. See [[Boolean-Algebra]]
+- **Logical Equivalence**: Two propositions are equivalent if they have the same truth values.  See [[Logic-and-Proofs]]
+
+## M
+
+- **Master Theorem**: A method for solving recurrence relations. See [[Algorithms]]
+- **Mathematical Induction**: A proof technique for statements indexed by natural numbers. See [[Induction-and-Recursion]]
+- **Matrix**: A rectangular array of numbers. See [[Relations]]
+- **Modular Arithmetic**: Arithmetic performed with congruences. See [[Number-Theory]]
+- **Modus Ponens**: From p → q and p, we can conclude q. See [[Logic-and-Proofs]]
+- **Modus Tollens**: From p → q and ¬q, we can conclude ¬p. See [[Logic-and-Proofs]]
+- **Multigraph**: A graph that may have multiple edges between vertices. See [[Graph-Theory]]
+
+## N
+
+- **Negation**: The logical NOT operation, denoted ¬p. See [[Logic-and-Proofs]]
+- **n-ary Relation**: A relation among n sets. See [[Relations]]
+
+## O
+
+- **One-to-One Correspondence**: A bijection.  See [[Functions]]
+- **Onto (Surjection)**: A function where every element of the codomain is mapped to.  See [[Functions]]
+
+## P
+
+- **Partial Order**: A relation that is reflexive, antisymmetric, and transitive. See [[Relations]]
+- **Partition**:  A collection of disjoint nonempty subsets whose union is the entire set. See [[Set-Theory]]
+- **Path**: A sequence of edges connecting vertices.  See [[Graph-Theory]]
+- **Permutation**: An ordered arrangement of r objects from n objects, denoted P(n,r). See [[Counting-Principles]]
+- **Pigeonhole Principle**: If n+1 objects are placed in n boxes, some box contains at least 2 objects. See [[Counting-Principles]]
+- **Planar Graph**: A graph that can be drawn without edge crossings. See [[Graph-Theory]]
+- **Poset (Partially Ordered Set)**: A set with a partial order. See [[Relations]]
+- **Power Set**: The set of all subsets of a set A, denoted P(A). See [[Set-Theory]]
+- **Predicate**: A statement involving variables that becomes a proposition when values are assigned. See [[Logic-and-Proofs]]
+- **Prime Number**: An integer greater than 1 divisible only by 1 and itself. See [[Number-Theory]]
+- **Principle of Inclusion-Exclusion**: See Inclusion-Exclusion Principle
+- **Proof by Contradiction**:  Assume the negation and derive a contradiction. See [[Logic-and-Proofs]]
+- **Proof by Contraposition**: Prove ¬q → ¬p instead of p → q. See [[Logic-and-Proofs]]
+- **Proposition**: A declarative statement that is either true or false. See [[Logic-and-Proofs]]
+
+## Q
+
+- **Quantifier**: A symbol that expresses the extent to which a predicate is true (∀, ∃). See [[Logic-and-Proofs]]
+
+## R
+
+- **Range**: The set of outputs of a function. See [[Functions]]
+- **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[Induction-and-Recursion]]
+- **Recursion**:  Defining something in terms of itself. See [[Induction-and-Recursion]]
+- **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[Relations]]
+- **Relation**: A subset of the Cartesian product of sets. See [[Relations]]
+- **Relatively Prime**: Two integers with GCD equal to 1. See [[Number-Theory]]
+- **Rooted Tree**: A tree with a designated root vertex. See [[Trees]]
+- **RSA Cryptosystem**: A public-key cryptographic system. See [[Cryptography]]
+
+## S
+
+- **Sequence**: An ordered list of elements. See [[Sequences-and-Summations]]
+- **Set**: A collection of distinct objects. See [[Set-Theory]]
+- **Simple Graph**: A graph with no loops or multiple edges. See [[Graph-Theory]]
+- **Spanning Tree**: A subgraph that is a tree and includes all vertices. See [[Trees]]
+- **Strong Induction**:  Induction where the inductive hypothesis assumes P(j) for all j ≤ k. See [[Induction-and-Recursion]]
+- **Subset**: A ⊆ B means every element of A is in B. See [[Set-Theory]]
+- **Summation**: $\sum_{i=m}^{n} a_i = a_m + a_{m+1} + ...  + a_n$. See [[Sequences-and-Summations]]
+- **Surjection**: See Onto
+- **Symmetric Difference**: A ⊕ B = (A - B) ∪ (B - A). See [[Set-Theory]]
+- **Symmetric Relation**: A relation R where if (a,b) ∈ R, then (b,a) ∈ R. See [[Relations]]
+
+## T
+
+- **Tautology**: A proposition that is always true. See [[Logic-and-Proofs]]
+- **Topological Sorting**: A linear ordering of vertices in a directed acyclic graph. See [[Graph-Theory]]
+- **Total Order**: A partial order where every pair of elements is comparable. See [[Relations]]
+- **Transitive Relation**: A relation R where if (a,b) ∈ R and (b,c) ∈ R, then (a,c) ∈ R. See [[Relations]]
+- **Tree**: A connected graph with no cycles. See [[Trees]]
+- **Truth Table**: A table showing truth values of a compound proposition. See [[Logic-and-Proofs]]
+
+## U
+
+- **Union**: A ∪ B = {x | x ∈ A or x ∈ B}. See [[Set-Theory]]
+- **Universal Quantifier**: ∀x P(x) means "for all x, P(x) is true". See [[Logic-and-Proofs]]
+- **Universal Set**: The set containing all objects under consideration. See [[Set-Theory]]
+
+## V
+
+- **Vacuous Proof**: A proof of p → q by showing p is false. See [[Logic-and-Proofs]]
+- **Venn Diagram**: A diagram using circles to represent sets. See [[Set-Theory]]
+- **Vertex**: A node in a graph. See [[Graph-Theory]]
+
+## W
+
+- **Walk**: A sequence of vertices where consecutive vertices are adjacent. See [[Graph-Theory]]
+- **Well-Ordering Property**: Every nonempty set of nonnegative integers has a least element. See [[Number-Theory]]
+- **Weighted Graph**: A graph with numbers assigned to edges. See [[Graph-Theory]]
+
+## Z
+
+- **Zero-One Matrix**: A matrix with entries only 0 or 1, used to represent relations. See [[Relations]]
