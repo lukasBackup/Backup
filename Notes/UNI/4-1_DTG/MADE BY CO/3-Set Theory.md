@@ -407,7 +407,7 @@ To prove A = B, show A ⊆ B and B ⊆ A.
 ## Related Topics
 
 - [[Logic-and-Proofs]] - Logical foundations for set operations
-- [[Functions]] - Sets are domains and codomains
+- [[4-Functions]] - Sets are domains and codomains
 - [[Relations]] - Relations are subsets of Cartesian products
 - [[Counting-Principles]] - Counting elements in sets
 - [[Discrete-Probability]] - Sample spaces are sets

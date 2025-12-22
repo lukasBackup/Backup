@@ -14,7 +14,7 @@
 
 - **Basis Step**: The initial step in a proof by mathematical induction.  See [[Induction-and-Recursion]]
 - **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[Logic-and-Proofs]]
-- **Bijection**: A function that is both one-to-one and onto. See [[Functions]]
+- **Bijection**: A function that is both one-to-one and onto. See [[4-Functions]]
 - **Binary Relation**: A relation between two sets.  See [[Relations]]
 - **Binary Tree**: A rooted tree where each vertex has at most two children. See [[Trees]]
 - **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[Counting-Principles]]
@@ -27,7 +27,7 @@
 
 - **Cardinality**: The number of elements in a set. See [[Set-Theory]]
 - **Cartesian Product**: For sets A and B, A × B = {(a,b) | a ∈ A and b ∈ B}.  See [[Set-Theory]]
-- **Ceiling Function**: ⌈x⌉ is the smallest integer greater than or equal to x. See [[Functions]]
+- **Ceiling Function**: ⌈x⌉ is the smallest integer greater than or equal to x. See [[4-Functions]]
 - **Chinese Remainder Theorem**: A theorem about solving systems of congruences. See [[Number-Theory]]
 - **Chromatic Number**: The minimum number of colors needed to color a graph.  See [[Graph-Theory]]
 - **Circuit**: A path that begins and ends at the same vertex. See [[Graph-Theory]]
@@ -35,7 +35,7 @@
 - **Complement**: The complement of a set A (denoted Ā) contains all elements not in A. See [[Set-Theory]]
 - **Complete Graph**: A graph where every pair of distinct vertices is connected by an edge (denoted K_n). See [[Graph-Theory]]
 - **Composite Number**: An integer greater than 1 that is not prime. See [[Number-Theory]]
-- **Composition of Functions**: If f:  A → B and g: B → C, then g ∘ f: A → C. See [[Functions]]
+- **Composition of Functions**: If f:  A → B and g: B → C, then g ∘ f: A → C. See [[4-Functions]]
 - **Conditional Statement**: A statement of the form "if p, then q", denoted p → q. See [[Logic-and-Proofs]]
 - **Congruence**:  a ≡ b (mod m) means m divides (a - b). See [[Number-Theory]]
 - **Conjunction**: The logical AND operation, denoted p ∧ q. See [[Logic-and-Proofs]]
@@ -60,7 +60,7 @@
 - **Disjoint Sets**: Sets with no elements in common. See [[Set-Theory]]
 - **Divide and Conquer**: An algorithm design technique.  See [[Algorithms]]
 - **Divisibility**: a divides b (written a | b) if b = ak for some integer k. See [[Number-Theory]]
-- **Domain**: The set of inputs for a function. See [[Functions]]
+- **Domain**: The set of inputs for a function. See [[4-Functions]]
 
 ## E
 
@@ -78,8 +78,8 @@
 - **Factorial**:  n! = n × (n-1) × ... × 2 × 1. See [[Counting-Principles]]
 - **Fermat's Little Theorem**: If p is prime and a is not divisible by p, then $a^{p-1} ≡ 1 \pmod{p}$. See [[Number-Theory]]
 - **Fibonacci Sequence**: F_0 = 0, F_1 = 1, F_n = F_{n-1} + F_{n-2}. See [[Sequences-and-Summations]]
-- **Floor Function**: ⌊x⌋ is the largest integer less than or equal to x.  See [[Functions]]
-- **Function**: A relation where each element of the domain is related to exactly one element of the codomain. See [[Functions]]
+- **Floor Function**: ⌊x⌋ is the largest integer less than or equal to x.  See [[4-Functions]]
+- **Function**: A relation where each element of the domain is related to exactly one element of the codomain. See [[4-Functions]]
 - **Fundamental Theorem of Arithmetic**: Every integer greater than 1 can be uniquely factored into primes. See [[Number-Theory]]
 
 ## G
@@ -103,9 +103,9 @@
 - **Inclusion-Exclusion Principle**: A counting technique for unions of sets. See [[Counting-Principles]]
 - **Induction Hypothesis**: The assumption in the inductive step of a proof by induction. See [[Induction-and-Recursion]]
 - **Inductive Step**: The step in mathematical induction where we prove P(k) → P(k+1). See [[Induction-and-Recursion]]
-- **Injection (One-to-One)**: A function where different inputs map to different outputs. See [[Functions]]
+- **Injection (One-to-One)**: A function where different inputs map to different outputs. See [[4-Functions]]
 - **Intersection**:  A ∩ B = {x | x ∈ A and x ∈ B}. See [[Set-Theory]]
-- **Inverse Function**: If f:  A → B is bijective, f^{-1}: B → A reverses the mapping. See [[Functions]]
+- **Inverse Function**: If f:  A → B is bijective, f^{-1}: B → A reverses the mapping. See [[4-Functions]]
 - **Inverse Relation**: The relation R^{-1} = {(b,a) | (a,b) ∈ R}. See [[Relations]]
 - **Isomorphism**: A structure-preserving bijection between graphs. See [[Graph-Theory]]
 
@@ -139,8 +139,8 @@
 
 ## O
 
-- **One-to-One Correspondence**: A bijection.  See [[Functions]]
-- **Onto (Surjection)**: A function where every element of the codomain is mapped to.  See [[Functions]]
+- **One-to-One Correspondence**: A bijection.  See [[4-Functions]]
+- **Onto (Surjection)**: A function where every element of the codomain is mapped to.  See [[4-Functions]]
 
 ## P
 
@@ -165,7 +165,7 @@
 
 ## R
 
-- **Range**: The set of outputs of a function. See [[Functions]]
+- **Range**: The set of outputs of a function. See [[4-Functions]]
 - **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[Induction-and-Recursion]]
 - **Recursion**:  Defining something in terms of itself. See [[Induction-and-Recursion]]
 - **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[Relations]]
