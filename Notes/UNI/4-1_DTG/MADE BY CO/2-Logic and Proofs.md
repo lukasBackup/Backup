@@ -24,10 +24,10 @@
 
 **Truth Table:**
 
-| p | ¬p |
-|---|-----|
-| T | F   |
-| F | T   |
+| p   | ¬p  |
+| --- | --- |
+| T   | F   |
+| F   | T   |
 
 #### Conjunction (∧)
 
@@ -36,12 +36,12 @@
 
 **Truth Table:**
 
-| p | q | p ∧ q |
-|---|---|-------|
-| T | T | T     |
-| T | F | F     |
-| F | T | F     |
-| F | F | F     |
+| p   | q   | p ∧ q |
+| --- | --- | ----- |
+| T   | T   | T     |
+| T   | F   | F     |
+| F   | T   | F     |
+| F   | F   | F     |
 
 #### Disjunction (∨)
 
