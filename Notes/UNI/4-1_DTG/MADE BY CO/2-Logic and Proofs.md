@@ -35,6 +35,7 @@
 > The **conjunction** of p and q, denoted p ∧ q (read "p and q"), is true when both p and q are true. 
 
 **Truth Table:**
+
 | p | q | p ∧ q |
 |---|---|-------|
 | T | T | T     |
@@ -64,6 +65,7 @@
 > - q is the **conclusion** (or consequent)
 
 **Truth Table:**
+
 | p | q | p → q |
 |---|---|-------|
 | T | T | T     |
@@ -93,6 +95,7 @@
 > The **biconditional statement** p ↔ q (read "p if and only if q") is true when p and q have the same truth value.
 
 **Truth Table:**
+
 | p | q | p ↔ q |
 |---|---|-------|
 | T | T | T     |
