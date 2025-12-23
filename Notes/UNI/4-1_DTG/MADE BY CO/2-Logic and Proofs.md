@@ -96,12 +96,12 @@
 
 **Truth Table:**
 
-| p | q | p ↔ q |
-|---|---|-------|
-| T | T | T     |
-| T | F | F     |
-| F | T | F     |
-| F | F | T     |
+| p   | q   | p ↔ q |
+| --- | --- | ----- |
+| T   | T   | T     |
+| T   | F   | F     |
+| F   | T   | F     |
+| F   | F   | T     |
 
 p ↔ q is equivalent to (p → q) ∧ (q → p)
 
