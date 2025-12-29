@@ -1,4 +1,4 @@
-# Dynamic Memory in C – Deep Dive
+
 
 Dynamic memory is where C gives you **maximum power and zero safety nets**. Mastering it means you can build flexible programs; misunderstanding it leads to crashes, leaks, and undefined behavior.
 
