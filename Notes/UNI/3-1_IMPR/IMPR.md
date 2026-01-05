@@ -1,4 +1,4 @@
-# IMPR – Dybdegående Samlet Overblik
+
 
 Dette dokument er et **komplet, struktureret og dybdegående overblik** over alt det centrale stof i IMPR (Imperativ Programmering i C), baseret på:
 
@@ -13,7 +13,7 @@ Dokumentet er skrevet som om det var opdelt i **flere Markdown‑filer**, men sa
 
 ---
 
-## 00-introduktion-imperativ-programmering.md
+## 00-introduktion-imperativ-programmering
 
 ### Hvad er imperativ programmering?
 
@@ -45,7 +45,7 @@ Dette er ikke matematik – det er en **tilstandsændring**.
 
 ---
 
-## 01-operatorer-grundlæggende.md
+## 01-operatorer-grundlæggende
 
 ### Aritmetiske operatorer
 
@@ -61,9 +61,9 @@ Dette er ikke matematik – det er en **tilstandsændring**.
 
 ### Assignment vs lighed
 
-- `=` tildeling
+- = tildeling
     
-- `==` sammenligning
+- == sammenligning
     
 
 ```c
@@ -80,7 +80,7 @@ x <<= 1;
 
 ---
 
-## 02-logiske-og-betingede-udtryk.md
+## 02-logiske-og-betingede-udtryk
 
 ### Logiske operatorer
 
@@ -107,7 +107,7 @@ int abs = x < 0 ? -x : x;
 
 ---
 
-## 03-kontrolstrukturer.md
+## 03-kontrolstrukturer
 
 ### if / else
 
@@ -138,7 +138,7 @@ for (int i = 0; i < n; i++)
 
 ---
 
-## 04-arrays-og-pointere.md
+## 04-arrays-og-pointere
 
 ### Arrays
 
@@ -174,7 +174,7 @@ void f(int a[][COLS]);
 
 ---
 
-## 05-pointeraritmetik-og-byteforståelse.md
+## 05-pointeraritmetik-og-byteforståelse
 
 ### Pointeraritmetik
 
@@ -195,7 +195,7 @@ Muliggør byte‑vis adgang
 
 ---
 
-## 06-funktioner.md
+## 06-funktioner
 
 ### Formelle vs aktuelle parametre
 
@@ -221,7 +221,7 @@ Bruges bl.a. i `qsort`
 
 ---
 
-## 07-sortering-og-algoritmer.md
+## 07-sortering-og-algoritmer
 
 ### Bubblesort
 
@@ -246,7 +246,7 @@ int cmp(const void *a, const void *b)
 
 ---
 
-## 08-dynamiske-datastrukturer-lister.md
+## 08-dynamiske-datastrukturer-lister
 
 ### Kædede lister
 
@@ -275,7 +275,7 @@ struct node {
 
 ---
 
-## 09-dynamiske-datastrukturer-traeer.md
+## 09-dynamiske-datastrukturer-traeer
 
 ### Træer som rekursive strukturer
 
@@ -304,7 +304,7 @@ struct tree {
 
 ---
 
-## 10-associative-arrays-og-hash.md
+## 10-associative-arrays-og-hash
 
 ### Problemet
 
@@ -326,7 +326,7 @@ Arrays kan ikke indekseres med tekst
 
 ---
 
-## 11-bitvise-operatorer-og-talsystemer.md
+## 11-bitvise-operatorer-og-talsystemer
 
 ### Talsystemer
 
@@ -352,7 +352,7 @@ flags |= 0x04;
 
 ---
 
-## 12-enums-og-symbolik.md
+## 12-enums-og-symbolik
 
 ### enum
 
@@ -373,7 +373,7 @@ Avanceret brug
 
 ---
 
-## 13-input-output.md
+## 13-input-output
 
 ### printf
 
@@ -395,7 +395,7 @@ scanf("%[^-]", code);
 
 ---
 
-## 14-sammenhaenge-og-helhed.md
+## 14-sammenhaenge-og-helhed
 
 Når du mestrer IMPR, mestrer du:
 
@@ -422,20 +422,3 @@ Dette er fundamentet for:
     
 
 ---
-
-## Afslutning
-
-Dette materiale svarer til et **fuldt kompendium**.
-
-👉 Næste skridt kan være:
-
-- Øvelsesopgaver pr. kapitel
-    
-- Visuelle memory‑diagrammer
-    
-- Eksamenstræning
-    
-- Sammenligning med Java / C++
-    
-
-Sig bare til 👍
