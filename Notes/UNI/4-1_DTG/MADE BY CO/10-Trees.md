@@ -647,8 +647,8 @@ See [[Algorithms]] and [[Graph-Theory]] for more details.
 
 ## Related Topics
 
-- [[Graph-Theory]] - Trees are special graphs
-- [[Algorithms]] - Tree traversal algorithms
-- [[Induction-and-Recursion]] - Trees defined recursively
-- [[Counting-Principles]] - Counting trees
+- [[9-Graph Theory]] - Trees are special graphs
+- [[12-Algorithms]] - Tree traversal algorithms
+- [[7-Induction and Recursion]] - Trees defined recursively
+- [[8-Counting Principles]] - Counting trees
 - [[11-Relations]] - Tree structures represent hierarchies

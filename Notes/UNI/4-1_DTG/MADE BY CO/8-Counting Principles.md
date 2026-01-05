@@ -417,9 +417,9 @@ See [[Set-Theory]] for the set version.
 
 ## Related Topics
 
-- [[Set-Theory]] - Counting sets and subsets
-- [[Discrete-Probability]] - Counting outcomes
-- [[Advanced-Counting]] - Generating functions
-- [[Sequences-and-Summations]] - Binomial theorem
-- [[Graph-Theory]] - Counting paths and structures
+- [[3-Set Theory]] - Counting sets and subsets
+- [[14-Discrete Probability]] - Counting outcomes
+- [[16-Advanced Counting]] - Generating functions
+- [[6-Sequences and Summations]] - Binomial theorem
+- [[9-Graph Theory]] - Counting paths and structures
 - [[11-Relations]] - Counting relations

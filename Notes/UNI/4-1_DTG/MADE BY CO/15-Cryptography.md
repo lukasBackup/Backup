@@ -463,8 +463,8 @@
 
 ## Related Topics
 
-- [[Number-Theory]] - Modular arithmetic, primes, GCD, Fermat's theorem
-- [[Discrete-Probability]] - Security analysis, birthday paradox
-- [[Algorithms]] - Fast exponentiation, computational complexity
-- [[Logic-and-Proofs]] - Proving correctness of protocols
-- [[Boolean-Algebra]] - Block ciphers, bit operations
+- [[5-Number Theory]] - Modular arithmetic, primes, GCD, Fermat's theorem
+- [[14-Discrete Probability]] - Security analysis, birthday paradox
+- [[12-Algorithms]] - Fast exponentiation, computational complexity
+- [[2-Logic and Proofs]] - Proving correctness of protocols
+- [[13-Boolean Algebra]] - Block ciphers, bit operations

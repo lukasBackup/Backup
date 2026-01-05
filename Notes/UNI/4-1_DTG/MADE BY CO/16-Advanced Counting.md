@@ -9,7 +9,7 @@
 > [!definition] Recurrence Relation
 > A recurrence relation expresses the n-th term of a sequence in terms of previous terms. 
 
-See [[Induction-and-Recursion]] for solving techniques.
+See [[7-Induction and Recursion]] for solving techniques.
 
 > [!example] Tiling Problem
 > **Problem:** In how many ways can you tile a 2×n board with 1×2 dominoes?

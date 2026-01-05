@@ -491,7 +491,7 @@ See [[Trees]] for heap data structure details.
 
 ### Huffman Coding
 
-See [[Trees]] for Huffman tree construction.
+See [[10-Trees]] for Huffman tree construction.
 
 **Greedy choice:** Always merge two nodes with smallest frequencies. 
 
@@ -500,7 +500,7 @@ See [[Trees]] for Huffman tree construction.
 
 ### Dijkstra's Algorithm
 
-See [[Graph-Theory]] for shortest path details.
+See [[9-Graph Theory]] for shortest path details.
 
 **Greedy choice:** Always extend path to nearest unvisited vertex.
 
@@ -509,7 +509,7 @@ See [[Graph-Theory]] for shortest path details.
 
 ### Kruskal's and Prim's Algorithms
 
-See [[Trees]] for minimum spanning tree details.
+See [[10-Trees]] for minimum spanning tree details.
 
 Both are greedy algorithms that find optimal MSTs.
 
@@ -610,14 +610,14 @@ Both are greedy algorithms that find optimal MSTs.
 
 ## Graph Algorithms
 
-See [[Graph-Theory]] for: 
+See [[9-Graph Theory]] for: 
 - Breadth-First Search (BFS): O(V + E)
 - Depth-First Search (DFS): O(V + E)
 - Dijkstra's Algorithm: O((V + E) log V)
 - Bellman-Ford:  O(VE)
 - Floyd-Warshall: O(V³)
 
-See [[Trees]] for:
+See [[10-Trees]] for:
 - Kruskal's Algorithm: O(E log E)
 - Prim's Algorithm: O(E log V)
 
@@ -678,9 +678,9 @@ See [[Trees]] for:
 
 ## Related Topics
 
-- [[Induction-and-Recursion]] - Analyzing recursive algorithms
-- [[Sequences-and-Summations]] - Summation analysis
-- [[Graph-Theory]] - Graph algorithms
-- [[Trees]] - Tree algorithms and data structures
-- [[Counting-Principles]] - Counting algorithm steps
-- [[Relations]] - Analyzing algorithm correctness
+- [[7-Induction and Recursion]] - Analyzing recursive algorithms
+- [[6-Sequences and Summations]] - Summation analysis
+- [[9-Graph Theory]] - Graph algorithms
+- [[10-Trees]] - Tree algorithms and data structures
+- [[8-Counting Principles]] - Counting algorithm steps
+- [[11-Relations]] - Analyzing algorithm correctness

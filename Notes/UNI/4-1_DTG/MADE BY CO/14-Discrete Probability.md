@@ -486,9 +486,9 @@
 
 ## Related Topics
 
-- [[Counting-Principles]] - Computing probabilities using combinatorics
-- [[Set-Theory]] - Events are sets
-- [[Sequences-and-Summations]] - Expected value is a sum
-- [[Graph-Theory]] - Random graphs
-- [[Algorithms]] - Probabilistic algorithms
+- [[8-Counting Principles]] - Computing probabilities using combinatorics
+- [[3-Set Theory]] - Events are sets
+- [[6-Sequences and Summations]] - Expected value is a sum
+- [[9-Graph Theory]] - Random graphs
+- [[12-Algorithms]] - Probabilistic algorithms
 - [[15-Cryptography]] - Relies heavily on probability

@@ -538,7 +538,7 @@ yz  ├──┼──┼──┼──┤
 
 ## Related Topics
 
-- [[Logic-and-Proofs]] - Logical foundations
-- [[Set-Theory]] - Boolean algebra on sets
-- [[Relations]] - Boolean matrices
-- [[Graph-Theory]] - Circuit representation
+- [[2-Logic and Proofs]] - Logical foundations
+- [[3-Set Theory]] - Boolean algebra on sets
+- [[11-Relations]] - Boolean matrices
+- [[9-Graph Theory]] - Circuit representation

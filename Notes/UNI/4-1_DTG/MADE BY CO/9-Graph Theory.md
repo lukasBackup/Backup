@@ -565,9 +565,9 @@ See [[Algorithms]] for DFS and BFS details.
 
 ## Related Topics
 
-- [[Trees]] - Special graphs (connected, acyclic)
+- [[10-Trees]] - Special graphs (connected, acyclic)
 - [[11-Relations]] - Graphs represent relations
-- [[Algorithms]] - Graph algorithms (DFS, BFS, shortest path)
-- [[Counting-Principles]] - Counting graphs and paths
-- [[Boolean-Algebra]] - Circuit design uses
+- [[12-Algorithms]] - Graph algorithms (DFS, BFS, shortest path)
+- [[8-Counting Principles]] - Counting graphs and paths
+- [[13-Boolean Algebra]] - Circuit design uses
 

@@ -483,8 +483,8 @@ If M_R and M_S are relation matrices, then M_{S∘R} = M_R ⊙ M_S (Boolean matr
 
 ## Related Topics
 
-- [[Set-Theory]] - Relations are subsets of Cartesian products
-- [[Functions]] - Functions are special relations
-- [[Graph-Theory]] - Directed graphs represent relations
-- [[Logic-and-Proofs]] - Logical properties of relations
-- [[Induction-and-Recursion]] - Transitive closure, recursive relations
+- [[3-Set Theory]] - Relations are subsets of Cartesian products
+- [[4-Functions]] - Functions are special relations
+- [[9-Graph Theory]] - Directed graphs represent relations
+- [[2-Logic and Proofs]] - Logical properties of relations
+- [[7-Induction and Recursion]] - Transitive closure, recursive relations
