@@ -432,9 +432,9 @@ See [[Algorithms]] for the Master Theorem.
 
 ## Related Topics
 
-- [[Logic-and-Proofs]] - Induction is a proof technique
-- [[Sequences-and-Summations]] - Recurrence relations define sequences
-- [[Algorithms]] - Recursive algorithms and complexity
-- [[Graph-Theory]] - Structural induction on graphs
-- [[Trees]] - Recursive tree structures
-- [[Counting-Principles]] - Counting using recurrences
+- [[2-Logic and Proofs]] - Induction is a proof technique
+- [[6-Sequences and Summations]] - Recurrence relations define sequences
+- [[12-Algorithms]] - Recursive algorithms and complexity
+- [[9-Graph Theory]] - Structural induction on graphs
+- [[10-Trees]] - Recursive tree structures
+- [[8-Counting Principles]] - Counting using recurrences

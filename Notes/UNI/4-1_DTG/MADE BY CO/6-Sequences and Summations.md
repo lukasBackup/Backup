@@ -304,8 +304,8 @@ See [[Set-Theory]] and [[Counting-Principles]] for more details.
 
 ## Related Topics
 
-- [[Induction-and-Recursion]] - Solving recurrence relations
-- [[Counting-Principles]] - Combinatorial sums
-- [[Algorithms]] - Algorithm analysis uses summations
-- [[Discrete-Probability]] - Expected values use summations
-- [[Functions]] - Sequences are functions
+- [[7-Induction and Recursion]] - Solving recurrence relations
+- [[8-Counting Principles]] - Combinatorial sums
+- [[12-Algorithms]] - Algorithm analysis uses summations
+- [[14-Discrete Probability]] - Expected values use summations
+- [[4-Functions]] - Sequences are functions

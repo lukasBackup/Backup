@@ -502,7 +502,7 @@ See [[15-Cryptography]] for RSA and other applications.
 
 ## Related Topics
 
-- [[Logic-and-Proofs]] - Proof techniques used throughout
-- [[Induction-and-Recursion]] - Euclidean Algorithm is recursive
+- [[2-Logic and Proofs]] - Proof techniques used throughout
+- [[7-Induction and Recursion]] - Euclidean Algorithm is recursive
 - [[15-Cryptography]] - RSA encryption
-- [[Algorithms]] - Efficient computation methods
+- [[12-Algorithms]] - Efficient computation methods
