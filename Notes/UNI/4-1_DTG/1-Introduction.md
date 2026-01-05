@@ -21,9 +21,6 @@ Teacher:
 
 
 
-
-
-
 # From the book
 https://accounts.mheducation.com/connect/section/o-gnilke-the-theoretical-foundations-of-computer-science-dtg-e25/course-access?type=license_upgrade&oauthKey=undefined&app=newconnect.mheducation.com&redirectUrl=https:%2F%2Fnewconnect.mheducation.com%2Fstudent%2Fclass%2Fsection%2F152806992
 ## Goals of Discrete math
