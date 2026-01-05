@@ -3,13 +3,10 @@
 Dette dokument er et **komplet, struktureret og dybdegående overblik** over alt det centrale stof i IMPR (Imperativ Programmering i C), baseret på:
 
 - De nævnte **AAU‑videolektioner**
-    
 - Klassiske C‑koncepter
-    
 - Sammenhænge mellem sprogets syntaks, semantik og runtime‑adfærd
     
 
-Dokumentet er skrevet som om det var opdelt i **flere Markdown‑filer**, men samlet her for overblik. Hver hovedsektion kan direkte kopieres til sin egen `.md`‑fil.
 
 ---
 
