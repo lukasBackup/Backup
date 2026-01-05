@@ -498,10 +498,10 @@ See [[Algorithms]] for P, NP, NP-Complete.
 
 ## Related Topics
 
-- [[Logic-and-Proofs]] - Formal reasoning
-- [[Set-Theory]] - Languages are sets
-- [[Functions]] - Transition functions
-- [[Relations]] - Equivalence of automata
-- [[Algorithms]] - Complexity theory
-- [[Induction-and-Recursion]] - Proving properties of grammars
-- [[Graph-Theory]] - State diagrams are graphs
+- [[2-Logic and Proofs]] - Formal reasoning
+- [[3-Set Theory]] - Languages are sets
+- [[4-Functions]] - Transition functions
+- [[11-Relations]] - Equivalence of automata
+- [[12-Algorithms]] - Complexity theory
+- [[7-Induction and Recursion]] - Proving properties of grammars
+- [[9-Graph Theory]] - State diagrams are graphs

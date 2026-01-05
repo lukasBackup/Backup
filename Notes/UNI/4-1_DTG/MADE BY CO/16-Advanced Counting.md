@@ -441,9 +441,9 @@ See [[Counting-Principles]] for more details.
 
 ## Related Topics
 
-- [[Counting-Principles]] - Basic counting methods
-- [[Sequences-and-Summations]] - Series and generating functions
-- [[Induction-and-Recursion]] - Solving recurrences
-- [[Set-Theory]] - Inclusion-exclusion principle
-- [[Discrete-Probability]] - Generating functions for probability
-- [[Graph-Theory]] - Ramsey theory, graph enumeration
+- [[8-Counting Principles]] - Basic counting methods
+- [[6-Sequences and Summations]] - Series and generating functions
+- [[7-Induction and Recursion]] - Solving recurrences
+- [[3-Set Theory]] - Inclusion-exclusion principle
+- [[14-Discrete Probability]] - Generating functions for probability
+- [[9-Graph Theory]] - Ramsey theory, graph enumeration
