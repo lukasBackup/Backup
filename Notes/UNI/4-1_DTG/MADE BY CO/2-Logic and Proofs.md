@@ -333,7 +333,7 @@ $$\frac{p \lor q, \quad \neg p \lor r}{\therefore q \lor r}$$
 
 ## Related Topics
 
-- [[Set-Theory]] - Uses logical operations
-- [[Induction-and-Recursion]] - Proof technique
-- [[Boolean-Algebra]] - Applications of logic
-- [[Number-Theory]] - Applies proof techniques
+- [[3-Set Theory]] - Uses logical operations
+- [[7-Induction and Recursion]] - Proof technique
+- [[13-Boolean Algebra]] - Applications of logic
+- [[5-Number Theory]] - Applies proof techniques

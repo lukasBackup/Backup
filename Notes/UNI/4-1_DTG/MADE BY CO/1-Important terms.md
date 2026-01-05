@@ -12,8 +12,8 @@
 
 ## B
 
-- **Basis Step**: The initial step in a proof by mathematical induction.  See [[Induction-and-Recursion]]
-- **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[Logic-and-Proofs]]
+- **Basis Step**: The initial step in a proof by mathematical induction.  See [[7-Induction and Recursion]]
+- **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[2-Logic and Proofs]]
 - **Bijection**: A function that is both one-to-one and onto. See [[4-Functions]]
 - **Binary Relation**: A relation between two sets.  See [[11-Relations]]
 - **Binary Tree**: A rooted tree where each vertex has at most two children. See [[Trees]]
@@ -54,11 +54,11 @@
 - **Derangement**: A permutation where no element appears in its original position. See [[Advanced-Counting]]
 - **Difference of Sets**: A - B = {x | x ∈ A and x ∉ B}.  See [[Set-Theory]]
 - **Digraph**: A directed graph. See [[Graph-Theory]]
-- **Dijkstra's Algorithm**: An algorithm for finding shortest paths.  See [[Algorithms]]
+- **Dijkstra's Algorithm**: An algorithm for finding shortest paths.  See [[12-Algorithms]]
 - **Direct Proof**: A proof that starts with hypotheses and uses logical steps to reach the conclusion. See [[Logic-and-Proofs]]
 - **Disjunction**: The logical OR operation, denoted p ∨ q. See [[Logic-and-Proofs]]
 - **Disjoint Sets**: Sets with no elements in common. See [[Set-Theory]]
-- **Divide and Conquer**: An algorithm design technique.  See [[Algorithms]]
+- **Divide and Conquer**: An algorithm design technique.  See [[12-Algorithms]]
 - **Divisibility**: a divides b (written a | b) if b = ak for some integer k. See [[Number-Theory]]
 - **Domain**: The set of inputs for a function. See [[4-Functions]]
 
@@ -88,21 +88,21 @@
 - **Generating Function**: A formal power series used in counting.  See [[Advanced-Counting]]
 - **Geometric Sequence**: A sequence where each term is a constant multiple of the previous term. See [[Sequences-and-Summations]]
 - **Graph**: A structure G = (V, E) consisting of vertices V and edges E. See [[Graph-Theory]]
-- **Greedy Algorithm**: An algorithm that makes locally optimal choices.  See [[Algorithms]]
+- **Greedy Algorithm**: An algorithm that makes locally optimal choices.  See [[12-Algorithms]]
 
 ## H
 
 - **Hamilton Circuit**: A circuit that visits every vertex exactly once. See [[Graph-Theory]]
 - **Hamilton Path**: A path that visits every vertex exactly once. See [[Graph-Theory]]
-- **Hashing**: A technique for storing and retrieving data. See [[Algorithms]]
+- **Hashing**: A technique for storing and retrieving data. See [[12-Algorithms]]
 - **Hasse Diagram**: A graphical representation of a partial order. See [[11-Relations]]
 - **Huffman Coding**: An optimal prefix code for data compression. See [[Trees]]
 
 ## I
 
 - **Inclusion-Exclusion Principle**: A counting technique for unions of sets. See [[Counting-Principles]]
-- **Induction Hypothesis**: The assumption in the inductive step of a proof by induction. See [[Induction-and-Recursion]]
-- **Inductive Step**: The step in mathematical induction where we prove P(k) → P(k+1). See [[Induction-and-Recursion]]
+- **Induction Hypothesis**: The assumption in the inductive step of a proof by induction. See [[7-Induction and Recursion]]
+- **Inductive Step**: The step in mathematical induction where we prove P(k) → P(k+1). See [[7-Induction and Recursion]]
 - **Injection (One-to-One)**: A function where different inputs map to different outputs. See [[4-Functions]]
 - **Intersection**:  A ∩ B = {x | x ∈ A and x ∈ B}. See [[Set-Theory]]
 - **Inverse Function**: If f:  A → B is bijective, f^{-1}: B → A reverses the mapping. See [[4-Functions]]
@@ -124,8 +124,8 @@
 
 ## M
 
-- **Master Theorem**: A method for solving recurrence relations. See [[Algorithms]]
-- **Mathematical Induction**: A proof technique for statements indexed by natural numbers. See [[Induction-and-Recursion]]
+- **Master Theorem**: A method for solving recurrence relations. See [[12-Algorithms]]
+- **Mathematical Induction**: A proof technique for statements indexed by natural numbers. See [[7-Induction and Recursion]]
 - **Matrix**: A rectangular array of numbers. See [[11-Relations]]
 - **Modular Arithmetic**: Arithmetic performed with congruences. See [[Number-Theory]]
 - **Modus Ponens**: From p → q and p, we can conclude q. See [[Logic-and-Proofs]]
@@ -166,8 +166,8 @@
 ## R
 
 - **Range**: The set of outputs of a function. See [[4-Functions]]
-- **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[Induction-and-Recursion]]
-- **Recursion**:  Defining something in terms of itself. See [[Induction-and-Recursion]]
+- **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[7-Induction and Recursion]]
+- **Recursion**:  Defining something in terms of itself. See [[7-Induction and Recursion]]
 - **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[11-Relations]]
 - **Relation**: A subset of the Cartesian product of sets. See [[11-Relations]]
 - **Relatively Prime**: Two integers with GCD equal to 1. See [[Number-Theory]]
@@ -180,7 +180,7 @@
 - **Set**: A collection of distinct objects. See [[Set-Theory]]
 - **Simple Graph**: A graph with no loops or multiple edges. See [[Graph-Theory]]
 - **Spanning Tree**: A subgraph that is a tree and includes all vertices. See [[Trees]]
-- **Strong Induction**:  Induction where the inductive hypothesis assumes P(j) for all j ≤ k. See [[Induction-and-Recursion]]
+- **Strong Induction**:  Induction where the inductive hypothesis assumes P(j) for all j ≤ k. See [[7-Induction and Recursion]]
 - **Subset**: A ⊆ B means every element of A is in B. See [[Set-Theory]]
 - **Summation**: $\sum_{i=m}^{n} a_i = a_m + a_{m+1} + ...  + a_n$. See [[Sequences-and-Summations]]
 - **Surjection**: See Onto
