@@ -257,8 +257,8 @@ Sidelængder: 8 cm og 4 cm
 
 ## Relaterede Emner
 - [[01-Brøker, Potenser, Rødder og Kvadratsætninger|Kvadratsætninger og kvadratkomplettering]]
-- [[03-Introduktion Funktioner|Andengradspolynomier som funktioner]]
+- [[03-Introduktion til Funktioner|Andengradspolynomier som funktioner]]
 
 ---
 
-*Navigation: [[00_Index|Tilbage til index]] | [[01_Brøker_Potenser_Rødder|← Forrige]] | [[03_Introduktion_Funktioner|Næste →]]*
+*Navigation: [[00-Index|Tilbage til index]] | [[01-Brøker, Potenser, Rødder og Kvadratsætninger|← Forrige]] | [[03-Introduktion til Funktioner|Næste →]]*
