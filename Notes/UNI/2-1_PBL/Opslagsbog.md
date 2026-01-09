@@ -97,7 +97,6 @@ PBL er **ikke lineært**, men **iterativt**.
 - Refleksive loops
     
 - Progressiv afklaring
-    
 
 ---
 
