@@ -19,7 +19,7 @@ $$\int f(g(x)) \cdot g'(x) \, dx = F(g(x)) + C$$
 
 ---
 
-## 📝 Ubestemte Integraler med Substitution
+## Ubestemte Integraler med Substitution
 
 ### Eksempel 1: Polynomium i potens
 
@@ -103,7 +103,7 @@ $$= \frac{\sin^2(x)}{2} + C$$
 
 ---
 
-## 📐 Bestemte Integraler med Substitution
+## Bestemte Integraler med Substitution
 
 ### Metode 1: Substituer tilbage til $x$
 
@@ -179,7 +179,7 @@ Vælg $u$ i følgende prioritetsrækkefølge:
 
 ---
 
-## 📝 Eksempler på Delvis Integration
+## Eksempler på Delvis Integration
 
 ### Eksempel 1: Polynomium gange eksponentialfunktion
 
@@ -244,7 +244,7 @@ $$= x^2 e^x - 2xe^x + 2e^x + C = e^x(x^2 - 2x + 2) + C$$
 
 ---
 
-## 🔄 Gentagen Delvis Integration
+## Gentagen Delvis Integration
 
 ### Eksempel: $\int e^x \sin(x) \, dx$
 
@@ -270,7 +270,7 @@ $$I = \frac{e^x(\sin(x) - \cos(x))}{2} + C$$
 
 ---
 
-## 📏 Bestemte Integraler med Delvis Integration
+## Bestemte Integraler med Delvis Integration
 
 ### Formel
 $$\int_a^b u \, dv = [uv]_a^b - \int_a^b v \, du$$
@@ -293,7 +293,7 @@ $$= \frac{e^2}{2} - \frac{e^2}{4} + \frac{1}{4} = \frac{e^2}{4} + \frac{1}{4} = 
 
 ---
 
-## 🎯 Kombination af Teknikker
+## Kombination af Teknikker
 
 ### Eksempel:  Substitution + Delvis Integration
 
@@ -315,7 +315,7 @@ $$= -\frac{\pi}{4}(-1) + 0 = \frac{\pi}{4}$$
 
 ---
 
-## 💡 Strategier og Tips
+## Strategier og Tips
 
 ### Hvornår bruger man hvilken metode?
 
@@ -339,7 +339,7 @@ $$= -\frac{\pi}{4}(-1) + 0 = \frac{\pi}{4}$$
 
 ---
 
-## 🧮 Tjekliste for Svære Integraler
+## Tjekliste for Svære Integraler
 
 ```
 1. Er det en standard stamfunktion? → Brug tabel
@@ -389,7 +389,7 @@ $$= 2[-\sqrt{x}\cos(\sqrt{x}) + \sin(\sqrt{x})] + C$$
 
 ---
 
-## 🔗 Relaterede Emner
+## Relaterede Emner
 - [[06-Differentationsregler|Kæderegel og produktregel (omvendte processer)]]
 - [[07-Integration|Grundlæggende integration]]
 - [[09-Vektorregning|Vektorregning]]
