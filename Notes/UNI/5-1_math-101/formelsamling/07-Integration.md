@@ -252,24 +252,24 @@ $$\int f'(x) \, dx = f(x) + C$$
 
 ## Almindelige Stamfunktioner - Hurtig Reference
 
-| $f(x)$ | $\int f(x) \, dx$ |
-|--------|-------------------|
-| $0$ | $C$ |
-| $k$ (konstant) | $kx + C$ |
-| $x^n$ $(n \neq -1)$ | $\frac{x^{n+1}}{n+1} + C$ |
-| $\frac{1}{x}$ | $\ln|x| + C$ |
-| $e^x$ | $e^x + C$ |
-| $e^{ax}$ | $\frac{1}{a}e^{ax} + C$ |
-| $a^x$ | $\frac{a^x}{\ln a} + C$ |
-| $\sin(x)$ | $-\cos(x) + C$ |
-| $\cos(x)$ | $\sin(x) + C$ |
-| $\frac{1}{\cos^2(x)}$ | $\tan(x) + C$ |
-| $\frac{1}{\sqrt{1-x^2}}$ | $\arcsin(x) + C$ |
-| $\frac{1}{1+x^2}$ | $\arctan(x) + C$ |
+| $f(x)$                   | $\int f(x) \, dx$         |     |      |
+| ------------------------ | ------------------------- | --- | ---- |
+| $0$                      | $C$                       |     |      |
+| $k$ (konstant)           | $kx + C$                  |     |      |
+| $x^n$ $(n \neq -1)$      | $\frac{x^{n+1}}{n+1} + C$ |     |      |
+| $\frac{1}{x}$            | $\ln                      | x   | + C$ |
+| $e^x$                    | $e^x + C$                 |     |      |
+| $e^{ax}$                 | $\frac{1}{a}e^{ax} + C$   |     |      |
+| $a^x$                    | $\frac{a^x}{\ln a} + C$   |     |      |
+| $\sin(x)$                | $-\cos(x) + C$            |     |      |
+| $\cos(x)$                | $\sin(x) + C$             |     |      |
+| $\frac{1}{\cos^2(x)}$    | $\tan(x) + C$             |     |      |
+| $\frac{1}{\sqrt{1-x^2}}$ | $\arcsin(x) + C$          |     |      |
+| $\frac{1}{1+x^2}$        | $\arctan(x) + C$          |     |      |
 
 ---
 
-## 🎯 Anvendelseseksempler
+## Anvendelseseksempler
 
 ### Eksempel 1: Bevægelse
 

@@ -39,7 +39,7 @@ $$x = 4$$
 
 ---
 
-## 📐 Andengradsligninger
+## Andengradsligninger
 
 ### Definition
 En andengradsligning har formen: 
@@ -99,7 +99,7 @@ $$x_2 = \frac{-5 - 7}{4} = \frac{-12}{4} = -3$$
 
 ---
 
-## 🎯 Specielle Typer Andengradsligninger
+## Specielle Typer Andengradsligninger
 
 ### Type 1: $ax^2 + c = 0$
 $$x^2 = -\frac{c}{a}$$
@@ -125,7 +125,7 @@ $$x = 0$$ (dobbeltrod)
 
 ---
 
-## 🔄 Vietas Formler
+## Vietas Formler
 
 For ligningen $ax^2 + bx + c = 0$ med løsninger $x_1$ og $x_2$: 
 
@@ -147,7 +147,7 @@ Med $a = 1$:  $x^2 - 3x - 10 = 0$
 
 ---
 
-## 📊 Faktoriseret Form
+## Faktoriseret Form
 
 Enhver andengradsligning kan skrives: 
 $$a(x - x_1)(x - x_2) = 0$$
@@ -163,7 +163,7 @@ Faktoriseret:  $(x - 1)(x - 2) = 0$
 
 ---
 
-## 🧮 Ligninger der Reducerer til Andengrad
+## Ligninger der Reducerer til Andengrad
 
 ### Symmetriske Substitutioner
 

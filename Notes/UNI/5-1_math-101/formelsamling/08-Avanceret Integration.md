@@ -353,7 +353,7 @@ $$= -\frac{\pi}{4}(-1) + 0 = \frac{\pi}{4}$$
 
 ---
 
-## 📊 Avancerede Eksempler
+## Avancerede Eksempler
 
 ### Eksempel 1: Kombination
 

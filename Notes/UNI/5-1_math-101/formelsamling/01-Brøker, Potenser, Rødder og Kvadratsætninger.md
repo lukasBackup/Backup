@@ -119,7 +119,7 @@ $$\frac{1}{a + \sqrt{b}} = \frac{1}{a + \sqrt{b}} \cdot \frac{a - \sqrt{b}}{a - 
 
 ---
 
-## 📐 Kvadratsætninger
+## Kvadratsætninger
 
 ### Første Kvadratsætning
 $$(a + b)^2 = a^2 + 2ab + b^2$$
@@ -162,7 +162,7 @@ $$x^2 + 8x + 5 = (x+4)^2 - 16 + 5 = (x+4)^2 - 11$$
 
 ---
 
-## 💡 Vigtige Tips og Tricks
+## Vigtige Tips og Tricks
 
 ### Huskeregler
 - **Brøker**:  "Gange opad, gange nedad"
@@ -171,17 +171,17 @@ $$x^2 + 8x + 5 = (x+4)^2 - 16 + 5 = (x+4)^2 - 11$$
 
 ### Almindelige Fejl
 ❌ $(a+b)^2 = a^2 + b^2$ - **FORKERT**
-✅ $(a+b)^2 = a^2 + 2ab + b^2$ - **KORREKT**
+√ $(a+b)^2 = a^2 + 2ab + b^2$ - **KORREKT**
 
 ❌ $\sqrt{a+b} = \sqrt{a} + \sqrt{b}$ - **FORKERT**
-✅ $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$ - **KORREKT**
+√ $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$ - **KORREKT**
 
 ---
 
-## 🔗 Relaterede Emner
-- [[02_Ligninger|Første- og Andengradsligninger]]
-- [[03_Introduktion_Funktioner|Funktioner]]
+## Relaterede Emner
+- [[02-Ligninger|Første- og Andengradsligninger]]
+- [[03-Introduktion til Funktioner|Funktioner]]
 
 ---
 
-*Navigation:  [[00_Index|Tilbage til index]] | [[02_Ligninger|Næste:  Ligninger →]]*
+*Navigation:  [[00-Index|Tilbage til index]] | [[02-Ligninger|Næste:  Ligninger →]]*
