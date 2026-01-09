@@ -12,7 +12,7 @@
 - **Integration af teori og praksis**
     
 
-👉 Centralt eksamensargument:
+Centralt eksamensargument:
 
 > _PBL fokuserer ikke kun på det færdige produkt, men i høj grad på den lærings- og arbejdsproces, der fører frem til produktet._
 
