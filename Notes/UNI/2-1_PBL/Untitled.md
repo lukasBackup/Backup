@@ -108,7 +108,7 @@ Når I har en god problemformulering - afgrænse den yderligere!
 ### Definition
 En gruppe kan forstås som en **organisation** = et socialt interaktionssystem konstrueret med formål at realisere bestemte mål og opgaver.
 
-**Vigtigt:** Vær altid klar over gruppens mål og brug det som rød tråd gennem projektet.
+**Vigtigt: Vær altid klar over gruppens mål og brug det som rød tråd gennem projektet.
 
 ### Organisatorisk Læreproces
 
