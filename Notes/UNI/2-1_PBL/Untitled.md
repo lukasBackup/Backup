@@ -237,13 +237,13 @@ Ting at inkludere:
 ## PBL i Industrien
 
 ### Kompetencer fra PBL
-- ✅ Interdisciplinært samarbejde
-- ✅ Arbejde sammen i små teams
-- ✅ Levere produkter der afspejler en større enhed
-- ✅ Arbejde med komplekse, ustrukturerede og problematiske situationer
-- ✅ Tage ansvar for egen læring
-- ✅ Gennemføre informationsindsamling
-- ✅ Bruge selvevalueringsteknikker
+-  Interdisciplinært samarbejde
+-  Arbejde sammen i små teams
+-  Levere produkter der afspejler en større enhed
+-  Arbejde med komplekse, ustrukturerede og problematiske situationer
+-  Tage ansvar for egen læring
+-  Gennemføre informationsindsamling
+-  Bruge selvevalueringsteknikker
 
 **Resultat:** PBL-studerende er ofte attraktive i industrien
 
@@ -349,8 +349,8 @@ Kontinuerlig forhandling og diskussion om rammen:
 Evaluering = form for kvalitetscheck
 
 **God evaluering er:**
-- ✅ Bagudrettet (overstået forløb)
-- ✅ Forudrettet (videre arbejde og fremtidige forløb)
+-  Bagudrettet (overstået forløb)
+-  Forudrettet (videre arbejde og fremtidige forløb)
 
 **Hyppighed:** Lav flere evalueringer under vejs! 
 
