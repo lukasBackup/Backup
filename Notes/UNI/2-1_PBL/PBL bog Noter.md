@@ -29,11 +29,11 @@ PBL fungerer godt, da man bruger sin teori og viden til at løse en identificere
 En problemformulering er retningsgivende for et projekt. 
 
 #### Karakteristika ved en god problemformulering:
-- ✅ Stiller spørgsmål
-- ✅ Har et klart hovedspørgsmål
-- ✅ Indeholder en begrundelse
-- ✅ Er afgrænset og fokuseret
-- ✅ Lader sig besvare
+-  Stiller spørgsmål
+-  Har et klart hovedspørgsmål
+-  Indeholder en begrundelse
+-  Er afgrænset og fokuseret
+-  Lader sig besvare
 
 ## Tre Projektformer
 
