@@ -437,3 +437,12 @@ Evaluering binder et forl��b sammen
 6. **Brug konstruktiv feedback** - følg 4-trins modellen
 7. **Tænk baglæns** - backcasting ved planlægning
 8. **Afstem forventninger tidligt** - brug de 5 spørgsmål
+
+
+
+
+```mermaid
+mindmap
+  root(exempel)
+    
+```
