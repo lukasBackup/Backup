@@ -299,7 +299,7 @@ Properties:
 > 
 > We write aₙ instead of f(n).
 
-See [[Sequences-and-Summations]] for more details.
+See [[6-Sequences and Summations]] for more details.
 
 ## Graphs of Functions
 
