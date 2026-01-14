@@ -328,7 +328,7 @@ This is a subset of the Cartesian product A × B.
 
 ## Growth of Functions
 
-See [[Algorithms]] for Big-O notation and comparing function growth rates.
+See [[12-Algorithms]] for Big-O notation and comparing function growth rates.
 
 ## Practice Problems
 
