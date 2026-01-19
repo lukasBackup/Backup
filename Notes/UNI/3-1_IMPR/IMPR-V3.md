@@ -87,7 +87,7 @@ Eksempler:
 
 ## 3. Assignment & Expressions
 
-- `=` ændrer state
+- = ændrer state
     
 - Assignment er et udtryk og returnerer en værdi
     
