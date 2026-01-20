@@ -435,8 +435,8 @@ $$
 | Logical AND                | $\land$           | \land           |
 | Logical OR                 | $\lor$            | \lor            |
 | Logical XOR (exclusive or) | $\oplus$          | \oplus          |
-| IF ... THEN                | $\rightarrow$     | \rightarrow     |
-| IF and ONLY IF             | $\leftrightarrow$ | \leftrightarrow |
+| Implication                | $\rightarrow$     | \rightarrow     |
+| Bi Implication             | $\leftrightarrow$ | \leftrightarrow |
 |                            | $\circ$           | \circ           |
 |                            | $\odot$           | \odot           |
 | Empty element in set { }   | $\emptyset$       | \emptyset       |
