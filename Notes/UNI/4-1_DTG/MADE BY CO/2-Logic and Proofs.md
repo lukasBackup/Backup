@@ -66,12 +66,12 @@
 
 **Truth Table:**
 
-| p | q | p → q |
-|---|---|-------|
-| T | T | T     |
-| T | F | F     |
-| F | T | T     |
-| F | F | T     |
+| p   | q   | p → q |
+| --- | --- | ----- |
+| T   | T   | T     |
+| T   | F   | F     |
+| F   | T   | T     |
+| F   | F   | T     |
 
 > [!example] Conditional Example
 > Let p = "It is raining" and q = "I carry an umbrella"
