@@ -153,7 +153,7 @@
 - **Poset (Partially Ordered Set)**: A set with a partial order. See [[11-Relations]]
 - **Power Set**: The set of all subsets of a set A, denoted P(A). See [[3-Set Theory]]
 - **Predicate**: A statement involving variables that becomes a proposition when values are assigned. See [[2-Logic and Proofs]]
-- **Prime Number**: An integer greater than 1 divisible only by 1 and itself. See [[5-Number Theory]]
+- **Prime Number**: An integer greater than 1, divisible only by 1 and itself. See [[5-Number Theory]]
 - **Principle of Inclusion-Exclusion**: See Inclusion-Exclusion Principle
 - **Proof by Contradiction**:  Assume the negation and derive a contradiction. See [[2-Logic and Proofs]]
 - **Proof by Contraposition**: Prove ¬q → ¬p instead of p → q. See [[2-Logic and Proofs]]
@@ -161,14 +161,14 @@
 
 ## Q
 
-- **Quantifier**: A symbol that expresses the extent to which a predicate is true (∀, ∃). See [[2-Logic and Proofs]]
+- **Quantifier**: A symbol that expresses the extent to which a predicate is true ($\forall$, $\exists$). See [[2-Logic and Proofs]]
 
 ## R
 
 - **Range**: The set of outputs of a function. See [[4-Functions]]
 - **Recurrence Relation**: An equation that defines a sequence in terms of previous terms. See [[7-Induction and Recursion]]
 - **Recursion**:  Defining something in terms of itself. See [[7-Induction and Recursion]]
-- **Reflexive Relation**: A relation R where (a,a) ∈ R for all a. See [[11-Relations]]
+- **Reflexive Relation**: A relation $R$ where $(a,a) \in R$ for all $a$. See [[11-Relations]]
 - **Relation**: A subset of the Cartesian product of sets. See [[11-Relations]]
 - **Relatively Prime**: Two integers with GCD equal to 1. See [[5-Number Theory]]
 - **Rooted Tree**: A tree with a designated root vertex. See [[10-Trees]]
