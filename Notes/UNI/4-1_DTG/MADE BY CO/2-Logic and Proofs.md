@@ -32,7 +32,7 @@
 #### Conjunction ($\land$)
 
 > [!definition] Conjunction
-> The **conjunction** of p and q, denoted p ∧ q (read "p and q"), is true when both p and q are true. 
+> The **conjunction** of p and q, denoted p $\land$ q (read "p and q"), is true when both p and q are true. 
 
 **Truth Table:**
 
@@ -43,47 +43,47 @@
 | F   | T   | F           |
 | F   | F   | F           |
 
-#### Disjunction (∨)
+#### Disjunction ($\lor$)
 
 > [!definition] Disjunction
-> The **disjunction** of p and q, denoted p ∨ q (read "p or q"), is true when at least one of p or q is true. 
+> The **disjunction** of p and q, denoted p $\lor$ q (read "p or q"), is true when at least one of p or q is true. 
 
 **Truth Table:**
 
-| p   | q   | p ∨ q |
-| --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | T     |
-| F   | T   | T     |
-| F   | F   | F     |
+| p   | q   | p $\lor$ q |
+| --- | --- | ---------- |
+| T   | T   | T          |
+| T   | F   | T          |
+| F   | T   | T          |
+| F   | F   | F          |
 
-#### Conditional (→)
+#### Conditional ($\rightarrow$)
 
 > [!definition] Conditional Statement
-> The **conditional statement** p → q (read "if p, then q") is false only when p is true and q is false. 
+> The **conditional statement** p $\rightarrow$ q (read "if p, then q") is false only when p is true and q is false. 
 > - p is the **hypothesis** (or antecedent)
 > - q is the **conclusion** (or consequent)
 
 **Truth Table:**
 
-| p   | q   | p → q |
-| --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | F     |
-| F   | T   | T     |
-| F   | F   | T     |
+| p   | q   | p $\rightarrow$ q |
+| --- | --- | ----------------- |
+| T   | T   | T                 |
+| T   | F   | F                 |
+| F   | T   | T                 |
+| F   | F   | T                 |
 
 > [!example] Conditional Example
 > Let p = "It is raining" and q = "I carry an umbrella"
 > 
-> p → q means "If it is raining, then I carry an umbrella"
+> p $\rightarrow$ q means "If it is raining, then I carry an umbrella"
 > 
 > This is only false when it's raining (p is true) and I don't carry an umbrella (q is false).
 
 **Related Statements:**
-- **Converse**: q → p
-- **Contrapositive**: ¬q → ¬p (logically equivalent to p → q)
-- **Inverse**: ¬p → ¬q
+- **Converse**: q $\rightarrow$ p
+- **Contrapositive**: ¬q $\rightarrow$ ¬p (logically equivalent to p → q)
+- **Inverse**: ¬p $\rightarrow$ ¬q
 
 > [!theorem] Contrapositive Equivalence
 > A conditional statement and its contrapositive are logically equivalent: 
