@@ -154,7 +154,8 @@
 - **Power Set**: The set of all subsets of a set A, denoted P(A). See [[3-Set Theory]]
 - **Predicate**: A statement involving variables that becomes a proposition when values are assigned. See [[2-Logic and Proofs]]
 - **Prime Number**: An integer greater than 1, divisible only by 1 and itself. See [[5-Number Theory]]
-- **Princible Disjunction Normal Form**: 
+- **Principal Conjunctive Normal Form (PCNF)**: A standardized form of a logical formula expressed as a conjunction (AND) of maxterms, where each maxterm is a disjunction (OR) of all variables or their negations. See [[13-Boolean Algebra]]
+- **Principal Disjunctive Normal Form (PDNF)**: A standardized form of a logical formula expressed as a disjunction (OR) of minterms, where each minterm is a conjunction (AND) of all variables or their negations. See [[13-Boolean Algebra]]
 - **Principle of Inclusion-Exclusion**: See Inclusion-Exclusion Principle
 - **Proof by Contradiction**:  Assume the negation and derive a contradiction. See [[2-Logic and Proofs]]
 - **Proof by Contraposition**: Prove ¬q → ¬p instead of p → q. See [[2-Logic and Proofs]]
