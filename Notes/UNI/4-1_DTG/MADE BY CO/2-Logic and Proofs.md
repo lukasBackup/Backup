@@ -140,8 +140,8 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 - p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)
 
 **De Morgan's Laws:**
-- $\lnot(p \land q) \equiv \lnot p ∨ ¬q$
-- ¬(p ∨ q) ≡ ¬p ∧ ¬q
+- $\lnot(p \land q) \equiv \lnot p \lor \lnot q$
+- $\lnot(p \lor q) \equiv \lnot p \land \lnot q$
 
 > [!example] De Morgan's Law Example
 > "It is not the case that it is raining and cold"
@@ -165,19 +165,19 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 
 **Example:** P(x) = "x > 3" is a predicate.  P(5) is true, P(2) is false.
 
-#### Universal Quantifier (∀)
+#### Universal Quantifier ($\forall$)
 
 > [!definition] Universal Quantifier
-> ∀x P(x) means "for all x in the domain, P(x) is true"
+> $\forall x P(x)$ means "for all x in the domain, P(x) is true"
 
-**Example:** ∀x (x² ≥ 0) over real numbers is true.
+**Example:** $\forall x (x^2 \geq 0)$ over real numbers is true.
 
-#### Existential Quantifier (∃)
+#### Existential Quantifier ($\exists$)
 
 > [!definition] Existential Quantifier
-> ∃x P(x) means "there exists an x in the domain such that P(x) is true"
+> $\exists x P(x)$ means "there exists an x in the domain such that P(x) is true"
 
-**Example:** ∃x (x² = 4) over real numbers is true (x = 2 or x = -2).
+**Example:** $\exists x (x² = 4)$ over real numbers is true (x = 2 or x = -2).
 
 ### Negating Quantifiers
 
@@ -337,3 +337,7 @@ $$\frac{p \lor q, \quad \neg p \lor r}{\therefore q \lor r}$$
 - [[7-Induction and Recursion]] - Proof technique
 - [[13-Boolean Algebra]] - Applications of logic
 - [[5-Number Theory]] - Applies proof techniques
+
+
+
+```typst 
