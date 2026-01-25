@@ -182,13 +182,13 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 ### Negating Quantifiers
 
 > [!theorem] Quantifier Negation Rules
-> - ¬(∀x P(x)) ≡ ∃x ¬P(x)
-> - ¬(∃x P(x)) ≡ ∀x ¬P(x)
+> - $\lnot(\forall x P(x)) \equiv \exists x \lnot P(x)$
+> - $\lnot(\exists x P(x)) \equiv \forall x \lnot P(x)$
 
 > [!example] Negation Example
-> Statement: "All students passed the exam" → ∀x P(x)
+> Statement: "All students passed the exam" $\rightarrow \forall x P(x)$
 > 
-> Negation: "There exists a student who did not pass" → ∃x ¬P(x)
+> Negation: "There exists a student who did not pass" $ ∃x ¬P(x)
 
 ### Nested Quantifiers
 
@@ -340,4 +340,3 @@ $$\frac{p \lor q, \quad \neg p \lor r}{\therefore q \lor r}$$
 
 
 
-```typst 
