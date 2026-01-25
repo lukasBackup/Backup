@@ -113,12 +113,12 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 #### Important Equivalences
 
 **Identity Laws:**
-- $p \land \mathbb{T} \equiv p$
+- $p \land T \equiv p$
 - $p \lor F \equiv p$
 
 **Domination Laws:**
-- p ∨ T ≡ T
-- p ∧ F ≡ F
+- $p \lor T \equiv T$
+- $p \land F ≡ F$
 
 **Idempotent Laws:**
 - p ∨ p ≡ p
