@@ -1,5 +1,6 @@
 ```typst
-#import "@preview/h-graph:0.1.0": enable-graph-in-raw, polar-render, tree-render
+#import "@preview/h-graph:0.0.1": enable-graph-in-raw, polar-render, tree-render
+
 = DTG – Eksamensspørgsmål 2026
 
 == Questions and Topics
@@ -74,3 +75,4 @@ $
 - If there is one minterm with the variables p, q, r, how many maxterms are there?
   - Answer: 7, because a minterm is a truth value, and a maxterm is a false value
 ```
+
