@@ -57,9 +57,9 @@
 | F   | T   | T          |
 | F   | F   | F          |
 
-#### Conditional ($\rightarrow$)
+#### Implication ($\rightarrow$)
 
-> [!definition] Conditional Statement
+> [!definition] Conditional Statement / Implication
 > The **conditional statement** p $\rightarrow$ q (read "if p, then q") is false only when p is true and q is false. 
 > - p is the **hypothesis** (or antecedent)
 > - q is the **conclusion** (or consequent)
@@ -89,9 +89,9 @@
 > A conditional statement and its contrapositive are logically equivalent: 
 > $p \rightarrow q \equiv \lnot q \rightarrow \lnot p$
 
-#### Biconditional ($\leftrightarrow$)
+#### Bi Implication ($\leftrightarrow$)
 
-> [!definition] Biconditional
+> [!definition] Biconditional statement / Bi Implication
 > The **biconditional statement** p $\leftrightarrow$ q (read "p if and only if q") is true when p and q have the same truth value.
 
 **Truth Table:**
