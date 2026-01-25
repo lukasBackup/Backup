@@ -108,13 +108,13 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 ### Logical Equivalences
 
 > [!definition] Logical Equivalence
-> Two propositions are **logically equivalent** if they have the same truth value in all possible cases.  We denote this by p ≡ q.
+> Two propositions are **logically equivalent** if they have the same truth value in all possible cases.  We denote this by $p \equiv q$.
 
 #### Important Equivalences
 
 **Identity Laws:**
-- p ∧ T ≡ p
-- p ∨ F ≡ p
+- $p \land \mathbb{T} \equiv p$
+- $p \lor F \equiv p$
 
 **Domination Laws:**
 - p ∨ T ≡ T
