@@ -17,7 +17,7 @@
 
 ### Logical Connectives
 
-#### Negation (¬)
+#### Negation ($\lnot$)
 
 > [!definition] Negation
 > The **negation** of a proposition p, denoted ¬p, has the opposite truth value of p. 
@@ -29,7 +29,7 @@
 | T   | F   |
 | F   | T   |
 
-#### Conjunction (∧)
+#### Conjunction ($\land$∧)
 
 > [!definition] Conjunction
 > The **conjunction** of p and q, denoted p ∧ q (read "p and q"), is true when both p and q are true. 
