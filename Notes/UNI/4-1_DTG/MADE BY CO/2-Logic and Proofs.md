@@ -87,23 +87,23 @@
 
 > [!theorem] Contrapositive Equivalence
 > A conditional statement and its contrapositive are logically equivalent: 
-> $p → q \eqiv \lnot q \rightarrow \lnot p$
+> $p \rightarrow q \equiv \lnot q \rightarrow \lnot p$
 
-#### Biconditional (↔)
+#### Biconditional ($\leftrightarrow$)
 
 > [!definition] Biconditional
-> The **biconditional statement** p ↔ q (read "p if and only if q") is true when p and q have the same truth value.
+> The **biconditional statement** p $\leftrightarrow$ q (read "p if and only if q") is true when p and q have the same truth value.
 
 **Truth Table:**
 
-| p   | q   | p ↔ q |
-| --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | F     |
-| F   | T   | F     |
-| F   | F   | T     |
+| p   | q   | p $\leftrightarrow$ q |
+| --- | --- | --------------------- |
+| T   | T   | T                     |
+| T   | F   | F                     |
+| F   | T   | F                     |
+| F   | F   | T                     |
 
-p ↔ q is equivalent to (p → q) ∧ (q → p)
+$p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p)$
 
 ### Logical Equivalences
 
