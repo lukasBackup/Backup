@@ -6,7 +6,7 @@
 
 - **Algorithm**: A finite set of precise instructions for performing a computation or solving a problem
 - **Antisymmetric Relation**: A relation R on a set A where if (a,b) ∈ R and (b,a) ∈ R, then a = b.  See [[11-Relations]]
-- **Argument**: A sequence of statements that end with a conclusion
+- **Argument**: A sequence of statements / Premises that end with a conclusion
 - **Arithmetic Sequence**: A sequence where each term differs from the previous by a constant.  See [[6-Sequences and Summations]]
 - **Asymptotic Notation**:  Notation used to describe the limiting behavior of a function.  See [[12-Algorithms]]
 
