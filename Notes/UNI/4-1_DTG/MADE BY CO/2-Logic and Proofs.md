@@ -24,24 +24,24 @@
 
 **Truth Table:**
 
-| p   | ¬p  |
-| --- | --- |
-| T   | F   |
-| F   | T   |
+| p   | $\lnot$p |
+| --- | -------- |
+| T   | F        |
+| F   | T        |
 
-#### Conjunction ($\land$∧)
+#### Conjunction ($\land$)
 
 > [!definition] Conjunction
 > The **conjunction** of p and q, denoted p ∧ q (read "p and q"), is true when both p and q are true. 
 
 **Truth Table:**
 
-| p   | q   | p ∧ q |
-| --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | F     |
-| F   | T   | F     |
-| F   | F   | F     |
+| p   | q   | p $\land$ q |
+| --- | --- | ----------- |
+| T   | T   | T           |
+| T   | F   | F           |
+| F   | T   | F           |
+| F   | F   | F           |
 
 #### Disjunction (∨)
 
