@@ -120,7 +120,7 @@
 - **Leaf**:  A vertex of degree 1 in a tree.  See [[10-Trees]]
 - **Linear Congruence**: An equation of the form ax ≡ b (mod m). See [[5-Number Theory]]
 - **Logic Gate**: An electronic circuit implementing a Boolean operation. See [[13-Boolean Algebra]]
-- **Logical Equivalence**: Two propositions are equivalent if they have the same truth values.  See [[2-Logic and Proofs]]
+- **Logical Equivalence**: Two propositions are equivalent if they have the same truth values.  Notated by $p \equiv q$. See [[2-Logic and Proofs]]
 
 ## M
 
@@ -139,7 +139,7 @@
 
 ## O
 
-- **One-to-One Correspondence**: A bijection.  See [[4-Functions]]
+- **One-to-One Correspondence**: A bijection, the combination of Surjective and injective.  See [[4-Functions]]
 - **Onto (Surjection)**: A function where every element of the codomain is mapped to.  See [[4-Functions]]
 
 ## P
