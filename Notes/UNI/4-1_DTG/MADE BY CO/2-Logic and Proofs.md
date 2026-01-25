@@ -188,7 +188,7 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 > [!example] Negation Example
 > Statement: "All students passed the exam" $\rightarrow \forall x P(x)$
 > 
-> Negation: "There exists a student who did not pass" $ ∃x ¬P(x)
+> Negation: "There exists a student who did not pass" $\rightarrow \exists x \lnot P(x)$
 
 ### Nested Quantifiers
 
