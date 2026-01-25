@@ -217,7 +217,7 @@ Over integers, this means "for every x, there exists a y such that x + y = 0" (T
 ### Proof by Contraposition
 
 > [!definition] Proof by Contraposition
-> To prove p → q, instead prove the contrapositive ¬q → ¬p.
+> To prove $p \rightarrow q$, instead prove the contrapositive ¬q → ¬p.
 
 > [!example] Contraposition Example
 > **Theorem:** If n² is even, then n is even.
