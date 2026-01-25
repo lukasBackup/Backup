@@ -1,6 +1,6 @@
+
 ```typst
 #import "@preview/cetz:0.2.2": canvas, draw, tree, chart
-#import "@preview/diagraph:0.2.3": *
 
 #set page(margin: 1.5cm)
 #set heading(numbering: "1.")
@@ -281,25 +281,51 @@ $ R = {(1,1), (1,2), (2,2), (3,1)} $
 *Eksempel:* "Har samme alder som" er en ækvivalensrelation.
 
 #figure(
-  render(```
-  digraph {
-    rankdir=LR;
-    node [shape=circle];
+  canvas({
+    import draw: *
     
-    1 -> 1 [label="refleksiv"];
-    2 -> 2;
-    3 -> 3;
+    let node-pos = (
+      "1": (0, 0),
+      "2": (2, 0),
+      "3": (1, 1.5)
+    )
     
-    1 -> 2 [color=blue];
-    2 -> 1 [color=blue, label="symmetrisk"];
+    // Draw edges first
+    // Reflexive
+    bezier((0.2, 0.2), (0.2, -0.5), (-0.5, 0.2), (-0.2, 0.2), 
+           mark: (end: ">"), stroke: black)
+    bezier((2.2, 0.2), (2.5, 0.2), (2.5, -0.5), (2.2, -0.2), 
+           mark: (end: ">"), stroke: black)
+    bezier((1.2, 1.7), (1.5, 2.2), (0.8, 2.2), (1, 1.7), 
+           mark: (end: ">"), stroke: black)
     
-    2 -> 3 [color=green];
-    3 -> 2 [color=green];
+    // Symmetric pairs
+    bezier((0.15, 0.1), (0.8, -0.3), (1.8, -0.3), (1.85, 0.1), 
+           mark: (end: ">"), stroke: blue)
+    bezier((1.85, -0.1), (1.8, -0.5), (0.8, -0.5), (0.15, -0.1), 
+           mark: (end: ">"), stroke: blue)
     
-    1 -> 3 [color=red, label="transitiv"];
-    3 -> 1 [color=red];
-  }
-  ```),
+    // Transitive
+    line((0.1, 0.15), (0.95, 1.4), mark: (end: ">"), stroke: red)
+    line((1.05, 1.4), (0.1, -0.15), mark: (end: ">"), stroke: red)
+    
+    line((1.95, 0.15), (1.05, 1.4), mark: (end: ">"), stroke: green)
+    line((0.95, 1.4), (1.95, -0.15), mark: (end: ">"), stroke: green)
+    
+    // Draw nodes
+    circle((0, 0), radius: 0.2, fill: white, stroke: black)
+    content((0, 0), [1])
+    
+    circle((2, 0), radius: 0.2, fill: white, stroke: black)
+    content((2, 0), [2])
+    
+    circle((1, 1.5), radius: 0.2, fill: white, stroke: black)
+    content((1, 1.5), [3])
+    
+    content((-0.3, -0.8), text(size: 8pt)[refleksiv])
+    content((1, -0.9), text(size: 8pt, fill: blue)[symmetrisk])
+    content((-0.8, 0.7), text(size: 8pt, fill: red)[transitiv])
+  }),
   caption: [Ækvivalensrelation visualiseret]
 )
 
@@ -323,34 +349,65 @@ $ forall a,b,c in A: (a,b) in R and (b,c) in R => (a,c) in R $
     columns: 2,
     gutter: 2em,
     [
-      #render(```
-      digraph {
-        label="Original Relation";
-        labelloc=t;
-        1 -> 2;
-        2 -> 3;
-        3 -> 4;
-      }
-      ```)
-      #align(center)[*Original*]
+      #canvas({
+        import draw: *
+        
+        // Original relation: 1->2->3->4
+        circle((0, 3), radius: 0.15, fill: white, stroke: black)
+        content((0, 3), text(size: 8pt)[1])
+        
+        circle((0, 2), radius: 0.15, fill: white, stroke: black)
+        content((0, 2), text(size: 8pt)[2])
+        
+        circle((0, 1), radius: 0.15, fill: white, stroke: black)
+        content((0, 1), text(size: 8pt)[3])
+        
+        circle((0, 0), radius: 0.15, fill: white, stroke: black)
+        content((0, 0), text(size: 8pt)[4])
+        
+        line((0, 2.85), (0, 2.15), mark: (end: ">"), stroke: black)
+        line((0, 1.85), (0, 1.15), mark: (end: ">"), stroke: black)
+        line((0, 0.85), (0, 0.15), mark: (end: ">"), stroke: black)
+        
+        content((0, -0.5), text(size: 9pt, weight: "bold")[Original])
+      })
     ],
     [
-      #render(```
-      digraph {
-        label="Transitive Closure";
-        labelloc=t;
-        1 -> 2;
-        2 -> 3;
-        3 -> 4;
-        1 -> 3 [color=red];
-        1 -> 4 [color=red];
-        2 -> 4 [color=red];
-      }
-      ```)
-      #align(center)[*Transitiv Lukning*\ #text(fill: red)[(røde kanter tilføjet)]]
+      #canvas({
+        import draw: *
+        
+        // Transitive closure
+        circle((0, 3), radius: 0.15, fill: white, stroke: black)
+        content((0, 3), text(size: 8pt)[1])
+        
+        circle((0, 2), radius: 0.15, fill: white, stroke: black)
+        content((0, 2), text(size: 8pt)[2])
+        
+        circle((0, 1), radius: 0.15, fill: white, stroke: black)
+        content((0, 1), text(size: 8pt)[3])
+        
+        circle((0, 0), radius: 0.15, fill: white, stroke: black)
+        content((0, 0), text(size: 8pt)[4])
+        
+        // Original edges (black)
+        line((0, 2.85), (0, 2.15), mark: (end: ">"), stroke: black)
+        line((0, 1.85), (0, 1.15), mark: (end: ">"), stroke: black)
+        line((0, 0.85), (0, 0.15), mark: (end: ">"), stroke: black)
+        
+        // Added edges (red) - curved to show they're added
+        bezier((0.15, 2.9), (0.5, 2.5), (0.5, 1.5), (0.15, 1.1),
+               mark: (end: ">"), stroke: red)
+        bezier((0.15, 2.9), (0.7, 2.5), (0.7, 0.5), (0.15, 0.1),
+               mark: (end: ">"), stroke: red)
+        bezier((0.15, 1.9), (0.5, 1.5), (0.5, 0.5), (0.15, 0.1),
+               mark: (end: ">"), stroke: red)
+        
+        content((0, -0.5), text(size: 9pt, weight: "bold")[Transitiv Lukning])
+        content((0.9, 1.5), text(size: 7pt, fill: red)[tilføjet])
+      })
     ]
   ),
-  caption: [Transitiv lukning eksempel]
+  caption: [Transitiv lukning eksempel (røde kanter er tilføjet)]
 )
 
 == Logaritme Problem
@@ -383,24 +440,41 @@ $
 *Eksempel:* $<=$ på heltal er en partiel ordning.
 
 #figure(
-  render(```
-  digraph {
-    rankdir=BT;
-    node [shape=box];
+  canvas({
+    import draw: *
     
-    1 -> 2;
-    1 -> 3;
-    2 -> 4;
-    3 -> 4;
-    2 -> 5;
-    3 -> 6;
-    4 -> 7;
-    5 -> 7;
-    6 -> 7;
-  }
-  ```,
-  labels: (:)),
-  caption: [Hasse diagram for en partiel ordning]
+    // Hasse diagram
+    let positions = (
+      "7": (2, 4),
+      "4": (1, 3),
+      "5": (2, 3),
+      "6": (3, 3),
+      "2": (0.5, 2),
+      "3": (2, 2),
+      "1": (1, 1),
+    )
+    
+    // Draw edges
+    line((1, 1.2), (0.5, 1.8), stroke: black)
+    line((1.1, 1.15), (1.9, 1.85), stroke: black)
+    line((0.5, 2.2), (1, 2.8), stroke: black)
+    line((2, 2.2), (1.1, 2.85), stroke: black)
+    line((2, 2.2), (2, 2.8), stroke: black)
+    line((2.1, 2.15), (2.9, 2.85), stroke: black)
+    line((1, 3.2), (1.9, 3.85), stroke: black)
+    line((2, 3.2), (2, 3.8), stroke: black)
+    line((3, 3.2), (2.1, 3.85), stroke: black)
+    
+    // Draw nodes
+    for (label, pos) in positions {
+      circle(pos, radius: 0.15, fill: white, stroke: black)
+      content(pos, text(size: 9pt)[#label])
+    }
+    
+    content((2, 0.5), [*Hasse Diagram*])
+    content((2, 0), text(size: 8pt)[Element 7 er større end alle andre])
+  }),
+  caption: [Hasse diagram for en partiel ordning (divisibilitet)]
 )
 
 == Tidskompleksitet - MergeSort
@@ -553,5 +627,3 @@ $ "PDNF:" (p and q) or (p and not q) or (not p and q) $
   #text(size: 12pt, weight: "bold")[Held og lykke til eksamen! 🎓]
 ]
 ```
-
-
