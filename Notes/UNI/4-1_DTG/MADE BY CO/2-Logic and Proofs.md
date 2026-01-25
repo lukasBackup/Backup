@@ -140,7 +140,7 @@ $p \leftrightarrow q$ is equivalent to $(p \rightarrow q) \land (q \rightarrow p
 - p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)
 
 **De Morgan's Laws:**
-- ¬(p ∧ q) ≡ ¬p ∨ ¬q
+- $\lnot(p \land q) \equiv \lnot p ∨ ¬q$
 - ¬(p ∨ q) ≡ ¬p ∧ ¬q
 
 > [!example] De Morgan's Law Example
