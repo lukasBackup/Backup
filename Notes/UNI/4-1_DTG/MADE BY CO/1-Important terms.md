@@ -181,7 +181,7 @@
 - **Simple Graph**: A graph with no loops or multiple edges. See [[9-Graph Theory]]
 - **Spanning Tree**: A subgraph that is a tree and includes all vertices. See [[10-Trees]]
 - **Strong Induction**:  Induction where the inductive hypothesis assumes P(j) for all j ≤ k. See [[7-Induction and Recursion]]
-- **Subset**: A ⊆ B means every element of A is in B. See [[3-Set Theory]]
+- **Subset**: $A \subseteq B$ means every element of A is in B. See [[3-Set Theory]]
 - **Summation**: $\sum_{i=m}^{n} a_i = a_m + a_{m+1} + ...  + a_n$. See [[6-Sequences and Summations]]
 - **Surjection**: See Onto
 - **Symmetric Difference**: A ⊕ B = (A - B) ∪ (B - A). See [[3-Set Theory]]
