@@ -81,13 +81,13 @@
 > This is only false when it's raining (p is true) and I don't carry an umbrella (q is false).
 
 **Related Statements:**
-- **Converse**: q $\rightarrow$ p
-- **Contrapositive**: ¬q $\rightarrow$ ¬p (logically equivalent to p → q)
-- **Inverse**: ¬p $\rightarrow$ ¬q
+- **Converse**: $q \rightarrow p$
+- **Contrapositive**: $\lnot q \rightarrow \lnot p$ (logically equivalent to $p \rightarrow q$)
+- **Inverse**: $\lnot p \rightarrow \lnot q$
 
 > [!theorem] Contrapositive Equivalence
 > A conditional statement and its contrapositive are logically equivalent: 
-> p → q ≡ ¬q → ¬p
+> $p → q \eqiv \lnot q \rightarrow \lnot p$
 
 #### Biconditional (↔)
 
