@@ -1,4 +1,6 @@
 
+
+
 ```typst
 #import "@preview/cetz:0.2.2": canvas, draw, tree, chart
 
@@ -627,3 +629,4 @@ $ "PDNF:" (p and q) or (p and not q) or (not p and q) $
   #text(size: 12pt, weight: "bold")[Held og lykke til eksamen! 🎓]
 ]
 ```
+
