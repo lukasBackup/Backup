@@ -64,3 +64,18 @@ Addition on Vectors
 \end{tikzpicture}
 \end{document}
 ```
+
+
+
+
+
+It needs to go through 0 f(0) to be a linear function
+
+
+
+Scalar product is the product of the vector that spits out an scalar
+It is also known as a dot product or inner product
+
+It can be notated in different ways
+
+You need to have 2 vectors of the same length
