@@ -1,4 +1,4 @@
-> [!definition] Scalars
+> [!definition]- Scalars
 > Just numbers
 
 T stands for Transpose just means its flat
