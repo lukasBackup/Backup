@@ -86,5 +86,3 @@ $\langle\,v,u\rangle$
 
 ### Properties of the scalar product
 Bilinear if it is 2
-
-$$$$
