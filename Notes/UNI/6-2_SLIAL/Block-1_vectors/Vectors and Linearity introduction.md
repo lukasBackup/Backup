@@ -8,10 +8,21 @@ Vector entrys are the element in the vector its also known as the component or c
 
 ```tikz
 \begin{document}
-\begin{tikzpicture}
-    \draw[->] (0,0) -- (-2,3) node[left] {$\vec{v}=(-2,3)$};
-    \draw[->] (0,0) -- (2,1) node[right] {$\vec{u}=(2,1)$};
-    \draw[help lines] (-3,-1) grid (3,4);
+\begin{tikzpicture}[scale=2.0]
+    % Grid
+    \draw[help lines, color=gray!30] (-3,-1) grid (3,5);
+    
+    % Axes
+    \draw[->, thick] (-3,0) -- (3,0) node[right] {$x$};
+    \draw[->, thick] (0,-1) -- (0,5) node[above] {$y$};
+    
+    % Vector v from origin
+    \draw[->, very thick, blue] (0,0) -- (-2,3) node[midway, left] {$\vec{v}$};
+    \node[blue] at (-2,3) [above left] {$(-2,3)$};
+    
+    % Vector u from origin
+    \draw[->, very thick, red] (0,0) -- (2,1) node[midway, below right] {$\vec{u}$};
+    \node[red] at (2,1) [below right] {$(2,1)$};
 \end{tikzpicture}
 \end{document}
 ```
@@ -19,6 +30,7 @@ Vector entrys are the element in the vector its also known as the component or c
 
 
 
+Addition on Vectors
 ```tikz
 \begin{document}
 \begin{tikzpicture}[scale=2.0]
