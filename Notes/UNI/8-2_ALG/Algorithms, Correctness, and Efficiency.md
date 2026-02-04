@@ -42,7 +42,23 @@ when you return something it is called termination
 ```pseudo
 ```
 # Finding an element
-
+```typst
+#import "@preview/algo:0.3.6": algo, i, d, comment, code
+#figure(
+  algo(
+    title: "MergeSort",
+    parameters: ($L=(a_0,a_1d,dots,a_(n-1))$,$l$,$r$),
+  )[
+    if $i < r$ then #i\
+      $m = floor((r+l)/2)$ \
+      $"MergeSort"(L, l, m)$ \
+      $"MergeSort"(L, m + l, r)$ \
+      $L = "Merge"(L, l, m, r)$ #d\
+    return $L$
+  ],
+  caption: [MergeSort]
+) <fig:MergeSort>
+```
 
 
 
@@ -53,4 +69,7 @@ When we talk about runtime we talk about the number of steps an machine takes.
 We will use a notation of steps so that it is as *machine-independent* as possible
 
 computational size
+
+
+
 
