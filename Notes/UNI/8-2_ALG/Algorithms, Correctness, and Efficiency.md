@@ -20,4 +20,17 @@ an instance is an well informed data...
 > D) Yes
 > 
 
+> [!example]+ is a correct I/O pairs for element search ?
+> A) No
+> B) Yes
+> C) Yes
+> D) Yes
+> E) Yes
+> 
+
+
+when you return something it is called termination
+
+> [!definition]+ definition of a correct algorithm
+> An algorithm is said to be Correct if, for every input instance, it halts with the correct output. We say that a correct algorithm solves the given computational problem
 
