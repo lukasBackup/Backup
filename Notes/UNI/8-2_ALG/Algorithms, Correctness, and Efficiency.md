@@ -39,3 +39,15 @@ when you return something it is called termination
 
 ```pseudo
 ```
+# Finding an element
+
+
+
+
+# Efficiency analysis
+
+Computational time 
+When we talk about runtime we talk about the ste
+
+computational size
+
