@@ -1,4 +1,6 @@
-What is an algorithm
+
+
+# What is an algorithm
 
 a box that takes an input  and does some steps and then give an output
 what it takes and what it spits out is called computational problems
@@ -47,7 +49,8 @@ when you return something it is called termination
 # Efficiency analysis
 
 Computational time 
-When we talk about runtime we talk about the ste
+When we talk about runtime we talk about the number of steps an machine takes.
+We will use a notation of steps so that it is as *machine-independent* as possible
 
 computational size
 
