@@ -13,5 +13,3 @@ Node.js Javascript fortolker
 
 
 ---
-# Quiz
-
