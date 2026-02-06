@@ -6,3 +6,6 @@ Frontend, backend
 
 Frontend treenighed: HTML, CSS, JS
 HTML Semantic markup
+
+
+Node.js Javascript fortolker
