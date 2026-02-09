@@ -59,6 +59,7 @@ Et system er sikkert hvis det konckvent kan opfylde sit mål.
 Man skal definere vunabilities
 Attackservices, Endpoint sikkerhed, Angrebsoverflade skal være sikker.
 Gå ud fra ISO 27001, eller NIST
+Man kan ikke teste sikkerhed men kan teste mekanismer.
 
 Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Social engineering)
 
