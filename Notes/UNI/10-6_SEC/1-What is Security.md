@@ -70,7 +70,10 @@ Man kan ikke teste sikkerhed men kan teste mekanismer.
 Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Social engineering)
 
 
-- What is a system?
+- 
+
+## forklar elementer i sikkerhed
+What is a system?
 	- Et antal komponenter der arbejder sammen for at løse en opgave
 	- Et set af faste regler og aftaler. 
 	- Et system kan være hvad som helst 
@@ -108,9 +111,6 @@ Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Soc
 	- How to describe/define an adversary?
 		- Trusels model
 	- ... Threat mode
-
-
-## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
 ![[Pasted image 20260209125732.png]]
 
