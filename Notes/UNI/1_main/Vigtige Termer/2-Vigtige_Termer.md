@@ -132,9 +132,8 @@ see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 
 
-- **Binary Relation**: A relation between two sets.  See [[11-Relations]]
-- **Binary Tree**: A rooted tree where each vertex has at most two children. See [[10-Trees]]
-- **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[8-Counting Principles]]
+
+
 - **Binomial Theorem**: $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. See [[16-Advanced Counting]]
 - **Bipartite Graph**: A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. See [[9-Graph Theory]]
 - **Boolean Algebra**: An algebraic structure that captures essential properties of set and logic operations. See [[13-Boolean Algebra]]
@@ -205,6 +204,24 @@ A function that is both Injective (one-to-one) and surjective (onto).
 
 See 
 [[4-Functions|DTG functions]]
+
+---
+#### Binary Relation
+#DTG #Relations
+ A relation between two sets.  
+ 
+ 
+ See [[11-Relations|DTG relations]]
+ 
+---
+#### *Binary Tree* 
+#DTG #IMPR #coding #DataStructure
+A rooted tree where each vertex has at most two children.
+
+See [[10-Trees]]
+
+---
+Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[8-Counting Principles]]
 
 ---
 #### *Bitwise operators*
