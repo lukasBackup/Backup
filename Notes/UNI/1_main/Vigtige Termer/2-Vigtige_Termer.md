@@ -19,7 +19,7 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 
 ---
 #### *Algorithm*
-#ALG #DTG
+#ALG #DiscreteMath 
 A finite set of precise instructions for performing a computation or solving a problem
 
 ---
@@ -89,7 +89,7 @@ Most programming languages have their own way of using different Arithmetic oper
 
 ---
 #### *Arithmetic Sequence*
-#DTG 
+#DiscreteMath  
 A sequence where each term differs from the previous by a constant.  
 
 
@@ -105,7 +105,7 @@ see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]
 
 ---
 #### *Asymptotic Notation*
-#ALG #DTG
+#ALG #DiscreteMath 
 Notation used to describe the limiting behavior of a function.  
 
 
@@ -132,12 +132,6 @@ see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 
 
-
-
-
-
-
-
 ## B
 --- 
 #### *BaaS - Browser as a Service*
@@ -145,7 +139,7 @@ tekst her
 
 ---
 #### *Basis Step*
-#DTG #Induciton
+#DTG #Induciton #DiscreteMath 
  The initial step in a proof by mathematical induction
 
 see
@@ -153,7 +147,7 @@ see
 
 ---
 #### *Biconditional Statement*
-#DTG #logical-operators
+#DTG #logical-operators #DiscreteMath 
 A statement of the form "p if and only if q", denoted $p \leftrightarrow q$ or $p \Leftrightarrow q$. 
 Its also known as `bi implication`
 
@@ -163,7 +157,7 @@ See
 
 ---
 #### *Bijection* 
-#DTG #functions
+#DTG #functions #DiscreteMath 
 A function that is both Injective (one-to-one) and surjective (onto). 
 ```typst
 #import "@preview/cetz:0.2.2": canvas, draw
@@ -205,7 +199,7 @@ See
 
 ---
 #### Binary Relation
-#DTG #Relations
+#DTG #Relations #DiscreteMath 
  A relation between two sets.  
  
  
@@ -213,27 +207,28 @@ See
  
 ---
 #### *Binary Tree* 
-#DTG #IMPR #coding #DataStructure
+#DiscreteMath  #IMPR #coding #DataStructure
 A rooted tree where each vertex has at most two children.
 
 See [[10-Trees|DTG Trees]]
 
 ---
 #### *Binomial Coefficient*
-#DTG #Counting 
+#DiscreteMath  #Counting 
 The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. 
 
 See [[8-Counting Principles|DTG counting Principles]]
 
 ---
 #### *Binomial Theorem* 
-#DTG #Counting
+#DiscreteMath  #Counting
 $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. 
 
 See [[16-Advanced Counting|DTG Advanced Counting]]
 
 ---
 #### *Bipartite Graph* 
+#DiscreteMath 
 A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. 
 
 See [[9-Graph Theory|DTG Graph Theory]]
@@ -252,7 +247,15 @@ Bitwise operators are special operators used in low-level programming that perfo
 
 ---
 #### *Boolean Algebra* 
+#DiscreteMath  
 An algebraic structure that captures essential properties of set and logic operations. 
+
+See [[13-Boolean Algebra|DTG Boolean Algebra]]
+
+---
+#### *Boolean Variable*
+#DiscreteMath #coding #IMPR
+A variable that can have only two values: true (1) or false (0). 
 
 See [[13-Boolean Algebra|DTG Boolean Algebra]]
 
@@ -262,16 +265,20 @@ See [[13-Boolean Algebra|DTG Boolean Algebra]]
 The ability for a program to alter its execution sequence
 
 ---
+
+
+
 ## C
 ---
 #### *Cardinality*
-#DTG
+#DTG #DiscreteMath 
 Cardinality is a way to describe size of an [[#*Sets*|set]]
 Or rather just a way to describe the amount of elements once
 [[2-Logic, Sets and Relations (Block 1.1)|see also]]
 
 ---
 #### *CDN - Content Delivery Network*
+#network 
 tekst her
 
 ---
