@@ -74,7 +74,14 @@ Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Soc
 	- Et antal komponenter der arbejder sammen for at løse en opgave
 	- Et set af faste regler og aftaler. 
 	- Et system kan være hvad som helst 
-	- Et system er noget der har en tilstand og kan ændre tilstand Typisk som konkvens af et input.
+
+-  What is a system context?
+	- Hvad skal det bruges til, hygge projekt (lille bærbar)
+	- Enterprice (Server)
+	- Brugerene del af systemet
+	- Hjælper brugerne til at bruge systemet
+	- Det afgøre hvad vi skal kigge på.
+		- Et system er noget der har en tilstand og kan ændre tilstand Typisk som konkvens af et input.
 		- Input
 			- Fil er input hvis man læser det
 			- fil navn kan være besværligt
@@ -85,20 +92,21 @@ Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Soc
 			- strømen for en kompunent 
 			- Led der blinker hver gang der bliver læst noget?
 			- blinker når man for pakker fra ens netværkskort
--  What is a system context?
-	- Hvad skal det bruges til, hygge projekt (lille bærbar)
-	- Enterprice (Server)
-	- Brugerene del af systemet
-	- Hjælper brugerne til at bruge systemet
-	- Det afgøre hvad vi skal kigge på.
-	
 - What goals?
 	- System goals
+		- none functional requirement
 	- Security goals?
+		- Beskytte passwords
 - Who/what is an adversary?
 	- What can an adversary observe?
+		- MITM (Man-In-The-Middel)
+		- Dem der er i konteksten dem der kan påvirker I/O
 	- What can an adversary influence?
+		- Man kan gætte eller gå ud fra erfarring,
+			- ISO 27001
+			- NIST
 	- How to describe/define an adversary?
+		- Trusels model
 	- ... Threat mode
 
 
