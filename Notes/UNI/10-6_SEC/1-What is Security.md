@@ -45,10 +45,16 @@ void foo () {
 Kryptering, Dekryptering
 Brugervenligheden ud fra FIT modellen
 Hvad er et system? det svært at definere og kan tage lang tid.
+
 3 kopier af data
 2 forskellige medier
-1 der er off
+1 der er offsite
 
+Hvad skal systemmet, hvad er vores system -> Sikkerheden(Hvad kan systemmet, hvad kan bruger på systemet)
+
+Man skal definere vunabilities
+
+Give sikkerhedskurser til brugerne sådan de 
 ## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
 ![[Pasted image 20260209125732.png]]
