@@ -74,8 +74,24 @@ Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Soc
 	- Et antal komponenter der arbejder sammen for at løse en opgave
 	- Et set af faste regler og aftaler. 
 	- Et system kan være hvad som helst 
-	- Hvor meget er konteksten af et system
+	- Et system er noget der har en tilstand og kan ændre tilstand Typisk som konkvens af et input.
+		- Input
+			- Fil er input hvis man læser det
+			- fil navn kan være besværligt
+			- spark mod en server kan også være input
+			- NOGET DER KAN PÅVIRKE VORES SYSTEM
+		- Output
+			- Skriver til fil
+			- strømen for en kompunent 
+			- Led der blinker hver gang der bliver læst noget?
+			- blinker når man for pakker fra ens netværkskort
 -  What is a system context?
+	- Hvad skal det bruges til, hygge projekt (lille bærbar)
+	- Enterprice (Server)
+	- Brugerene del af systemet
+	- Hjælper brugerne til at bruge systemet
+	- Det afgøre hvad vi skal kigge på.
+	
 - What goals?
 	- System goals
 	- Security goals?
