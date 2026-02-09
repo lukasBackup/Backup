@@ -11,7 +11,7 @@ Type: information
 ---
 #### *Address operator*
 #coding
-An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[Git-Backup-notes/BigPile/1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
+An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
 
 ---
 #### *AI - Artificial Intelligence*
@@ -162,7 +162,7 @@ tekst her
 
 ---
 #### *CVCS - Centralized [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
-
+#GIT #VCS
 tekst her
 
 ---
@@ -177,8 +177,6 @@ Windows command processor
 [[3-Normal forms (4.4)|see more]]
 
 ---
-
-
 #### *Conditionals*
 #coding 
 
@@ -228,7 +226,8 @@ Contiguous Memory is defined as **a type of memory allocation where data is sto
 ## D
 --- 
 #### *DVCS - Distributed [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
-Distributed means that each developer has a copy of the whole [[Git-Backup-notes/BigPile/1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
+#GIT #VCS
+Distributed means that each developer has a copy of the whole [[1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
 
 ---
 #### *DNF - Disjunctive Normal Form*
@@ -393,13 +392,14 @@ This approach improves code flexibility and reduces duplication, since we don’
 
 ---
 #### *Git*
+#GIT
 A free open source version control system available for installation on Unix based platforms, Windows and macOS[^5]
 
 [[3-Using git|read more about the use]]
 
-
 ---
 #### *Git directory / Git repository (REPO)* 
+#GIT
 The git directory is the first of the 3 steps in the [[2-Git|git]] progress
 You can see this as the git database where all your [[3-Using git#^gitcommit|commits]] are stored. It contains everything Git needs to track versions: [[3-Using git#^gitcommit|commits]], branches, tags, etc. 
 This is what gets **cloned** when you do `git clone`.[^5]
@@ -820,6 +820,7 @@ To maintain SSH security, users should protect their private keys, never share t
 
 ---
 #### *Staging area (index)*
+#GIT
 The stagging area also called index, is the second part of the 3 steps in the [[2-Git|git]] progress
 A file maintained by Git that contains all of the information about what files and changes are going to go  into the next [[3-Using git#^gitcommit|commit]].
 
@@ -843,6 +844,7 @@ Third step : [[#*Git directory / Git repository (REPO)*|Git directory]]
 
 ---
 #### *Struct - Structure*
+#coding #C
 A `struct` (short for _structure_) is a user-defined data type in C that groups together related variables (called **members**) under a single name.[^2]
 
 These members can be of different data types, and the entire structure is stored as a single block in memory. Structs are useful for organizing complex data more cleanly.[^2]
@@ -868,6 +870,7 @@ See also: [[struct.c|struct.c]]
 
 ---
 #### *Syntax*
+#coding
 The definition of a syntax is described as “Syntax is the rules for how a sentence is constructed”. 
 
 When talking about programming we say the syntax is the rules for how each instruction is written. 
@@ -876,6 +879,7 @@ Syntax goes close hand in hand with [[#*Semantics*|Semantics]], but its importan
 
 ---
 #### *SWOT Analysis - Strengths, Weaknesses, Opportunities, and Threats*
+#PBL #Governece
 ![[Backup/Notes/BigPile/99_assets/Img/SWOT.png]]
 A **SWOT analysis** is a strategic planning tool used to evaluate a project, idea, or business. It stands for **Strengths**, **Weaknesses**, **Opportunities**, and **Threats**. By identifying internal factors (strengths and weaknesses) and external factors (opportunities and threats), you can better understand your position and make informed decisions.
 
@@ -883,6 +887,7 @@ A **SWOT analysis** is a strategic planning tool used to evaluate a project, ide
 ## T
 ---
 #### *Ternary operator*
+#coding #C
 The ternary operator is a shortcut to an `if / else` statement, when `assignin / returning` a value.[^2]
 The formular sounds like this. We write a `condition` followed by a `?` if this condition is true we return some value `:` if the condition is false we return some other value[^2]
 
@@ -905,6 +910,7 @@ See also [[ternary_operator.c|ternary_operator.c]]
 
 ---
 #### *Typedef*
+#coding #C
 `typedef` is a keyword in C that allows you to create an **alias (nickname)** for an existing data type. This can make code easier to read, more concise, and less repetitive.[^2]
 ##### Example in C:
 ``` c
@@ -957,6 +963,7 @@ tekst her
 ## V
 ---
 #### *Variables*
+#coding #C
 Allocated space in memory to store a value. We refer to a variable’s name to access the stored value. That variable now behaves as if it was the value it contains. But in most languages we need to declare what [[Backup/Notes/BigPile/4_Data Types/1-Introduction|datatype]] we are storing [^2]
 
 Declaring a variable takes to steps:
@@ -975,6 +982,7 @@ See also [[variables.c|variables.c]]
 
 ---
 #### *VCS - Version Control Systems*
+#VCS #GIT
 A **Version Control System (VCS)** is a tool that tracks and manages changes to files over time. It not only stores the latest version but also keeps a history of past changes, allowing users to revert to previous versions when needed.
 Its also known as Source Control Management (SCM). But SCM is a more basic term for it because many VCS can do a lot more than just managing source code.
 [[1-Introduction to version control#VCS|Learn more]]
@@ -987,6 +995,7 @@ tekst her
 
 ---
 #### *Work Pipeline*
+#GameDev 
 A **work pipeline** is a step-by-step process used to manage and complete tasks efficiently. In game development, it helps teams stay organized, work together smoothly, and move a project from idea to finished product in a structured way.
 [[2-Design your first game#Work pipeline|Read more]]
 
