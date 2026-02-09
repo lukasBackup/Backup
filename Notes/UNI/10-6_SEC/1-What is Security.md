@@ -17,3 +17,24 @@ void foo () {
  
 ```
 
+Lecture Plan
+1. What is security
+2. Secure C
+3. Web security (1+2)
+4. Access Control models 
+	1. Blive mere præcise i hvad vi mener
+	2. Grundlæggende model for adgangskontrol
+5. taint analysis
+	1. Statisk analyse
+		1. Analysere programmer uden man kører dem
+		2. vi kan bevise vise typer af fejl er der
+6. Formal Methods (1+2)
+7. Fuzzing
+	1. Tager tilfældige ting på ens program indtil det knækker
+8. Secure information flow
+	1. Det eneste veldefineret sikkerheds princip
+	2. step by step
+	3. man kan bevise noget er sikkert eller ej men ikke specifikke fejl
+	4. Konstrol
+9. Network security
+10. Privacy
