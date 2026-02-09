@@ -168,6 +168,8 @@ See
 #### *Bijection* 
 #DTG #functions
 A function that is both Injective (one-to-one) and surjective (onto). 
+```typst
+#import "@preview/cetz:0.2.2": canvas, draw
 #figure(
   canvas({
     import draw: *
@@ -180,25 +182,26 @@ A function that is both Injective (one-to-one) and surjective (onto).
     content((0, 1), anchor: "east", padding: 0.2, [b])
     content((0, 0), anchor: "east", padding: 0.2, [c])
     
-    // Codomain
-    circle((3, 2.5), radius: 0.1, fill: red, name: "b1")
-    circle((3, 1.5), radius: 0.1, fill: red, name: "b2")
-    circle((3, 0.5), radius: 0.1, fill: red, name: "b3")
-    circle((3, -0.5), radius: 0.1, fill: red, name: "b4")
-    content((3, 2.5), anchor: "west", padding: 0.2, [1])
-    content((3, 1.5), anchor: "west", padding: 0.2, [2])
-    content((3, 0.5), anchor: "west", padding: 0.2, [3])
-    content((3, -0.5), anchor: "west", padding: 0.2, [4])
+    // Codomain (removed element 4)
+    circle((3, 2), radius: 0.1, fill: red, name: "b1")
+    circle((3, 1), radius: 0.1, fill: red, name: "b2")
+    circle((3, 0), radius: 0.1, fill: red, name: "b3")
+    content((3, 2), anchor: "west", padding: 0.2, [1])
+    content((3, 1), anchor: "west", padding: 0.2, [2])
+    content((3, 0), anchor: "west", padding: 0.2, [3])
     
     // Arrows
-    line((0.1, 2), (2.9, 2.5), mark: (end: ">"))
-    line((0.1, 1), (2.9, 0.5), mark: (end: ">"))
-    line((0.1, 0), (2.9, 1.5), mark: (end: ">"))
+    line((0.1, 2), (2.9, 2), mark: (end: ">"))
+    line((0.1, 1), (2.9, 0), mark: (end: ">"))
+    line((0.1, 0), (2.9, 1), mark: (end: ">"))
     
-    content((1.5, 3), [*Injektiv funktion*])
+    content((1.5, 3), [*Bijective function*])
   }),
   caption: [Hver input har en unik output]
 )
+```
+
+ 
 
 See 
 [[4-Functions|DTG functions]]
