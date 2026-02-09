@@ -43,9 +43,14 @@ void foo () {
 
 ## Defination af software sikkerhed
 Kryptering, Dekryptering
+Brugervenligheden ud fra FIT modellen
+Hvad er et system? det svært at definere og kan tage lang tid.
+3 kopier af data
+2 forskellige medier
+1 der er off
 
 ## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
-
+![[Pasted image 20260209125732.png]]
 
 
