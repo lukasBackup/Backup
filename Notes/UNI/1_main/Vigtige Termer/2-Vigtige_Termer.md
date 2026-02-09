@@ -15,6 +15,7 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 
 ---
 #### *AI - Artificial Intelligence*
+#machineLearning
 
 ---
 #### *Algorithm*
@@ -32,7 +33,7 @@ See
 ---
 
 #### *API - Application Programming Interface*
-#coding
+#coding #network #IWP
 An **API** is a set of rules that allows software applications to communicate with each other. It defines how data and functionality are exchanged between systems. To control and secure access, many APIs use **API keys** unique identifiers included with each API request. These keys help **authenticate** (verify who or what is making the request) and **authorize** (determine what they’re allowed to access) users or applications. API keys are typically sent via HTTP headers or URL parameters and should never be hardcoded into public code, as this exposes them to misuse. While widely used, API keys are gradually being replaced by more secure methods like OAuth, which requires explicit user permission.
 
 ---
@@ -126,10 +127,37 @@ see also [[augmented_assugnment_operators.c|augmented_assignment_operators.c]]
 see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 ---
+
+
+
+
+- **Bijection**: A function that is both one-to-one and onto. See [[4-Functions]]
+- **Binary Relation**: A relation between two sets.  See [[11-Relations]]
+- **Binary Tree**: A rooted tree where each vertex has at most two children. See [[10-Trees]]
+- **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[8-Counting Principles]]
+- **Binomial Theorem**: $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. See [[16-Advanced Counting]]
+- **Bipartite Graph**: A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. See [[9-Graph Theory]]
+- **Boolean Algebra**: An algebraic structure that captures essential properties of set and logic operations. See [[13-Boolean Algebra]]
+- **Boolean Variable**: A variable that can have only two values: true (1) or false (0). See [[13-Boolean Algebra]]
+
+
 ## B
 --- 
 #### *BaaS - Browser as a Service*
 tekst her
+
+---
+#### *Basis Step*
+#DTG #Induciton
+ The initial step in a proof by mathematical induction
+
+see
+[[7-Induction and Recursion|DTG Induciton and Recursion]]
+
+---
+- **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[2-Logic and Proofs]]
+
+
 
 ---
 #### *Bitwise operators*
@@ -144,7 +172,7 @@ Bitwise operators are special operators used in low-level programming that perfo
 
 ---
 #### *Branching*
-#GIT
+#coding
 The ability for a program to alter its execution sequence
 
 ---
@@ -353,6 +381,7 @@ Functions are useful because it makes us able to do a action multiple times with
 ---
 
 #### *Function prototypes*
+#coding #C
 When defining a function _after_ the `main` function, issues can arise if the compiler encounters a call to that function before its full definition. One common issue is mismatched or missing arguments. While some compilers may still compile the code, the result may not be what you expect - leading to bugs or unpredictable behavior.
 
 To avoid this, we use a **function prototype**. A function prototype tells the compiler about a function's name, return type, and parameters before it's actually defined. This allows the compiler to validate any calls to the function for correct argument types and count.
@@ -385,6 +414,7 @@ void function(char name[], int age)
 ## G
 ---
 #### *Generic Programming*
+#coding
 Generic programming allows us to design and implement code structures—such as functions, classes, or containers—that can operate with various data types while maintaining type safety and reusability.[^3]
 
 Consider the sketch below: the boxes represent containers or lists, which in programming are commonly referred to as **vectors**. Vectors are a type of dynamic array that can store multiple elements. With generic programming, we can create a container that is not limited to a specific data type. Instead, we define it in such a way that it works with any type—whether integers, strings, or even user-defined objects.[^3]
@@ -419,6 +449,7 @@ GitHub is a web-based [[#*Git directory / Git repository (REPO)*|Git repository]
 ## H
 ---
 #### Hashes
+#network #coding 
 A **hash** is a function that takes input data of any size and produces a fixed-size string of characters, typically a sequence of numbers and letters. This result is called a **hash value** or **digest**. Hashes are designed to be **fast**, **deterministic** (same input always gives same output), and ideally **unique** for different inputs.
 
 Why using hashes?:
@@ -453,6 +484,7 @@ tekst her
 
 ---
 #### *IDE - Integrated Developer Environments*
+#coding
 tekst her
 
 ---
@@ -483,6 +515,7 @@ Maybe you say well that is the same as an compiler but no. If there is an error 
 
 ---
 #### *Iterative Methodology*
+#PBL #Governece #KomIT
 [[3-The iterative process|read more]]
 
 ---
