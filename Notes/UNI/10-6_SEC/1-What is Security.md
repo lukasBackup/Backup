@@ -42,7 +42,7 @@ void foo () {
 	1. Fylder meget i dag
 
 ## Defination af software sikkerhed
-
+Kryptering, Dekryptering
 
 ## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
