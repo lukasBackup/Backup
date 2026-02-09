@@ -17,7 +17,7 @@ void foo () {
  
 ```
 
-Lecture Plan
+## Lecture Plan
 1. What is security
 2. Secure C
 3. Web security (1+2)
@@ -35,6 +35,17 @@ Lecture Plan
 	1. Det eneste veldefineret sikkerheds princip
 	2. step by step
 	3. man kan bevise noget er sikkert eller ej men ikke specifikke fejl
-	4. Konstrol
+	4. Konstruktiv
 9. Network security
+	1. Howkings
 10. Privacy
+	1. Fylder meget i dag
+
+## Defination af software sikkerhed
+
+
+## forklar elementer i sikkerhed
+## CIA Modellen (FIT)
+
+
+
