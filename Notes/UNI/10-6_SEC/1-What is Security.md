@@ -43,7 +43,10 @@ void foo () {
 
 ## Defination af software sikkerhed
 > [!defination] Sikkerhed
-> The ability of a system to satisfy its goal
+> The ability of a system to satisfy its goals in the presence of an adversary
+
+![[Pasted image 20260209133224.png]]
+
 
 Kryptering, Dekryptering
 Brugervenligheden ud fra FIT modellen
@@ -66,8 +69,21 @@ Man kan ikke teste sikkerhed men kan teste mekanismer.
 
 Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Social engineering)
 
-Et set af faste regler og aftaler. 
-Hav en slagplan 
+
+- What is a system?
+	- Et antal komponenter der arbejder sammen for at løse en opgave
+	- Et set af faste regler og aftaler. 
+	- Et system kan være hvad som helst 
+	- Hvor meget er konteksten af et system
+-  What is a system context?
+- What goals?
+	- System goals
+	- Security goals?
+- Who/what is an adversary?
+	- What can an adversary observe?
+	- What can an adversary influence?
+	- How to describe/define an adversary?
+	- ... Threat mode
 
 
 ## forklar elementer i sikkerhed
