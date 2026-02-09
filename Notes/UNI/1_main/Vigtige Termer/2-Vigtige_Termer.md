@@ -131,7 +131,7 @@ see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 
 
-- **Bijection**: A function that is both one-to-one and onto. See [[4-Functions]]
+
 - **Binary Relation**: A relation between two sets.  See [[11-Relations]]
 - **Binary Tree**: A rooted tree where each vertex has at most two children. See [[10-Trees]]
 - **Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[8-Counting Principles]]
@@ -155,9 +155,53 @@ see
 [[7-Induction and Recursion|DTG Induciton and Recursion]]
 
 ---
-- **Biconditional Statement**: A statement of the form "p if and only if q", denoted p ↔ q.  See [[2-Logic and Proofs]]
+#### *Biconditional Statement*
+#DTG #logical-operators
+A statement of the form "p if and only if q", denoted $p \leftrightarrow q$ or $p \Leftrightarrow q$. 
+Its also known as `bi implication`
 
 
+See 
+[[2-Logic and Proofs|DTG Logic and Proofs]]
+
+---
+#### *Bijection* 
+#DTG #functions
+A function that is both Injective (one-to-one) and surjective (onto). 
+#figure(
+  canvas({
+    import draw: *
+    
+    // Domain
+    circle((0, 2), radius: 0.1, fill: blue, name: "a1")
+    circle((0, 1), radius: 0.1, fill: blue, name: "a2")
+    circle((0, 0), radius: 0.1, fill: blue, name: "a3")
+    content((0, 2), anchor: "east", padding: 0.2, [a])
+    content((0, 1), anchor: "east", padding: 0.2, [b])
+    content((0, 0), anchor: "east", padding: 0.2, [c])
+    
+    // Codomain
+    circle((3, 2.5), radius: 0.1, fill: red, name: "b1")
+    circle((3, 1.5), radius: 0.1, fill: red, name: "b2")
+    circle((3, 0.5), radius: 0.1, fill: red, name: "b3")
+    circle((3, -0.5), radius: 0.1, fill: red, name: "b4")
+    content((3, 2.5), anchor: "west", padding: 0.2, [1])
+    content((3, 1.5), anchor: "west", padding: 0.2, [2])
+    content((3, 0.5), anchor: "west", padding: 0.2, [3])
+    content((3, -0.5), anchor: "west", padding: 0.2, [4])
+    
+    // Arrows
+    line((0.1, 2), (2.9, 2.5), mark: (end: ">"))
+    line((0.1, 1), (2.9, 0.5), mark: (end: ">"))
+    line((0.1, 0), (2.9, 1.5), mark: (end: ">"))
+    
+    content((1.5, 3), [*Injektiv funktion*])
+  }),
+  caption: [Hver input har en unik output]
+)
+
+See 
+[[4-Functions|DTG functions]]
 
 ---
 #### *Bitwise operators*
