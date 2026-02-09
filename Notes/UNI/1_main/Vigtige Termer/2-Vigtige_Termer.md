@@ -64,7 +64,7 @@ return 0;
 See also [[arguments.c|arguments.c]]
 
 ---
-#### *Arithmetic operators*
+#### *Arithmetic operators* 
 #coding
 Most programming languages have their own way of using different Arithmetic operators. This is an example of how it looks in python for common mathematical operations.
 
@@ -87,6 +87,14 @@ Most programming languages have their own way of using different Arithmetic oper
 - `%`
 
 ---
+#### *Arithmetic Sequence*
+#DTG 
+A sequence where each term differs from the previous by a constant.  
+
+
+See [[6-Sequences and Summations|DTG Sequences and summations]]
+
+---
 #### *Array*
 #coding
 an array is a data structure that can store many values of the same data type.
@@ -95,7 +103,14 @@ an array is a data structure that can store many values of the same data type.
 see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]]
 
 ---
+#### *Asymptotic Notation*
+#ALG #DTG
+Notation used to describe the limiting behavior of a function.  
 
+
+See [[12-Algorithms|DTG Algorithms]]
+
+---
 #### *Augmented assignment operators*
 #coding
 Augmented assignment operators is used to replace a statement where an operator takes a variable as one of its arguments and the assigns the result back to the same variable
@@ -111,22 +126,6 @@ see also [[augmented_assugnment_operators.c|augmented_assignment_operators.c]]
 see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 ---
-
-
-**Algorithm**: A finite set of precise instructions for performing a computation or solving a problem
-- **Antisymmetric Relation**: A relation R on a set A where if (a,b) ∈ R and (b,a) ∈ R, then a = b.  See [[11-Relations]]
-- **Argument**: A sequence of statements / Premises that end with a conclusion
-- **Arithmetic Sequence**: A sequence where each term differs from the previous by a constant.  See [[6-Sequences and Summations]]
-- **Asymptotic Notation**:  Notation used to describe the limiting behavior of a function.  See [[12-Algorithms]]
-
-
-
-
-
-
-
-
-
 ## B
 --- 
 #### *BaaS - Browser as a Service*
