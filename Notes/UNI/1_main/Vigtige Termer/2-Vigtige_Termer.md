@@ -134,10 +134,8 @@ see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 
 
-- **Binomial Theorem**: $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. See [[16-Advanced Counting]]
-- **Bipartite Graph**: A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. See [[9-Graph Theory]]
-- **Boolean Algebra**: An algebraic structure that captures essential properties of set and logic operations. See [[13-Boolean Algebra]]
-- **Boolean Variable**: A variable that can have only two values: true (1) or false (0). See [[13-Boolean Algebra]]
+
+
 
 
 ## B
@@ -218,12 +216,30 @@ See
 #DTG #IMPR #coding #DataStructure
 A rooted tree where each vertex has at most two children.
 
-See [[10-Trees]]
+See [[10-Trees|DTG Trees]]
 
 ---
-Binomial Coefficient**: The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. See [[8-Counting Principles]]
+#### *Binomial Coefficient*
+#DTG #Counting 
+The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. 
+
+See [[8-Counting Principles|DTG counting Principles]]
 
 ---
+#### *Binomial Theorem* 
+#DTG #Counting
+$(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. 
+
+See [[16-Advanced Counting|DTG Advanced Counting]]
+
+---
+#### *Bipartite Graph* 
+A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. 
+
+See [[9-Graph Theory|DTG Graph Theory]]
+
+---
+
 #### *Bitwise operators*
 #coding
 Bitwise operators are special operators used in low-level programming that perform operations directly on the binary representations of integers. These operators manipulate individual bits of data, making them highly efficient for tasks like setting, clearing, toggling, or checking specific bits. Understanding how binary numbers work is essential for using bitwise operators effectively
@@ -233,6 +249,12 @@ Bitwise operators are special operators used in low-level programming that perfo
 - `^` - XOR
 - `<<` - Left shift
 - `>>` - Right shift
+
+---
+#### *Boolean Algebra* 
+An algebraic structure that captures essential properties of set and logic operations. 
+
+See [[13-Boolean Algebra|DTG Boolean Algebra]]
 
 ---
 #### *Branching*
