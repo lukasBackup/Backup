@@ -42,6 +42,9 @@ void foo () {
 	1. Fylder meget i dag
 
 ## Defination af software sikkerhed
+> [!defination] Sikkerhed
+> The ability of a system to satisfy its goal
+
 Kryptering, Dekryptering
 Brugervenligheden ud fra FIT modellen
 Hvad er et system? det svært at definere og kan tage lang tid.
@@ -65,6 +68,8 @@ Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Soc
 
 Et set af faste regler og aftaler. 
 Hav en slagplan 
+
+
 ## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
 ![[Pasted image 20260209125732.png]]
