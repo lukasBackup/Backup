@@ -144,7 +144,7 @@ Bitwise operators are special operators used in low-level programming that perfo
 
 ---
 #### *Branching*
-
+#GIT
 The ability for a program to alter its execution sequence
 
 ---
@@ -162,10 +162,12 @@ tekst her
 
 ---
 #### *CVCS - Centralized [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
+
 tekst her
 
 ---
 #### *CMD - Command Prompt*
+#coding #bash #windows
 Windows command processor
 
 ---
