@@ -307,6 +307,7 @@ There is something called [[Backup/Notes/UNI/98-ekstraCourses/python/1-introduct
 ## F
 ---
 #### *Format specifier*
+#coding #C
 A **format specifier** (denoted by `%`) is followed by a **type-specific specifier** that indicates the data type being inserted—essentially acting as a placeholder for a value. It's important to note that not all programming languages use format specifiers, and those that do may implement them differently. Below are some commonly used format specifiers in the C programming language:
 
 - `%c` – For character type.
@@ -334,6 +335,7 @@ A **format specifier** (denoted by `%`) is followed by a **type-specific specifi
 
 ---
 #### *Functions*
+#coding #C
 Functions comes in lot of ways and it very depending on the programming language. 
 In python they are called definitions (def) and in something like C it will look like this:
 ``` c
@@ -495,13 +497,14 @@ Maybe you say well that is the same as an compiler but no. If there is an error 
 ## L
 ---
 #### *Logical Operators*
-
+#coding
 - `&&` (AND)
 - `||` (OR)
 - `!` (NOT)
 
 ---
 #### *Loops*
+#coding #C
 loops let you repeat a block of code multiple times, either a known number of times or while a condition is true. Here are the most common loop types in C:
 
 - `for` loop
@@ -609,6 +612,7 @@ See also:
 ## M
 ---
 #### Manipulators
+#coding #Cpp
 Commonly used in c++
 
 Examples of manipulators: [^4]
@@ -629,9 +633,8 @@ Examples of manipulators: [^4]
 | noshowpoint     | Hides the decimal point unless necessary.           | iomanip     |
 
 ---
-
-
 #### *Memory*
+#Computer #coding
 Memory refers to a large array of bytes stored in RAM (Random Access Memory), which your computer uses to temporarily hold data and instructions. You can think of memory as a long street with many houses.[^2]
 
 - A **memory block** is a single unit in this array — one byte — used to store a value, such as a number or part of a character. You can imagine a memory block like a _person_ living in a house on the street.
@@ -641,6 +644,7 @@ So, memory is the whole neighborhood (the street), each memory block is a person
 
 ---
 #### *Multiline comment*
+#coding
 just as its name says its a comment for multible lines
 Example:[^2]
 ``` python
@@ -655,6 +659,7 @@ Comment
 ## N
 ---
 #### *Namespace*
+#coding #Cpp
 A **namespace** is a way to logically group code, such as functions, classes, and variables, to avoid naming conflicts. Think of it like giving people with the same first name different last names to tell them apart.[^3]
 
 For example, if two developers write functions with the same name, those functions would normally conflict with each other when used in the same program. To prevent this, each function can be placed inside a different namespace. This allows developers to reuse the same names in different contexts without causing errors or confusion.[^3]
@@ -672,6 +677,7 @@ Namespaces are essential for organizing code in large projects and for using lib
 ## O
 ---
 #### *OOP - Object Oriented Programing*
+#coding #Cpp
 Object-Oriented Programming (OOP) is a programming paradigm that allows developers to structure their code around _objects_, which are instances of _classes_. A class serves as a blueprint for creating objects and encapsulates both data (attributes) and behavior (methods) relevant to a particular concept or functionality. This approach promotes reusability, scalability, and clearer code organization by modeling real-world entities and their interactions within the software.[^3]
 
 _Sketch:_
@@ -715,6 +721,7 @@ def function(parameter)
 
 ---
 #### *Pointers*
+#C #coding
 A **pointer** in programming (especially in languages like C and C++) is a **variable-like construct** that stores the **memory address** of another value or object—this could be a single variable, an array element, a structure, or even a function. Rather than holding actual data, a pointer "points to" where the data is stored in memory.[^2]
 
 Pointers are powerful tools that allow for:
@@ -783,12 +790,14 @@ tekst her
 
 ---
 #### *Script*
+#scripting #coding
 In programming it can be very hard to know the difference between scripts and programs, but en general we say that a script is a program with a short **development cycle** that can be created and deployed rapidly. 
 
 In other words *“A script is a program that is short, simple, and can be written very quickly”*
 
 ---
 #### *Semantics*
+#coding
 The definition of a semantic is described as “The actual meaning of statements”.
 
 When talking about programming we say the Semantics is the effect the instructions have.
@@ -806,6 +815,7 @@ Types of sets
 	that is because it is an set that includes an element where the element is just emptyset
 ---
 #### *SSH - Secure Shell*
+#network #port
 SSH (Secure Shell) is a secure network protocol widely used for remotely accessing and managing servers, especially Linux, Unix, and networking devices like routers. It ensures data confidentiality and integrity through strong encryption, making it a reliable tool for system administrators and developers.
 
 Operating on the principle of public-key encryption, SSH involves a client (user’s device) connecting to a remote SSH server. Authentication can be done with passwords but is more securely handled using SSH keys: a pair consisting of a public key (shared with the server) and a private key (kept secret by the client). Only the server with the matching private key can decrypt the communication, keeping intercepted data unreadable to outsiders.
@@ -995,12 +1005,13 @@ tekst her
 
 ---
 #### *Work Pipeline*
-#GameDev 
+#GameDev #Management
 A **work pipeline** is a step-by-step process used to manage and complete tasks efficiently. In game development, it helps teams stay organized, work together smoothly, and move a project from idea to finished product in a structured way.
 [[2-Design your first game#Work pipeline|Read more]]
 
 ---
 #### *Working tree*
+#GIT
 The working tree is the first of the 3 steps in the [[2-Git|git]] progress its the area where you work on your project, this is your local folder on your computer. These files are editable files. The files you edit here will be changed only in your working tree.
 the next step is called [[#*Staging area (index)*|staging area (index)]][^5]
 
@@ -1014,6 +1025,7 @@ Third step : [[#*Git directory / Git repository (REPO)*|Git directory]]
 ## X
 ---
 #### *XML - eXtensible Markup Language*
+#Extension #filetype
 tekst her
 
 ---
@@ -1022,6 +1034,7 @@ tekst her
 ## Y
 ---
 #### *YAML - Yet Another Markup Language*
+#Extension #filetype
 tekst her
 
 ---
