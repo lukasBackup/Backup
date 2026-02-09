@@ -52,9 +52,15 @@ Hvad er et system? det svært at definere og kan tage lang tid.
 
 Hvad skal systemmet, hvad er vores system -> Sikkerheden(Hvad kan systemmet, hvad kan bruger på systemet)
 
+Et system er sikkert hvis det konckvent kan opfylde sit mål.
+
+
 Man skal definere vunabilities
 
-Give sikkerhedskurser til brugerne sådan de 
+Give sikkerhedskurser til brugerne sådan de ved hvad sikkerheden indebære (Social engineering)
+
+Et set af faste regler og aftaler. 
+Hav en slagplan 
 ## forklar elementer i sikkerhed
 ## CIA Modellen (FIT)
 ![[Pasted image 20260209125732.png]]
