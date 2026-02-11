@@ -17,4 +17,21 @@ Insertion-sort(A)
 
 ![[Pasted image 20260211082918.png]]
 
-## 
+## Loop Invariants
+### Initialisation
+### Maintenance/induction
+### Termination
+
+## Runtime analysis
+
+|     |     |     |
+| --- | --- | --- |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
