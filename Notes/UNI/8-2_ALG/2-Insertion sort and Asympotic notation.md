@@ -1,3 +1,4 @@
+# Insertion sort
 [Insertion sort](https://www.geeksforgeeks.org/dsa/insertion-sort-algorithm/)
 
 ```
@@ -37,4 +38,15 @@ Insertion-sort(A)
 
 $$T(n)=\textcolor{lightgreen}{c_1n}+\textcolor{pink}{(c_2+c_4+c_8)(n-1)}+\textcolor{cyan}{c_5\sum_{j=2}^{n}t_j}+\textcolor{orange}{(c_6+c_7)\sum_{j=2}^{n}(t_j-1)}$$
 $$= c_1n+(c_2+c_4+c_5+c_8)(n-1)$$
-$$=(c_1+c_2+c_4+c_5+c_8)(n)-(c_2+c_4)$$
+$$=(c_1+c_2+c_4+c_5+c_8)(n)-(c_2+c_4+c_5+c_8)$$
+What type of function is this?
+first lets see what number the sum is
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.2.11 - 9.14am.drawing",
+	"width": 822,
+	"aspectRatio": 1.6472944884339915
+}
+```
