@@ -50,3 +50,10 @@ first lets see what number the sum is
 	"aspectRatio": 1.6472944884339915
 }
 ```
+
+
+Its a quadratic function on n
+this is seen in the worst case analysis
+
+
+# Asymptotic
