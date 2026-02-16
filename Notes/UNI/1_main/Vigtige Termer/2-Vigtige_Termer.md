@@ -8,11 +8,12 @@ Type: information
 ---
 
 ## A
+---
 #### *AAA - Authentication, Authorization, Accounting*
+#CyperVærnepligten #SEC
 - Authentication: Proves that users are who they say they are.
 - Authorization: Determines what resources users can access or the operation they are allowed to perform
 - Accounting: Records what users do and what they access
-
 
 ---
 #### *Address operator*
@@ -37,7 +38,11 @@ See
 [[11-Relations|DTG Relations]]
 
 ---
+#### *AP - Access Point*
+#network #CyperVærnepligten 
+A device that provides wireless service for clients within its coverage area or cell
 
+---
 #### *API - Application Programming Interface*
 #coding #network #IWP
 An **API** is a set of rules that allows software applications to communicate with each other. It defines how data and functionality are exchanged between systems. To control and secure access, many APIs use **API keys** unique identifiers included with each API request. These keys help **authenticate** (verify who or what is making the request) and **authorize** (determine what they’re allowed to access) users or applications. API keys are typically sent via HTTP headers or URL parameters and should never be hardcoded into public code, as this exposes them to misuse. While widely used, API keys are gradually being replaced by more secure methods like OAuth, which requires explicit user permission.
@@ -102,12 +107,24 @@ A sequence where each term differs from the previous by a constant.
 See [[6-Sequences and Summations|DTG Sequences and summations]]
 
 ---
+#### *ARPANET - Advanced Research Projects Agency Network*
+#routing #network #CyperVærnepligten 
+
+---
 #### *Array*
 #coding
 an array is a data structure that can store many values of the same data type.
 
 
 see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]]
+
+---
+#### *ASA- Adaptive Security Appliance*
+#cisco #network #CyperVærnepligten 
+A Cisco firewall
+
+---
+#### *ASDM - *
 
 ---
 #### *Asymptotic Notation*
