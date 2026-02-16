@@ -16,6 +16,11 @@ Type: information
 - Accounting: Records what users do and what they access
 
 ---
+#### *Agent based*
+#network #CyperVærnepligten 
+Some software that can monitor an client for an IT-administrator. This can be set to give specific logs
+
+---
 #### *ACS - Access Control Server*
 #cisco #network #CyperVærnepligten #SEC
 Cisco's secure Access Control Server
@@ -134,7 +139,7 @@ see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]
 ---
 #### *AS - Authentication Server*
 #CyperVærnepligten #network 
-An 802.1x entity
+An 802.1x entity that authenticates users or clients based on their credentials, as matched against a user database. In a wireless network, a [[RADIUS]] server is an **AS**
 
 ---
 #### *ASA- Adaptive Security Appliance*
@@ -170,7 +175,10 @@ see also [[augmented_assugnment_operators.c|augmented_assignment_operators.c]]
 see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
 ---
+#### *AWS - Amazon Web Service*
+#Cloud #CyperVærnepligten #network 
 
+---
 
 
 
