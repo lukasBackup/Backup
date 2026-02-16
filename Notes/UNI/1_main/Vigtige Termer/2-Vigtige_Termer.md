@@ -8,6 +8,12 @@ Type: information
 ---
 
 ## A
+#### *AAA - Authentication, Authorization, Accounting*
+- Authentication: Proves that users are who they say they are.
+- Authorization: Determines what resources users can access or the operation they are allowed to perform
+- Accounting: Records what users do and what they access
+
+
 ---
 #### *Address operator*
 #coding
