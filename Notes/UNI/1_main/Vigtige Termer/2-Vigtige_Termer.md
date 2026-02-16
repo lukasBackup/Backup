@@ -35,12 +35,17 @@ Cisco's secure Access Control Server
 An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
 
 ---
+#### *ADS -Alternate Data Stream*
+#CyperVærnepligten 
+
+---
 #### *Adversary*
 #CyperVærnepligten #SEC
 Same as an evil hacker, enemy, opponent or [[threat actor]]
 
 ---
-#### *Adversary Information tool*
+#### *Adversary Information Tools*
+#CyperVærnepligten #SEC
 
 ---
 #### *AES - Advanced Encrypting Standard*
@@ -50,6 +55,11 @@ Same as an evil hacker, enemy, opponent or [[threat actor]]
 ---
 #### *AI - Artificial Intelligence*
 #machineLearning
+
+---
+#### *Air Gapping*
+#network #
+To isolate yourself
 
 ---
 #### *AIS - Automated Indicator Sharing*
@@ -82,6 +92,11 @@ A device that provides wireless service for clients within its coverage area or 
 #### *API - Application Programming Interface*
 #coding #network #IWP
 An **API** is a set of rules that allows software applications to communicate with each other. It defines how data and functionality are exchanged between systems. To control and secure access, many APIs use **API keys** unique identifiers included with each API request. These keys help **authenticate** (verify who or what is making the request) and **authorize** (determine what they’re allowed to access) users or applications. API keys are typically sent via HTTP headers or URL parameters and should never be hardcoded into public code, as this exposes them to misuse. While widely used, API keys are gradually being replaced by more secure methods like OAuth, which requires explicit user permission.
+
+---
+#### *APT - Advanced Persistent Threat*
+#SEC #CyperVærnepligten 
+a sophisticated, long-term, and targeted cyberattack where intruders gain unauthorized access to a network, remaining undetected for an extended period to steal sensitive data
 
 ---
 #### *Argument*
@@ -168,6 +183,10 @@ A Cisco firewall
 #### *ASDM - Adaptive Security Device Manager*
 #cisco #CyperVærnepligten #firewall
 [[#*GUI - Graphical User Interface*|GUI]] for [[#*ASA- Adaptive Security Appliance*|ASA]]
+
+---
+#### *ASP - Active Server Page*
+#CyperVærnepligten 
 
 ---
 #### *Asymptotic Notation*
