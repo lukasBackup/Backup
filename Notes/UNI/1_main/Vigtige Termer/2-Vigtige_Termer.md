@@ -35,9 +35,17 @@ Cisco's secure Access Control Server
 An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
 
 ---
+#### *Adversary*
+#CyperVærnepligten #SEC
+Same as an evil hacker, enemy, opponent or [[threat actor]]
+
+---
+#### *Adversary Information tool*
+
+---
 #### *AES - Advanced Encrypting Standard*
-#CyperVærnepligten #encryption
-**AES** is an encrypting [[#*Algorithm*|algorithm]] that can be used together with the [[WPA]] serie to encrypt passwords on a wifi router, when an password for the routers [[SSID]] gets configured. **AES** is also used in other situations because is very recognized by the american state. Another encryption method you can use is  
+#CyperVærnepligten #encryption #SEC
+**AES** is an encrypting [[#*Algorithm*|algorithm]] that can be used together with the [[WPA]] serie to encrypt passwords on a wifi router, when an password for the routers [[SSID]] gets configured. **AES** is also used in other situations because is very recognized by the american state. The encryption method used a lot before **AES** is [[TKIP]], though it is not recognized as an secure encryption method anymore.
 
 ---
 #### *AI - Artificial Intelligence*
@@ -51,6 +59,11 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 #### *Algorithm*
 #ALG #DiscreteMath 
 A finite set of precise instructions for performing a computation or solving a problem
+
+---
+#### *AMP - Advanced Malware Protection*
+#SEC #CyperVærnepligten #malware
+
 
 ---
 #### *Antisymmetric Relation*
