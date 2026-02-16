@@ -25,6 +25,8 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 #machineLearning
 
 ---
+#### *AIS - Automated Indicator Sharing*
+---
 #### *Algorithm*
 #ALG #DiscreteMath 
 A finite set of precise instructions for performing a computation or solving a problem
@@ -120,11 +122,13 @@ see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]
 
 ---
 #### *ASA- Adaptive Security Appliance*
-#cisco #network #CyperVærnepligten 
+#cisco #network #CyperVærnepligten #firewall 
 A Cisco firewall
 
 ---
-#### *ASDM - *
+#### *ASDM - Adaptive Security Device Manager*
+#cisco #CyperVærnepligten #firewall
+[[#*GUI - Graphical User Interface*|GUI]] for [[#*ASA- Adaptive Security Appliance*|ASA]]
 
 ---
 #### *Asymptotic Notation*
@@ -560,6 +564,9 @@ Third step : Git directory
 #### *Github*
 GitHub is a web-based [[#*Git directory / Git repository (REPO)*|Git repository]] hosting service. On top of the version control functionality of [[#*Git*|Git]], GitHub includes extra features like bug tracking, wikis, and task management. GitHub lets us share and access repositories on the web and copy or clone them to our local computer, so we can work on them.
 [[4-Remote Repositories|Learn more]]
+
+---
+#### *GUI - Graphical User Interface*
 
 ---
 ## H
