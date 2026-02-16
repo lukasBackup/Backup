@@ -16,6 +16,15 @@ Type: information
 - Accounting: Records what users do and what they access
 
 ---
+#### *ACS - Access Control Server*
+#cisco #network #CyperVærnepligten #SEC
+Cisco's secure Access Control Server
+
+---
+#### *ACL - Access Control List*
+#network #CyperVærnepligten #SEC 
+
+---
 #### *Address operator*
 #coding
 An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
@@ -26,6 +35,8 @@ An Address operator is a special [[#*Unary*|unary]] operator that returns the ad
 
 ---
 #### *AIS - Automated Indicator Sharing*
+#SEC #CyperVærnepligten #network 
+
 ---
 #### *Algorithm*
 #ALG #DiscreteMath 
@@ -119,6 +130,11 @@ an array is a data structure that can store many values of the same data type.
 
 
 see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]]
+
+---
+#### *AS - Authentication Server*
+#CyperVærnepligten #network 
+An 802.1x entity
 
 ---
 #### *ASA- Adaptive Security Appliance*
