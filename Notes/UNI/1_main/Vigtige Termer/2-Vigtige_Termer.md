@@ -35,6 +35,11 @@ Cisco's secure Access Control Server
 An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
 
 ---
+#### *AES - Advanced Encrypting Standard*
+#CyperVærnepligten #encryption
+**AES** is an encrypting [[#*Algorithm*|algorithm]] that can be used together with the [[WPA]] serie to encrypt passwords on a wifi router, when an password for the routers [[SSID]] gets configured. **AES** is also used in other situations because is very recognized by the american state. Another encryption method you can use is  
+
+---
 #### *AI - Artificial Intelligence*
 #machineLearning
 
