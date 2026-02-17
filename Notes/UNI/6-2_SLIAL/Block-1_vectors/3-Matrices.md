@@ -82,3 +82,7 @@ $T_1 (e_1)=e_1$
 $T_1(e_2)=-e_2$
 
 > i hat and j hat
+
+We cannot write a matrix of something that is not linear
+
+### incidents matrices
