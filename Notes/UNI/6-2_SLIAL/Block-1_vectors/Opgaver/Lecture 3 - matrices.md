@@ -40,5 +40,6 @@ $$
 $$
 d)
 $$
-[a_1]
+[a_1^T \cdots a_n^T ] = 1\times (m\times n)
 $$
+Matri
