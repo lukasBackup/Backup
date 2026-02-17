@@ -91,7 +91,7 @@ k =
     x & y
   \end{pmatrix} & 
   0 = \begin{pmatrix}
-    0 & 0\\
+    0\\
   \end{pmatrix}
 \end{pmatrix}
 $$
@@ -120,7 +120,26 @@ $$
 
 
 A is tall:
-
+$$
+k =
+\begin{pmatrix}
+  I= \begin{pmatrix}
+    1 \\
+    0
+  \end{pmatrix} &
+  A^T= \begin{pmatrix}
+    x & y \\
+  \end{pmatrix} \\
+  A= \begin{pmatrix}
+    x \\
+    y
+  \end{pmatrix} & 
+  0 = \begin{pmatrix}
+    0 & 0 \\
+    0 & 0
+  \end{pmatrix}
+\end{pmatrix}
+$$
 
 
 c) K is Symmetric , i.e. $K^T=K$
@@ -136,3 +155,4 @@ We can see that only the $A^T$ changes.
 $m^i = m_i$
 The $I$ column of A is the same as the $I$ row of the A transpose
 
+d) 
