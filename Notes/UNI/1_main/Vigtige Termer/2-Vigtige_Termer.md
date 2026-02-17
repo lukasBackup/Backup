@@ -58,7 +58,7 @@ Same as an evil hacker, enemy, opponent or [[threat actor]]
 
 ---
 #### *Air Gapping*
-#network #
+#network #CyperVærnepligten 
 To isolate yourself
 
 ---
