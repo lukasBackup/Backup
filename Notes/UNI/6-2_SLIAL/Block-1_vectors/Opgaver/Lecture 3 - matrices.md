@@ -170,6 +170,26 @@ It is not. We can see this since $n_1$ and $n_2$ does not need to be the same, t
 ---
 6.6 Matrix vector multiplication. For each of the following matrices, describe in words how $x$ and $y = Ax$ are related. In each case $x$ and $y$ are n-vectors, with $n = 3k$
 
-
+når identites matricesen 3. plads bliver første i output
 
 K er dimentionerne i vores identites matrice
+
+k=2
+1 0 0
+0 1 0
+0 0 1
+
+$$
+A=
+\begin{pmatrix}
+  0 & 0 & i_k \\
+  0 & i_k & 0 \\
+  i_k & 0 & 0
+\end{pmatrix}
+= 
+\begin{pmatrix}
+  0 & 0 & 0 & 0 & 1 & 0\\
+  \\
+  
+\end{pmatrix}
+$$
