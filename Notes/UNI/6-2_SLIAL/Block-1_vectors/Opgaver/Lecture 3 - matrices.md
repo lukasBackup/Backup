@@ -71,19 +71,37 @@ Therefore $n_2 = m_2$
 This means that $n_2 + n_1 = m_2 + m_1$ meaning K is a square
 
 b) A is square or wide?
+A can both be wide and square but it can also be tall therefore this is false
+Since its only bond to the width of $I$, but can be taller, so we can not say its always wide or square
+
+A is wide:
 $$
+k =
 \begin{pmatrix}
   I= \begin{pmatrix}
     1 & 0 \\
     0 & 1
   \end{pmatrix} &
-  I= \begin{pmatrix}
-    1 & 0 \\
-    0 & 1
+  A^T= \begin{pmatrix}
+    x \\
+    y
   \end{pmatrix} \\
   A= \begin{pmatrix}
-    x & y \\
-    y & x
+    x & y
+  \end{pmatrix} & 
+  0 = \begin{pmatrix}
+    0 \\
+    0
   \end{pmatrix}
 \end{pmatrix}
 $$
+A is square:
+
+
+
+A is tall:
+
+
+
+c) K is Symmetric , i.e. $K^T=K$
+It is Symmetric. 
