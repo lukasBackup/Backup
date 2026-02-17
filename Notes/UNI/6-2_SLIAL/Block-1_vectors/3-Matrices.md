@@ -52,3 +52,7 @@ $$
 
 ## Matrix vector product
 the number of columns needs to be equal to the number of rows
+
+we know the first row.
+
+we use transpose on the vectors
