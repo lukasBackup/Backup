@@ -66,4 +66,9 @@ I =
 \end{pmatrix}
 $$
 This means that the width $n_?$ and height $m_?$ of $I$ is the same.
-We cam see that we ha
+We cam see that we have both $A$ and $A^T$. This means that the height of A $n_2$ becomes the width of the $A^T$ $(m_2)$
+Therefore $n_2 = m_2$
+This means that $n_2 + n_1 = m_2 + m_1$ meaning K is a square
+
+b) A is square or wide?
+
