@@ -8,12 +8,15 @@ a_n
 \end{pmatrix}
 $$
 $$
+=
 \begin{pmatrix}
-a_{1\cdot m}  \\
+a_{(1\times m)\times1}  \\
 \vdots \\
-a_{n\cdot m}
+a_{(n\times m)\times1}
 \end{pmatrix}
+= (nm)\times 1
 $$
+
 
 b)
 $$
