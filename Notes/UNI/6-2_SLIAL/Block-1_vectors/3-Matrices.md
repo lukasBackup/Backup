@@ -61,5 +61,18 @@ we use transpose on the vectors
 ### Defining a metrix that does this operation
 
 $$
-\begin{pmatrix}   v_1 \\  ... \\ v_n   \end{pmatrix}
+\begin{pmatrix}   v_1 \\  \vdots \\ v_n   \end{pmatrix}
+$$
+
+## Examples - Directed Graphs / Relations
+$$R = {(1,4)$$
+
+$$
+M=
+\begin{pmatrix}
+  0 & 0 & 0 & 1 \\
+  1 &  0& 1 & 0 \\
+  0 & 0 & 1 & 0 \\
+  1 & 0 & 0 & 0
+\end{pmatrix}
 $$
