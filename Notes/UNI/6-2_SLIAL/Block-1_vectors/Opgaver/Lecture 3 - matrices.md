@@ -114,3 +114,5 @@ K=
 \end{pmatrix}
 $$
 We can see that only the $A^T$ changes. 
+The I column of A is the same as the I row of the A transpose
+$m^i = m_i$
