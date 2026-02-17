@@ -26,3 +26,19 @@ $$
   a_{n}^T
 \end{pmatrix}
 $$
+$$
+=
+\begin{pmatrix}
+  a_{1\times m}  \\
+  \vdots \\
+  a_{n \times m}
+\end{pmatrix}
+$$
+c)
+$$
+[a_1 \dots a_n] = m\times n
+$$
+d)
+$$
+[a_1]
+$$
