@@ -48,6 +48,7 @@ $$
 6.3 
 Block matrix. Assuming the matrix.
 $$
+K= 
 \begin{pmatrix}
   I & A^T \\
   A & 0
@@ -104,4 +105,12 @@ A is tall:
 
 
 c) K is Symmetric , i.e. $K^T=K$
-It is Symmetric. 
+It is Symmetric. We can see that when we transpose it, it becomes:
+$$
+K= 
+\begin{pmatrix}
+  I & A \\
+  A^T & 0
+\end{pmatrix}
+$$
+We can see that only the $A^T$ changes. 
