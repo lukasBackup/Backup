@@ -30,4 +30,22 @@ upper triangular
 # Operations on matrices
 
 ## Transpose
-what used to be the first row is now the first coloumn, first column bec
+what used to be the first row is now the first coloumn, first column becomes the first row. and so on
+
+the transpose of the transpose brings me back to where i start
+
+
+## Addition
+cannot add to matrices that is not the same size!
+
+
+## Scalar product 
+scale all the entries up
+
+## Matrix norm
+there is several ways of doing it. Some works fine and some are a mess we do not work with those are a mess
+
+
+$$
+||A|| = \sqrt{\sum}
+$$
