@@ -19,4 +19,6 @@ the diagonal stars is whatever we like also 0.
 upper triangular 
 
 
-[]
+> [!definition] sparse matrix
+> A matrix is sparse if it has few non-zero entries. The number of non-zero entires is denotes as $nnz(A)$
+
