@@ -22,3 +22,12 @@ upper triangular
 > [!definition] sparse matrix
 > A matrix is sparse if it has few non-zero entries. The number of non-zero entires is denotes as $nnz(A)$
 
+
+
+# Block Matrices
+
+
+# Operations on matrices
+
+## Transpose
+what used to be the first row is now the first coloumn, first column bec
