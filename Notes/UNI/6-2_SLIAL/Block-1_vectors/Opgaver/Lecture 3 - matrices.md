@@ -170,23 +170,19 @@ It is not. We can see this since $n_1$ and $n_2$ does not need to be the same, t
 ---
 6.6 Matrix vector multiplication. For each of the following matrices, describe in words how $x$ and $y = Ax$ are related. In each case $x$ and $y$ are n-vectors, with $n = 3k$
 
+---
+### Example description with k = 2
 When the identy matrices 3. spot becomes the first in the output
-
 K is the dimentions in our identies matrices
-
-k=2
-1 0 0
-0 1 0
-0 0 1
 If $k= 2$ then $I$ would:
 $$
+I =
 \begin{pmatrix}
   1 & 0 & 0 \\
-  x_2 \\
-  x_3
+  0 & 1 & 0 \\
+  0 & 0 & 1
 \end{pmatrix}
-$$
-$$
+$$$$
 A=
 \begin{pmatrix}
   0 & 0 & i_k \\
@@ -221,3 +217,4 @@ A=
   x_2
 \end{pmatrix}
 $$
+---
