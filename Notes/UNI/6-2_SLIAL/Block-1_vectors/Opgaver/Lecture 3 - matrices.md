@@ -91,13 +91,32 @@ k =
     x & y
   \end{pmatrix} & 
   0 = \begin{pmatrix}
-    0 \\
-    0
+    0 & 0\\
   \end{pmatrix}
 \end{pmatrix}
 $$
 A is square:
-
+$$
+k =
+\begin{pmatrix}
+  I= \begin{pmatrix}
+    1 & 0 \\
+    0 & 1
+  \end{pmatrix} &
+  A^T= \begin{pmatrix}
+    x & z\\
+    y & w
+  \end{pmatrix} \\
+  A= \begin{pmatrix}
+    x & y \\
+    z & w
+  \end{pmatrix} & 
+  0 = \begin{pmatrix}
+    0 & 0\\
+    0 & 0
+  \end{pmatrix}
+\end{pmatrix}
+$$
 
 
 A is tall:
