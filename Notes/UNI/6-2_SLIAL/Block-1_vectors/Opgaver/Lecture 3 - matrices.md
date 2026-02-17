@@ -49,17 +49,21 @@ $$
 Block matrix. Assuming the matrix.
 $$
 \begin{pmatrix}
-  a_{1}^T  \\
-  \vdots \\
-  a_{n}^T
+  I & A^T \\
+  A & 0
 \end{pmatrix}
 $$
 makes sense, which of the following statements must be true? ('Must be true' means that it follows with no additional assumptions.)
 a) K is square
-  we know that I is a square because it is defined like this:
+  we know that $I$ is a square because it is defined like this:
 $$
-i =
+I =
 \begin{pmatrix}
-
+1 & 0 & 0 & 0\\
+0 & 1 & 0 & 0\\
+0 & 0 & 1 & 0\\
+0 & 0 & 0 & 1
 \end{pmatrix}
 $$
+This means that the width $n_?$ and height $m_?$ of $I$ is the same.
+We cam see that we ha
