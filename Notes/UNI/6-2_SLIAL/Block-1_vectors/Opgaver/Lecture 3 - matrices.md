@@ -48,14 +48,18 @@ $$
 6.3 
 Block matrix. Assuming the matrix.
 $$
-K= 
 \begin{pmatrix}
-  I & A^T  \\
-  A & 0
+  a_{1}^T  \\
+  \vdots \\
+  a_{n}^T
 \end{pmatrix}
 $$
 makes sense, which of the following statements must be true? ('Must be true' means that it follows with no additional assumptions.)
 a) K is square
+  we know that I is a square because it is defined like this:
 $$
+i =
+\begin{pmatrix}
 
+\end{pmatrix}
 $$
