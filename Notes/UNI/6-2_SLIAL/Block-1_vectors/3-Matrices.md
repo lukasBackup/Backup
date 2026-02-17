@@ -47,5 +47,8 @@ there is several ways of doing it. Some works fine and some are a mess we do not
 
 
 $$
-||A|| = \sqrt{\sum}
+||A|| = \sqrt{\sum_{i=1}^{n}\sum_{j=1}^{m}A^2_ {i,j}}
 $$
+
+## Matrix vector product
+the number of columns needs to be equal to the number of rows
