@@ -54,4 +54,8 @@ K=
   A & 0
 \end{pmatrix}
 $$
-makes sense, which of the following statements must be true? ('')
+makes sense, which of the following statements must be true? ('Must be true' means that it follows with no additional assumptions.)
+a) K is square
+$$
+
+$$
