@@ -56,3 +56,10 @@ the number of columns needs to be equal to the number of rows
 we know the first row.
 
 we use transpose on the vectors
+
+
+### Defining a metrix that does this operation
+
+$$
+\begin{pmatrix}   v_1 \\  ... \\ v_n   \end{pmatrix}
+$$
