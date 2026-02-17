@@ -168,4 +168,8 @@ d) The identity and zero submatrices in K have the same dimensions
 It is not. We can see this since $n_1$ and $n_2$ does not need to be the same, the same with $m_1$ and $m_2$
 
 ---
-6.6 
+6.6 Matrix vector multiplication. For each of the following matrices, describe in words how $x$ and $y = Ax$ are related. In each case $x$ and $y$ are n-vectors, with $n = 3k$
+
+
+
+K er dimentionerne i vores identites matrice
