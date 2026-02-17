@@ -76,3 +76,7 @@ M=
   1 & 0 & 0 & 0
 \end{pmatrix}
 $$
+## Geometric transformations
+this works in any dimensions but we try it in 2D
+$T_1 (e_1)=e_1$
+$T_1(e_2)=-e_2$
