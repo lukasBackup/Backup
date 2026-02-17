@@ -85,4 +85,14 @@ $T_1(e_2)=-e_2$
 
 We cannot write a matrix of something that is not linear
 
-### incidents matrices
+## incidents matrices
+-1 = leaves 1 = arrives
+$$
+M=
+\begin{pmatrix}
+  -1 & 1 & 0 & 1 \\
+  0 &  -1 & -1 & 0\\
+  0 & 0 & 1 & 0 \\
+  1 & 0 & 0 & -1
+\end{pmatrix}
+$$
