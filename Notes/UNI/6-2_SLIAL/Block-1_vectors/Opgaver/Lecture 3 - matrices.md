@@ -1,3 +1,4 @@
+6.1 
 matrix and vector notation. Suppose $a_1 \dots, a_n$ are m-vectors. Determine whether each expression below makes sense (i.e., uses valid notation). If the expression does make sense, give its dimensions
 a)
 $$
@@ -33,7 +34,9 @@ $$
   \vdots \\
   a_{n \times m}
 \end{pmatrix}
+= n \times m
 $$
+
 c)
 $$
 [a_1 \dots a_n] = m\times n
@@ -42,4 +45,13 @@ d)
 $$
 [a_1^T \cdots a_n^T ] = 1\times (m\times n)
 $$
-Matri
+6.3 
+Block matrix. Assuming the matrix.
+$$
+K= 
+\begin{pmatrix}
+  I & A^T  \\
+  A & 0
+\end{pmatrix}
+$$
+makes sense, which of the following statements must be true? ('')
