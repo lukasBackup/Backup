@@ -17,6 +17,7 @@ a_{(n\times m)\times1}
 \end{pmatrix}
 = (nm)\times 1
 $$
+---
 
 
 b)
@@ -36,15 +37,18 @@ $$
 \end{pmatrix}
 = n \times m
 $$
+---
 
 c)
 $$
 [a_1 \dots a_n] = m\times n
 $$
+---
 d)
 $$
 [a_1^T \cdots a_n^T ] = 1\times (m\times n)
 $$
+---
 6.3 
 Block matrix. Assuming the matrix.
 $$
@@ -55,6 +59,8 @@ K=
 \end{pmatrix}
 $$
 makes sense, which of the following statements must be true? ('Must be true' means that it follows with no additional assumptions.)
+
+---
 a) K is square
   we know that $I$ is a square because it is defined like this:
 $$
@@ -71,6 +77,7 @@ We cam see that we have both $A$ and $A^T$. This means that the height of A $n_2
 Therefore $n_2 = m_2$
 This means that $n_2 + n_1 = m_2 + m_1$ meaning K is a square
 
+---
 b) A is square or wide?
 A can both be wide and square but it can also be tall therefore this is false
 Since its only bond to the width of $I$, but can be taller, so we can not say its always wide or square
@@ -142,6 +149,7 @@ k =
 $$
 
 
+---
 c) K is Symmetric , i.e. $K^T=K$
 It is Symmetric. We can see that when we transpose it, it becomes:
 $$
@@ -155,4 +163,9 @@ We can see that only the $A^T$ changes.
 $m^i = m_i$
 The $I$ column of A is the same as the $I$ row of the A transpose
 
-d) 
+---
+d) The identity and zero submatrices in K have the same dimensions  
+It is not. We can see this since $n_1$ and $n_2$ does not need to be the same, the same with $m_1$ and $m_2$
+
+---
+6.6 
