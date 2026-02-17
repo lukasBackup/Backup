@@ -71,4 +71,19 @@ Therefore $n_2 = m_2$
 This means that $n_2 + n_1 = m_2 + m_1$ meaning K is a square
 
 b) A is square or wide?
-
+$$
+\begin{pmatrix}
+  I= \begin{pmatrix}
+    1 & 0 \\
+    0 & 1
+  \end{pmatrix} &
+  I= \begin{pmatrix}
+    1 & 0 \\
+    0 & 1
+  \end{pmatrix} \\
+  A= \begin{pmatrix}
+    x & y \\
+    y & x
+  \end{pmatrix}
+\end{pmatrix}
+$$
