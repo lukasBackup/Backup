@@ -280,8 +280,6 @@ A function that is both Injective (one-to-one) and surjective (onto).
 )
 ```
 
- 
-
 See 
 [[4-Functions|DTG functions]]
 
