@@ -1,81 +1,73 @@
 ---
 title: Vigtige Termer
-tags: []
+tags:
 Type: information
 ---
-| [[#A]] | [[#B]] | [[#C]] | [[#D]] | [[#E]] | [[#F]] | [[#G]] | [[#H]] | [[#I]] | [[#J]] | [[#K]] | [[#L]] | [[#M]] | [[#N]] | [[#O]] | [[#P]] | [[#Q]] | [[#R]] | [[#S]] | [[#T]] | [[#U]] | [[#V]] | [[#W]] | [[#X]] | [[#Y]] | [[#Z]] | [[#Æ]] | [[#Ø]] | [[#Å]] |
-
 ---
+| [[#A]] | [[#B]] | [[#C]] | [[#D]] | [[#E]] | [[#F]] | [[#G]] | [[#H]] | [[#I]] | [[#J]] | [[#K]] | [[#L]] | [[#M]] | [[#N]] | [[#O]] | [[#P]] | [[#Q]] | [[#R]] | [[#S]] | [[#T]] | [[#U]] | [[#V]] | [[#W]] | [[#X]] | [[#Y]] | [[#Z]] | [[#Æ]] | [[#Ø]] | [[#Å]] |
+****
 
 ## A
----
+****
 #### *AAA - Authentication, Authorization, Accounting*
 #CyperVærnepligten #SEC
 - Authentication: Proves that users are who they say they are.
 - Authorization: Determines what resources users can access or the operation they are allowed to perform
 - Accounting: Records what users do and what they access
-
----
+****
 #### *Agent based*
 #network #CyperVærnepligten 
 Some software that can monitor an client for an IT-administrator. This can be set to give specific logs
-
----
+****
 #### *ACS - Access Control Server*
 #cisco #network #CyperVærnepligten #SEC
 Cisco's secure Access Control Server
-
----
+****
 #### *ACL - Access Control List*
 #network #CyperVærnepligten #SEC 
-
----
+****
 #### *Address operator*
 #coding
 An Address operator is a special [[#*Unary*|unary]] operator that returns the address of a variable. The address operator is definded by an ampersand symbol `&`, not to be confused with the [[#*Logical Operators*|AND operator]] `&&` or the AND operator as a [[1_main/Vigtige Termer/2-Vigtige_Termer#*Bitwise operators*|bitwise operator]]. 
-
----
+****
 #### *ADS -Alternate Data Stream*
 #CyperVærnepligten 
-
----
+****
 #### *Adversary*
 #CyperVærnepligten #SEC
 Same as an evil hacker, enemy, opponent or [[threat actor]]
-
----
+****
 #### *Adversary Information Tools*
 #CyperVærnepligten #SEC
-
----
+****
 #### *AES - Advanced Encrypting Standard*
 #CyperVærnepligten #encryption #SEC
 **AES** is an encrypting [[#*Algorithm*|algorithm]] that can be used together with the [[WPA]] serie to encrypt passwords on a wifi router, when an password for the routers [[SSID]] gets configured. **AES** is also used in other situations because is very recognized by the american state. The encryption method used a lot before **AES** is [[TKIP]], though it is not recognized as an secure encryption method anymore.
 
----
+****
 #### *AI - Artificial Intelligence*
 #machineLearning
 
----
+****
 #### *Air Gapping*
 #network #CyperVærnepligten 
 To isolate yourself
 
----
+****
 #### *AIS - Automated Indicator Sharing*
 #SEC #CyperVærnepligten #network 
 
----
+****
 #### *Algorithm*
 #ALG #DiscreteMath 
 A finite set of precise instructions for performing a computation or solving a problem
 
----
+****
 #### *AMP - Advanced Malware Protection*
 #SEC #CyperVærnepligten #malware
 
 
----
+****
 #### *Antisymmetric Relation*
 #DTG
 A relation R on a set A where if $(a,b) \in R$ and $(b,a) \in R$ Then $a = b$ 
@@ -83,27 +75,27 @@ A relation R on a set A where if $(a,b) \in R$ and $(b,a) \in R$ Then $a = b$
 See
 [[11-Relations|DTG Relations]]
 
----
+****
 #### *AP - Access Point*
 #network #CyperVærnepligten 
 A device that provides wireless service for clients within its coverage area or cell
 
----
+****
 #### *API - Application Programming Interface*
 #coding #network #IWP
 An **API** is a set of rules that allows software applications to communicate with each other. It defines how data and functionality are exchanged between systems. To control and secure access, many APIs use **API keys** unique identifiers included with each API request. These keys help **authenticate** (verify who or what is making the request) and **authorize** (determine what they’re allowed to access) users or applications. API keys are typically sent via HTTP headers or URL parameters and should never be hardcoded into public code, as this exposes them to misuse. While widely used, API keys are gradually being replaced by more secure methods like OAuth, which requires explicit user permission.
 
----
+****
 #### *APT - Advanced Persistent Threat*
 #SEC #CyperVærnepligten 
 a sophisticated, long-term, and targeted cyberattack where intruders gain unauthorized access to a network, remaining undetected for an extended period to steal sensitive data
 
----
+****
 #### *Argument*
 #DTG 
 A sequence of statements / Premises that end with a conclusion
 
----
+****
 #### *Arguments*
 #coding #C
 Everything you are parsing to a function is known as arguments.
@@ -126,7 +118,7 @@ return 0;
 ```
 See also [[arguments.c|arguments.c]]
 
----
+****
 #### *Arithmetic operators* 
 #coding
 Most programming languages have their own way of using different Arithmetic operators. This is an example of how it looks in python for common mathematical operations.
@@ -149,7 +141,7 @@ Most programming languages have their own way of using different Arithmetic oper
 - `/`
 - `%`
 
----
+****
 #### *Arithmetic Sequence*
 #DiscreteMath  
 A sequence where each term differs from the previous by a constant.  
@@ -157,11 +149,11 @@ A sequence where each term differs from the previous by a constant.
 
 See [[6-Sequences and Summations|DTG Sequences and summations]]
 
----
+****
 #### *ARPANET - Advanced Research Projects Agency Network*
 #routing #network #CyperVærnepligten 
 
----
+****
 #### *Array*
 #coding
 an array is a data structure that can store many values of the same data type.
@@ -169,26 +161,26 @@ an array is a data structure that can store many values of the same data type.
 
 see also: [[Backup/Notes/BigPile/5_Arrays/1-Introduction|Introduction to arrays]]
 
----
+****
 #### *AS - Authentication Server*
 #CyperVærnepligten #network 
 An 802.1x entity that authenticates users or clients based on their credentials, as matched against a user database. In a wireless network, a [[RADIUS]] server is an **AS**
 
----
+****
 #### *ASA- Adaptive Security Appliance*
 #cisco #network #CyperVærnepligten #firewall 
 A Cisco firewall
 
----
+****
 #### *ASDM - Adaptive Security Device Manager*
 #cisco #CyperVærnepligten #firewall
 [[#*GUI - Graphical User Interface*|GUI]] for [[#*ASA- Adaptive Security Appliance*|ASA]]
 
----
+****
 #### *ASP - Active Server Page*
 #CyperVærnepligten 
 
----
+****
 #### *Asymptotic Notation*
 #ALG #DiscreteMath 
 Notation used to describe the limiting behavior of a function.  
@@ -196,7 +188,7 @@ Notation used to describe the limiting behavior of a function.
 
 See [[12-Algorithms|DTG Algorithms]]
 
----
+****
 #### *Augmented assignment operators*
 #coding
 Augmented assignment operators is used to replace a statement where an operator takes a variable as one of its arguments and the assigns the result back to the same variable
@@ -211,21 +203,21 @@ Examples:
 see also [[augmented_assugnment_operators.c|augmented_assignment_operators.c]]
 see also [[arithmetic_operators.c|arithmetic_operators.c]]
 
----
+****
 #### *AWS - Amazon Web Service*
 #Cloud #CyperVærnepligten #network 
 
----
+****
 
 
 
 
 ## B
---- 
+**** 
 #### *BaaS - Browser as a Service*
 tekst her
 
----
+****
 #### *Basis Step*
 #DTG #Induciton #DiscreteMath 
  The initial step in a proof by mathematical induction
@@ -233,7 +225,7 @@ tekst her
 see
 [[7-Induction and Recursion|DTG Induciton and Recursion]]
 
----
+****
 #### *Biconditional Statement*
 #DTG #logical-operators #DiscreteMath 
 A statement of the form "p if and only if q", denoted $p \leftrightarrow q$ or $p \Leftrightarrow q$. 
@@ -243,7 +235,7 @@ Its also known as `bi implication`
 See 
 [[2-Logic and Proofs|DTG Logic and Proofs]]
 
----
+****
 #### *Bijection* 
 #DTG #functions #DiscreteMath 
 A function that is both Injective (one-to-one) and surjective (onto). 
@@ -283,7 +275,7 @@ A function that is both Injective (one-to-one) and surjective (onto).
 See 
 [[4-Functions|DTG functions]]
 
----
+****
 #### Binary Relation
 #DTG #Relations #DiscreteMath 
  A relation between two sets.  
@@ -291,35 +283,35 @@ See
  
  See [[11-Relations|DTG relations]]
  
----
+****
 #### *Binary Tree* 
 #DiscreteMath  #IMPR #coding #DataStructure
 A rooted tree where each vertex has at most two children.
 
 See [[10-Trees|DTG Trees]]
 
----
+****
 #### *Binomial Coefficient*
 #DiscreteMath  #Counting 
 The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. 
 
 See [[8-Counting Principles|DTG counting Principles]]
 
----
+****
 #### *Binomial Theorem* 
 #DiscreteMath  #Counting
 $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. 
 
 See [[16-Advanced Counting|DTG Advanced Counting]]
 
----
+****
 #### *Bipartite Graph* 
 #DiscreteMath 
 A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. 
 
 See [[9-Graph Theory|DTG Graph Theory]]
 
----
+****
 
 #### *Bitwise operators*
 #coding
@@ -331,64 +323,64 @@ Bitwise operators are special operators used in low-level programming that perfo
 - `<<` - Left shift
 - `>>` - Right shift
 
----
+****
 #### *Boolean Algebra* 
 #DiscreteMath  
 An algebraic structure that captures essential properties of set and logic operations. 
 
 See [[13-Boolean Algebra|DTG Boolean Algebra]]
 
----
+****
 #### *Boolean Variable*
 #DiscreteMath #coding #IMPR
 A variable that can have only two values: true (1) or false (0). 
 
 See [[13-Boolean Algebra|DTG Boolean Algebra]]
 
----
+****
 #### *Branching*
 #coding
 The ability for a program to alter its execution sequence
 
----
+****
 
 
 
 ## C
----
+****
 #### *Cardinality*
 #DTG #DiscreteMath 
 Cardinality is a way to describe size of an [[#*Sets*|set]]
 Or rather just a way to describe the amount of elements once
 [[2-Logic, Sets and Relations (Block 1.1)|see also]]
 
----
+****
 #### *CDN - Content Delivery Network*
 #network 
 tekst her
 
----
+****
 #### *CVCS - Centralized [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
 #GIT #VCS
 tekst her
 
----
+****
 #### *CMD - Command Prompt*
 #coding #bash #windows
 Windows command processor
 
----
+****
 #### *CNF - Conjunctive Normal Form*
 #DTG
 
 [[3-Normal forms (4.4)|see more]]
 
----
+****
 #### *Conditionals*
 #coding 
 
 | Symbol / Keyword | Meaning                     | Example               |
-| ---------------- | --------------------------- | --------------------- |
+| ********************- | ************************************ | **************************** |
 | ==               | Equal to                    | `if (a == b)`         |
 | !=               | Not equal to                | `if (a != b)`         |
 | >                | Greater than                | `if (a > b)`          |
@@ -401,7 +393,7 @@ Windows command processor
 [[#*Logical Operators*|Logical Operators]]
 ![[Backup/Notes/BigPile/99_assets/Img/ASCII-values.png]]
 
----
+****
 
 
 #### *Constants*
@@ -415,52 +407,52 @@ const float PI = 3.14159;
 ```
 See also [[constants.c|constants.c]]
 
----
+****
 #### *Contiguous memory*
 #Computer #coding
 Contiguous Memory is defined as **a type of memory allocation where data is stored in a sequential and uninterrupted manner in the system's memory**. It allows for efficient read/write operations due to its continuous storage structure. [^1]
 
----
+****
 #### *Continue and Break statement*
 #coding
 - continue = skips the rest of code & forces the next iteration of the loop
 - break = exits a loop/switch
 
----
+****
 
 
 
 ## D
---- 
+**** 
 #### *DVCS - Distributed [[2-Vigtige_Termer#*VCS - Version Control Systems*|Version Control System]]*
 #GIT #VCS
 Distributed means that each developer has a copy of the whole [[1_main/Vigtige Termer/2-Vigtige_Termer#*Git directory / Git repository (REPO)*|repository]] on their local machine.[^5]
 
----
+****
 #### *DNF - Disjunctive Normal Form*
 #DTG 
 
 [[3-Normal forms (4.4)|See more]]
 
-----
+****-
 
 #### *DNS - Domain Name Server*
 #network
 
----
+****
 
 #### *[[#*DNS - Domain Name Server*|DNS]] zone file*
 #network
 A configuration file that specifies the mappings between IP addresses and host names in your network[^5]
 
----
+****
 
 #### *DP - Dynamic Programing*
 tekst her
 
----
+****
 ## E
----
+****
 #### *Enum*
 #coding
 An _enum_ (short for _enumeration_) is a user-defined data type in many programming languages that consists of a set of named integer constants. Each name in the enum is associated with a specific integer value, typically starting from 0 by default unless otherwise specified. Enums are useful for improving the readability, maintainability, and clarity of code by allowing developers to use meaningful names instead of arbitrary numbers when representing a fixed set of related values.
@@ -483,7 +475,7 @@ Instead of writing code like `if (color == 1)` which is unclear, you can write `
 
 
 
----
+****
 
 #### *Escape Sequence*
 #coding 
@@ -505,14 +497,14 @@ Examples of common Escape Sequences
 - `\xhh…` = The byte whose numerical value is given by *hh…* interpreted as a hexadecimal number
 - `\uhhhh` = Unicode code point below **10000** hexadecimal (added in C99)
 - `\Uhhhhhhhh` = Unicode code point where *h* is a hexadecimal digit
----
+****
 #### Explicit conversion
 An explicit conversion allow us to combine an string and an int. This just means we use an function to convert it for us. Link `str()` for python.
 There is something called [[Backup/Notes/UNI/98-ekstraCourses/python/1-introduction#Implicit conversion|Implicit conversion]] as well this is just where the computer does it for us. Like if we combine an int and an float in languages like python it will convert the int to an float for us.
 
----
+****
 ## F
----
+****
 #### *Format specifier*
 #coding #C
 A **format specifier** (denoted by `%`) is followed by a **type-specific specifier** that indicates the data type being inserted—essentially acting as a placeholder for a value. It's important to note that not all programming languages use format specifiers, and those that do may implement them differently. Below are some commonly used format specifiers in the C programming language:
@@ -540,7 +532,7 @@ A **format specifier** (denoted by `%`) is followed by a **type-specific specifi
 - `%1` – Minimum field width
 - `%-` – Left align
 
----
+****
 #### *Functions*
 #coding #C
 Functions comes in lot of ways and it very depending on the programming language. 
@@ -557,7 +549,7 @@ the [[Backup/Notes/BigPile/4_Data Types/1-Introduction|data types]] is where we 
 
 Functions are useful because it makes us able to do a action multiple times without copying a big pile of code again and again. When we want to use a function we can just write the functions name where it is needed. A common practice in some languages is to have the main function on top and define the other functions bellow. There is just one problem with that in some languages the compiler will run thought the main function at first and then the functions we have defined. a workaround for that is by using [[#*Function prototypes*|function prototypes]].
 
----
+****
 
 #### *Function prototypes*
 #coding #C
@@ -589,9 +581,9 @@ void function(char name[], int age)
 - If you call a function with missing or incorrect arguments and there's no prototype, the compiler may not warn you.
 - Including a function prototype ensures the compiler catches errors such as missing or mismatched parameters.
 
----
+****
 ## G
----
+****
 #### *Generic Programming*
 #coding
 Generic programming allows us to design and implement code structures—such as functions, classes, or containers—that can operate with various data types while maintaining type safety and reusability.[^3]
@@ -601,14 +593,14 @@ Consider the sketch below: the boxes represent containers or lists, which in pro
 
 This approach improves code flexibility and reduces duplication, since we don’t need to write separate versions of the same logic for different data types. It also enhances type safety because the compiler enforces the correct use of data types when the generic structure is instantiated.[^3]
 
----
+****
 #### *Git*
 #GIT
 A free open source version control system available for installation on Unix based platforms, Windows and macOS[^5]
 
 [[3-Using git|read more about the use]]
 
----
+****
 #### *Git directory / Git repository (REPO)* 
 #GIT
 The git directory is the first of the 3 steps in the [[2-Git|git]] progress
@@ -619,17 +611,17 @@ First step : [[#*Working tree*|Working tree]]
 Second step : [[#*Staging area (index)*|Staging area]]
 Third step : Git directory
 
----
+****
 #### *Github*
 GitHub is a web-based [[#*Git directory / Git repository (REPO)*|Git repository]] hosting service. On top of the version control functionality of [[#*Git*|Git]], GitHub includes extra features like bug tracking, wikis, and task management. GitHub lets us share and access repositories on the web and copy or clone them to our local computer, so we can work on them.
 [[4-Remote Repositories|Learn more]]
 
----
+****
 #### *GUI - Graphical User Interface*
 
----
+****
 ## H
----
+****
 #### Hashes
 #network #coding 
 A **hash** is a function that takes input data of any size and produces a fixed-size string of characters, typically a sequence of numbers and letters. This result is called a **hash value** or **digest**. Hashes are designed to be **fast**, **deterministic** (same input always gives same output), and ideally **unique** for different inputs.
@@ -657,23 +649,23 @@ Common known hash algorithms:
     - Designed to be secure even if SHA-2 is someday broken.
 
 
----
+****
 
 ## I
----
+****
 #### *IaaS - Infrastructure as a Service*
 tekst her
 
----
+****
 #### *IDE - Integrated Developer Environments*
 #coding
 tekst her
 
----
+****
 #### *Induction*
 #DTG #Proof #coding
 
-----
+****-
 #### *Initializing*
 #coding #python
 To give an initial value to a variable
@@ -695,29 +687,29 @@ Maybe you say well that is the same as an compiler but no. If there is an error 
 [[Backup/Notes/UNI/98-ekstraCourses/python/1-introduction#Interpreter|read more]]
 
 
----
+****
 #### *Iterative Methodology*
 #PBL #Governece #KomIT
 [[3-The iterative process|read more]]
 
----
+****
 
 
 ## J
----
+****
 
 ## K
----
+****
 
 ## L
----
+****
 #### *Logical Operators*
 #coding
 - `&&` (AND)
 - `||` (OR)
 - `!` (NOT)
 
----
+****
 #### *Loops*
 #coding #C
 loops let you repeat a block of code multiple times, either a known number of times or while a condition is true. Here are the most common loop types in C:
@@ -822,10 +814,10 @@ See also:
 [[dowhileloops.c|dowhileloops.c]]
 [[nestedloops.c|nestedloops.c]]
 
----
+****
 
 ## M
----
+****
 #### Manipulators
 #coding #Cpp
 Commonly used in c++
@@ -833,7 +825,7 @@ Commonly used in c++
 Examples of manipulators: [^4]
 
 | Manipulator     | Description                                         | Header file |
-| --------------- | --------------------------------------------------- | ----------- |
+| ******************** | ******************************************************************** | ************-- |
 | endl            | Inserts a newline and flushes the output stream     | iostream    |
 | flush           | Flushes the output stream manually                  | iostream    |
 | ws              | Skips leading whitespaces in the input stream.      | iostream    |
@@ -847,7 +839,7 @@ Examples of manipulators: [^4]
 | showpoint       | Forces the display of the decimal point.            | iomanip     |
 | noshowpoint     | Hides the decimal point unless necessary.           | iomanip     |
 
----
+****
 #### *Memory*
 #Computer #coding
 Memory refers to a large array of bytes stored in RAM (Random Access Memory), which your computer uses to temporarily hold data and instructions. You can think of memory as a long street with many houses.[^2]
@@ -857,7 +849,7 @@ Memory refers to a large array of bytes stored in RAM (Random Access Memory), wh
 
 So, memory is the whole neighborhood (the street), each memory block is a person living there, and the memory address is the specific location (house number) where that person lives.[^2]
 
----
+****
 #### *Multiline comment*
 #coding
 just as its name says its a comment for multible lines
@@ -869,10 +861,10 @@ Comment
 */
 ```
 
----
+****
 
 ## N
----
+****
 #### *Namespace*
 #coding #Cpp
 A **namespace** is a way to logically group code, such as functions, classes, and variables, to avoid naming conflicts. Think of it like giving people with the same first name different last names to tell them apart.[^3]
@@ -888,9 +880,9 @@ In this line, `std` (which stands for _standard_) is the namespace that contains
 
 Namespaces are essential for organizing code in large projects and for using libraries together without naming conflicts.[^3]
 
----
+****
 ## O
----
+****
 #### *OOP - Object Oriented Programing*
 #coding #Cpp
 Object-Oriented Programming (OOP) is a programming paradigm that allows developers to structure their code around _objects_, which are instances of _classes_. A class serves as a blueprint for creating objects and encapsulates both data (attributes) and behavior (methods) relevant to a particular concept or functionality. This approach promotes reusability, scalability, and clearer code organization by modeling real-world entities and their interactions within the software.[^3]
@@ -900,17 +892,17 @@ _Sketch:_
 Objects are essentially entities that describe or represent something.  
 An example of an object in C++ is `cout`, which represents the console output.[^3]
 
----
+****
 #### *Ordered pair*
 #DTG 
 
 [[3-Cartesian Product (Block 1.2)#An ordered pair|see also]]
 
----
+****
 
 
 ## P
----
+****
 #### *Parameter*
 We call information between brackets in a function for parameter. They are the data that we use in the function.
 ``` python
@@ -919,7 +911,7 @@ def function(parameter)
 		print("Parameter is bigger than 0!")
 ```
 
----
+****
 #### *PCNF - Principle Conjunctive Normal Form*
 #DTG
 
@@ -927,14 +919,14 @@ def function(parameter)
 
 [[3-Normal forms (4.4)|See also ]]
 
-----
+****-
 #### *PDNF - Principal Disjunctive Normal form*
 #DTG 
 
 
 [[3-Normal forms (4.4)|See also]]
 
----
+****
 #### *Pointers*
 #C #coding
 A **pointer** in programming (especially in languages like C and C++) is a **variable-like construct** that stores the **memory address** of another value or object—this could be a single variable, an array element, a structure, or even a function. Rather than holding actual data, a pointer "points to" where the data is stored in memory.[^2]
@@ -960,20 +952,20 @@ printf("%d\n", *p); // Output: 10 (value at address p is 10)
 - `p` is a pointer to an `int`, storing the address of `x`.
 - `*p` dereferences the pointer, giving access to the value at that address—namely `10`.[^2]
 
----
+****
 ## Q
----
+****
 
 ## R
----
+****
 #### *Recursion*
 #coding #DTG 
 
----
+****
 #### Relations
 #DTG
 
----
+****
 
 
 
@@ -996,21 +988,21 @@ int function(int x)
 ```
 See also [[return_statement.c|return_statement.c]]
 
----
+****
 
 ## S
----
+****
 #### *SaaS - Software as a Service *
 tekst her
 
----
+****
 #### *Script*
 #scripting #coding
 In programming it can be very hard to know the difference between scripts and programs, but en general we say that a script is a program with a short **development cycle** that can be created and deployed rapidly. 
 
 In other words *“A script is a program that is short, simple, and can be written very quickly”*
 
----
+****
 #### *Semantics*
 #coding
 The definition of a semantic is described as “The actual meaning of statements”.
@@ -1018,7 +1010,7 @@ The definition of a semantic is described as “The actual meaning of statements
 When talking about programming we say the Semantics is the effect the instructions have.
 Semantics goes close hand in hand with [[#*Syntax*|Syntax’s]], but its important to know the difference.
 
----
+****
 #### *Sets*
 #DTG
 
@@ -1028,7 +1020,7 @@ Types of sets
 	The [[#*Cardinality*|cardinality]] of the set is then 0 because it is nothing $|\emptyset| = 0$
 	then the cardinality of a set containing an emptyset would be 1 $|\{\emptyset\}| = 1$
 	that is because it is an set that includes an element where the element is just emptyset
----
+****
 #### *SSH - Secure Shell*
 #network #port
 SSH (Secure Shell) is a secure network protocol widely used for remotely accessing and managing servers, especially Linux, Unix, and networking devices like routers. It ensures data confidentiality and integrity through strong encryption, making it a reliable tool for system administrators and developers.
@@ -1043,7 +1035,7 @@ Compared to older tools like Telnet, which transmit data in plaintext, SSH fully
 
 To maintain SSH security, users should protect their private keys, never share them, avoid embedding them in code, and verify server authenticity using SSH key fingerprints. Properly managed, SSH offers a powerful and secure foundation for remote system access and administration.
 
----
+****
 #### *Staging area (index)*
 #GIT
 The stagging area also called index, is the second part of the 3 steps in the [[2-Git|git]] progress
@@ -1053,7 +1045,7 @@ A file maintained by Git that contains all of the information about what files a
 # example that comes from a completly new repo with just a file added using.. 
 # "git add"
 git status
-# -------output-------
+# ********-output********-
 On branch master
 
 No commits yet
@@ -1067,7 +1059,7 @@ First step : [[#*Working tree*|Working tree]]
 Second step : Staging area
 Third step : [[#*Git directory / Git repository (REPO)*|Git directory]]
 
----
+****
 #### *Struct - Structure*
 #coding #C
 A `struct` (short for _structure_) is a user-defined data type in C that groups together related variables (called **members**) under a single name.[^2]
@@ -1093,7 +1085,7 @@ struct Player player2;  // Another variable of the same struct type
 
 See also: [[struct.c|struct.c]]
 
----
+****
 #### *Syntax*
 #coding
 The definition of a syntax is described as “Syntax is the rules for how a sentence is constructed”. 
@@ -1102,15 +1094,15 @@ When talking about programming we say the syntax is the rules for how each instr
 
 Syntax goes close hand in hand with [[#*Semantics*|Semantics]], but its important to know the difference.
 
----
+****
 #### *SWOT Analysis - Strengths, Weaknesses, Opportunities, and Threats*
 #PBL #Governece
 ![[Backup/Notes/BigPile/99_assets/Img/SWOT.png]]
 A **SWOT analysis** is a strategic planning tool used to evaluate a project, idea, or business. It stands for **Strengths**, **Weaknesses**, **Opportunities**, and **Threats**. By identifying internal factors (strengths and weaknesses) and external factors (opportunities and threats), you can better understand your position and make informed decisions.
 
----
+****
 ## T
----
+****
 #### *Ternary operator*
 #coding #C
 The ternary operator is a shortcut to an `if / else` statement, when `assignin / returning` a value.[^2]
@@ -1133,7 +1125,7 @@ else
 
 See also [[ternary_operator.c|ternary_operator.c]]
 
----
+****
 #### *Typedef*
 #coding #C
 `typedef` is a keyword in C that allows you to create an **alias (nickname)** for an existing data type. This can make code easier to read, more concise, and less repetitive.[^2]
@@ -1178,15 +1170,15 @@ The benefits of using `typedef` with structs is:
 
 See also: [[typedef.c|typedef.c]]
 
----
+****
 ## U
----
+****
 #### *Unary*
 tekst her
 
----
+****
 ## V
----
+****
 #### *Variables*
 #coding #C
 Allocated space in memory to store a value. We refer to a variable’s name to access the stored value. That variable now behaves as if it was the value it contains. But in most languages we need to declare what [[Backup/Notes/BigPile/4_Data Types/1-Introduction|datatype]] we are storing [^2]
@@ -1205,26 +1197,26 @@ int y = 2; // Declaration and Initialization
 ```
 See also [[variables.c|variables.c]]
 
----
+****
 #### *VCS - Version Control Systems*
 #VCS #GIT
 A **Version Control System (VCS)** is a tool that tracks and manages changes to files over time. It not only stores the latest version but also keeps a history of past changes, allowing users to revert to previous versions when needed.
 Its also known as Source Control Management (SCM). But SCM is a more basic term for it because many VCS can do a lot more than just managing source code.
 [[1-Introduction to version control#VCS|Learn more]]
 
----
+****
 ## W
----
+****
 #### *WaaS - Wireless as a Service*
 tekst her
 
----
+****
 #### *Work Pipeline*
 #GameDev #Management
 A **work pipeline** is a step-by-step process used to manage and complete tasks efficiently. In game development, it helps teams stay organized, work together smoothly, and move a project from idea to finished product in a structured way.
 [[2-Design your first game#Work pipeline|Read more]]
 
----
+****
 #### *Working tree*
 #GIT
 The working tree is the first of the 3 steps in the [[2-Git|git]] progress its the area where you work on your project, this is your local folder on your computer. These files are editable files. The files you edit here will be changed only in your working tree.
@@ -1234,36 +1226,36 @@ First step : Working tree
 Second step : [[#*Staging area (index)*|Staging area]]
 Third step : [[#*Git directory / Git repository (REPO)*|Git directory]]
 
----
+****
 
 
 ## X
----
+****
 #### *XML - eXtensible Markup Language*
 #Extension #filetype
 tekst her
 
----
+****
 
 
 ## Y
----
+****
 #### *YAML - Yet Another Markup Language*
 #Extension #filetype
 tekst her
 
----
+****
 ## Z
----
+****
 
 ## Æ 
----
+****
 
 ## Ø
----
+****
 
 ## Å
----
+****
 
 
 
