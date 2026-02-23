@@ -1,3 +1,4 @@
+# Threats
 The network, both wired and wireless is essential in our modern world, industries cannot survive without it. An unauthorized person on the network could end in costly network outages and loss of work.
 
 Attacks on the network can result in loss of time and money due to damage or theft of important information.
@@ -9,6 +10,8 @@ An intruder that gain access by modifying software or exploring software vulnera
 When a threat actor has gain access 4 of the most common things to happen is:
 
 - information theft: The attack involves obtaining confidential information, then sold.
-- Data loss and or manipulation: This teknic involves changing information or removing data on the network. 
-- Identity theft: This is breaking into a network for the popuse of stealing peoples identity and using this information in malicious ways.
-- Disruption of service: This is the popuse of attacking a service so 
+- Data loss and or manipulation: This technique involves changing information or removing data on the network. 
+- Identity theft: This is breaking into a network for the propose of stealing peoples identity and using this information in malicious ways.
+- Disruption of service: This is the propose of attacking a service so it goes down, an example of this is DoS attacks. 
+
+# Vulnerabilities 
