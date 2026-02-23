@@ -8,7 +8,7 @@ An intruder that gain access by modifying software or exploring software vulnera
 
 When a threat actor has gain access 4 of the most common things to happen is:
 
-- information theft: The a
-- Data loss and or manipulation
-- Identity theft
-- Disruption of service.
+- information theft: The attack involves obtaining confidential information, then sold.
+- Data loss and or manipulation: This teknic involves changing information or removing data on the network. 
+- Identity theft: This is breaking into a network for the popuse of stealing peoples identity and using this information in malicious ways.
+- Disruption of service: This is the popuse of attacking a service so 
