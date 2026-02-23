@@ -18,4 +18,9 @@ When a threat actor has gain access 4 of the most common things to happen is:
 > [!definetion] Vulnerability
 > Vulnerability refers to the degree of weakness in a network or device. Some degree of vulnerability is inherent in routers, switches, desktops, servers and even security devices.
 
-The typical devices that gets hit when a network gets attacks is
+The typical devices that gets hit when a network gets attacks is the endpoints. These needs to access to only what they need. 
+
+Primary there is 3 sources of vulnerabilities / weaknesses: 
+1. Technological
+2. Configuration
+3. security policy
