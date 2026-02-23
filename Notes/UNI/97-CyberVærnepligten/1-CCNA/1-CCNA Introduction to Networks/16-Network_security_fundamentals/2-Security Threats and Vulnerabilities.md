@@ -15,3 +15,7 @@ When a threat actor has gain access 4 of the most common things to happen is:
 - Disruption of service: This is the propose of attacking a service so it goes down, an example of this is DoS attacks. 
 
 # Vulnerabilities 
+> [!definetion] Vulnerability
+> Vulnerability refers to the degree of weakness in a network or device. Some degree of vulnerability is inherent in routers, switches, desktops, servers and even security devices.
+
+The typical devices that gets hit when a network gets attacks is
