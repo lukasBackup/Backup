@@ -29,4 +29,5 @@ These sources could lead to an network- or device open for threat actors to expl
 
 ## Examples of Technological vulnerabilities
 ### TCP/IP protocol Weaknesses
-HTTP, FTP and ICMP are inherently insecure.
+- HTTP, FTP and ICMP are inherently insecure.
+- SNMP, SMTP are related to the inherent
