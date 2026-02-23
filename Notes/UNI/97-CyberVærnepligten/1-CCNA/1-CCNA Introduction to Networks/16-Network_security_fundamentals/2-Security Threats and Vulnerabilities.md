@@ -36,4 +36,10 @@ These sources could lead to an network- or device open for threat actors to expl
 - All operation systems has there specific weaknesses
 - UNIX, Linux, macOS, Windows server, windows and more; can be found on Computer emergency Response Team (CERT) archives at [CERT](http://cert.org).
 ****
-### 
+### Network Equipment weakness
+Network equipment like routers, firewalls, switches have their own specific weakness that must be recognized and protected against. Examples of this could be:
+- password protection
+- lack of authentication
+- routing protocols
+- firewall holes
+****
