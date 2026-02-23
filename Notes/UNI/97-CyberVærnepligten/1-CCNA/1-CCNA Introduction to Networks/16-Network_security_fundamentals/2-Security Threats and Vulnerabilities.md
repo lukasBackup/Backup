@@ -30,4 +30,10 @@ These sources could lead to an network- or device open for threat actors to expl
 ## Examples of Technological vulnerabilities
 ### TCP/IP protocol Weaknesses
 - HTTP, FTP and ICMP are inherently insecure.
-- SNMP, SMTP are related to the inherent
+- SNMP, SMTP are related to the inherently insecure structure on which TCP was designed.
+****
+### Operating system weakness
+- All operation systems has there specific weaknesses
+- UNIX, Linux, macOS, Windows server, windows and more; can be found on Computer emergency Response Team (CERT) archives at [CERT](http://cert.org).
+****
+### 
