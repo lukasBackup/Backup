@@ -24,3 +24,9 @@ Primary there is 3 sources of vulnerabilities / weaknesses:
 1. Technological
 2. Configuration
 3. security policy
+These sources could lead to an network- or device open for threat actors to exploit. 
+
+
+## Examples of Technological vulnerabilities
+### TCP/IP protocol Weaknesses
+HTTP, FTP and ICMP are inherently insecure.
