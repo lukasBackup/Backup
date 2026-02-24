@@ -45,11 +45,25 @@ Network equipment like routers, firewalls, switches have their own specific weak
 
 ## Examples of Configuration vulnerabilities
 ### Unsecured user accounts
+****
 ### System accounts with easily guessed passwords
+****
 ### Misconfigured internet services
+****
 ### Unsecured default settings in products
+****
 ### Misconfigured network equipment
 
 
 ## Examples of Policy vulnerabilities
-### 
+### Lack of written security policy 
+****
+### Politics 
+****
+### Lack of authentication continuity
+****
+### Logical access controls not applied
+****
+### Software and hardware installation and changes that do not follow policy
+****
+### Lack of a disaster recovery plan
