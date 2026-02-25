@@ -70,10 +70,11 @@ $$
     \end{bmatrix}
 $$
 $$
-\begin{kbordermatrix}  
+\usepackage{kbordermatrix}
+kbordermatrix{  
 & (10) & (5) & (10) \\  
 (10) & I & B & 0 \\  
 (5) & B^\top & 0 & 0 \\  
 (10) & 0 & 0 & BB^\top  
-\end{kbordermatrix}
+}
 $$
