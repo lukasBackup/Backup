@@ -61,11 +61,13 @@ Misconfigurations of equipment can cause significant security problem. For examp
 
 ## Examples of Policy vulnerabilities
 ### Lack of written security policy 
-
+A security policy cannot be consistently applied or enforced if it is not written down
 ****
 ### Politics 
+Political battles and turf wars can make it difficult to implement a consistent security policy.
 ****
 ### Lack of authentication continuity
+Poorly chosen easily cracked or default passwords can allow unauthorized access to a network.
 ****
 ### Logical access controls not applied
 ****
