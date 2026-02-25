@@ -51,15 +51,17 @@ User account information may be transmitted insecurely across the network, expos
 This common problem is the result of poorly created user passwords
 ****
 ### Misconfigured internet services
-When javascript is turned on in a web browser, threat actors may be able t oaccess untrusted sites. Other potential sources of weakness
+When javascript is turned on in a web browser, threat actors may be able to access untrusted sites. Other potential sources of weakness include misconfigured terminal services, FTP or web servers (such as Microsoft internet information services IIS and Apache HTTP server)
 ****
 ### Unsecured default settings in products
+Many products have default settings that create or enable holes in security
 ****
 ### Misconfigured network equipment
-
+Misconfigurations of equipment can cause significant security problem. For example, misconfigured access lists, routing protocols, SNMP community strings can create or enable holes in security
 
 ## Examples of Policy vulnerabilities
 ### Lack of written security policy 
+
 ****
 ### Politics 
 ****
