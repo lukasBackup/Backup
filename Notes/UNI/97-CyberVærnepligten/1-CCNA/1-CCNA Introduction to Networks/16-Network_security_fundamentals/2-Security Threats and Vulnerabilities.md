@@ -87,8 +87,15 @@ Like the network vulnerbillities there is 4 classes of phycial threats when we t
 	- physical damage to equipment, cables and workstations
 	- Connecting directly or turning of equipment
 2. Environmental threats
-	- Extreme temp
+	- Extreme temperature difference (Too hot, Too cold)
+	- extreme humidity (too damp, Too dry)
+	- Storms, earthquakes, So on.
 3. Electrical threats 
+	- static electricity
+	- voltage spikes, insufficient supply voltage (burnouts)
+	- Unconditioned power (noise) 
+	- power loss / poweroutage
 4. maintenance threats
+	- Poor handling of key electri
 
 An organisation needs to plan and implement a good plan for physical security to address these issues.
