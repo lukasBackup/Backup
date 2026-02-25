@@ -3,3 +3,5 @@ no mater of you just have setup a network or are going to security is an importa
 As mentioned in a lot of blog posts, articles and news articles, it is impossible to completely secure your network in the same way it is impossible to completely secure your house, but the job of the network administrator is to make it as difficult for an threat / threat actor as possible. 
 
 `This will be about types of attacks and what to think about.`
+
+
