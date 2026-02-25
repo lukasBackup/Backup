@@ -89,8 +89,15 @@ $$
 
 
 $$
-
-
-
- $$
+  \matrixnums
+    {4}                                    % number of columns
+    {c_1 & c_2 & \cdots & c_n}            % column headers
+    {r_1 \\ r_2 \\ r_3 \\ r_4}           % row headers
+    {cccc}                                 % column alignment
+    {                                      % matrix body
+      a_{11} & 0      & \cdots & a_{1n} \\
+      0      & a_{22} & \cdots & a_{2n} \\
+      \vdots & \vdots & \ddots & \vdots \\
+      0 
+$$
  
