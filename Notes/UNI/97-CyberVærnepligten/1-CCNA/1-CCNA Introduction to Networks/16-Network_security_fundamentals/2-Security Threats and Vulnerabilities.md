@@ -84,6 +84,11 @@ Network security does not mater if the physical security is not there. If someon
 
 Like the network vulnerbillities there is 4 classes of phycial threats when we talk IT:
 1. Hardware threats
+	- physical damage to equipment, cables and workstations
+	- Connecting directly or turning of equipment
 2. Environmental threats
+	- Extreme temp
 3. Electrical threats 
 4. maintenance threats
+
+An organisation needs to plan and implement a good plan for physical security to address these issues.
