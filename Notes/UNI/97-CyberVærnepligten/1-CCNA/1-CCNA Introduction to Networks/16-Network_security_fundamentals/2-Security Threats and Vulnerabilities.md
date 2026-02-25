@@ -70,7 +70,9 @@ Political battles and turf wars can make it difficult to implement a consistent 
 Poorly chosen easily cracked or default passwords can allow unauthorized access to a network.
 ****
 ### Logical access controls not applied
+Inadequate monitoring and auditing allow attacks and unauthorized use to continue, wasting company resources. it could result in legal action against or termination of IT technicians, IT management, or even company leaders who allow these unsafe conditions to persists
 ****
 ### Software and hardware installation and changes that do not follow policy
+
 ****
 ### Lack of a disaster recovery plan
