@@ -70,34 +70,21 @@ $$
     \end{bmatrix}
 $$
 $$
-A =  
-\kbordermatrix{  
-& (10) & (5) & (10) \\  
-(10) & I & B & 0 \\  
-(5) & B^\top & 0 & 0 \\  
-(10) & 0 & 0 & BB^\top  
-}
-$$
-$$
-\kbordermatrix{ccc}{
-   & c_1 & c_2 & c_3 \\ \hline
-r_1 & 1 & 0 & 0 \\
-r_2 & 0 & 1 & 0 \\
-r_3 & 0 & 0 & 1
-}
+
+\matrixnums
+    {3}                                    
+    {10 & 10 & 10}           
+    {10 \\ 5 \\ 10}           
+    {ccc}                                 
+    {                                      
+    I      & B & 0       \\
+        B^\top & 0 & 0       \\
+        0      & 0 & BB^\top \\
+    }
 $$
 
 
-$$
-  \matrixnums
-    {4}                                    % number of columns
-    {c_1 & c_2 & \cdots & c_n}            % column headers
-    {r_1 \\ r_2 \\ r_3 \\ r_4}           % row headers
-    {cccc}                                 % column alignment
-    {                                      % matrix body
-      a_{11} & 0      & \cdots & a_{1n} \\
-      0      & a_{22} & \cdots & a_{2n} \\
-      \vdots & \vdots & \ddots & \vdots \\
-      0 
-$$
+
+
+
  
