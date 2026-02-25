@@ -48,8 +48,10 @@ Network equipment like routers, firewalls, switches have their own specific weak
 User account information may be transmitted insecurely across the network, exposing usernames and passwords to threat actors
 ****
 ### System accounts with easily guessed passwords
+This common problem is the result of poorly created user passwords
 ****
 ### Misconfigured internet services
+When javascript is turned on in a web browser, threat actors may be able t oaccess untrusted sites. Other potential sources of weakness
 ****
 ### Unsecured default settings in products
 ****
