@@ -73,6 +73,9 @@ Poorly chosen easily cracked or default passwords can allow unauthorized access 
 Inadequate monitoring and auditing allow attacks and unauthorized use to continue, wasting company resources. it could result in legal action against or termination of IT technicians, IT management, or even company leaders who allow these unsafe conditions to persists
 ****
 ### Software and hardware installation and changes that do not follow policy
-
+Unauthorized changes to the network topology and installation of unapproved applications create or enable holes in security
 ****
 ### Lack of a disaster recovery plan
+Without a disaster recovery plan chaos panic and confusion may occur when a natural disaster occurs or a threat actor attacks the enterprise
+
+
