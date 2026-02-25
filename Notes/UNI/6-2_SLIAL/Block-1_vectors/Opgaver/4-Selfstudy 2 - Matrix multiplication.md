@@ -79,10 +79,18 @@ A =
 }
 $$
 $$
-\borderedmatrix{ccc}{
+\kbordermatrix{ccc}{
    & c_1 & c_2 & c_3 \\ \hline
 r_1 & 1 & 0 & 0 \\
 r_2 & 0 & 1 & 0 \\
 r_3 & 0 & 0 & 1
 }
 $$
+
+
+$$
+
+
+
+ $$
+ 
