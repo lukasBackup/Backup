@@ -38,4 +38,14 @@ which confirms that every entry is one.
 
 
 ****
-#### 10
+#### 10.4
+Block matrix notation. Consider the block matrix
+$$
+A =
+    \begin{bmatrix}
+        I      & B & 0       \\
+        B^\top & 0 & 0       \\
+        0      & 0 & BB^\top \\
+    \end{bmatrix}
+$$
+Where $B$ is $10 \times 5$. What are the dimensions of the five zero matrices and the identity matrix in the definition of $A$? What are the dimensions of $A$
