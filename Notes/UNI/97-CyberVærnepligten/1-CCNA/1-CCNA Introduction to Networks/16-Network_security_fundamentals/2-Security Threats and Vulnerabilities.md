@@ -45,6 +45,7 @@ Network equipment like routers, firewalls, switches have their own specific weak
 
 ## Examples of Configuration vulnerabilities
 ### Unsecured user accounts
+User account information may be transmitted insecurely across the network, exposing usernames and passwords to threat actors
 ****
 ### System accounts with easily guessed passwords
 ****
