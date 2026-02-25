@@ -82,7 +82,7 @@ Without a disaster recovery plan chaos panic and confusion may occur when a natu
 # Physical security
 Network security does not mater if the physical security is not there. If someone can physically go to the enterprise service and compromise it; it could have servere consequences 
 
-Like the network vulnerbillities there is 4 classes of phycial threats when we talk IT:
+Like the network vulnerabilities there is 4 classes of physical threats when we talk IT:
 1. Hardware threats
 	- physical damage to equipment, cables and workstations
 	- Connecting directly or turning of equipment
@@ -94,8 +94,17 @@ Like the network vulnerbillities there is 4 classes of phycial threats when we t
 	- static electricity
 	- voltage spikes, insufficient supply voltage (burnouts)
 	- Unconditioned power (noise) 
-	- power loss / poweroutage
+	- power loss / power outage
 4. maintenance threats
-	- Poor handling of key electri
+	- Poor handling of key electrical components (electrostatic discharge)
+	- lack of critical spare parts
+	- poor cabling and labeling
 
 An organisation needs to plan and implement a good plan for physical security to address these issues.
+
+Some key focus points:
+- secure computer room
+- implement physical security to limit damage to equipment
+- Look up equipment and prevent unauthorized access from the doors, ceiling, raised floor, windows, ducts, vents and so on.
+- Monitor and control closet entry with electronic logs
+- Use security cameras
