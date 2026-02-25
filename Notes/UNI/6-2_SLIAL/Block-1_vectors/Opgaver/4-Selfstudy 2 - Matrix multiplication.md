@@ -1,0 +1,1 @@
+10.1 Scalar row vector multiplication. Suppose a is a number and $x= [x_1 \cdots x_n]$ is an n-row-vector. The scalar row vector product $ax$ is the n-row-vector $[ax_1 \cdots ax_n]$. Is this a special case of matrix-matrix multiplication? (Recall that scalar-vector multiplication; see page 177.)
