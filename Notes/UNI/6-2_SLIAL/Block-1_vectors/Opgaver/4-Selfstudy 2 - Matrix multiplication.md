@@ -26,7 +26,7 @@ $$
         1      & 1      & \cdots & 1      \\
         \vdots & \vdots & \ddots & \vdots \\
         1      & 1      & \cdots & 1
-    \end{bmatrix}_{m \times n}.
+    \end{bmatrix}_{m \times n}
 $$
 The $(i,j)$ entry is
 $$
@@ -49,3 +49,9 @@ A =
     \end{bmatrix}
 $$
 Where $B$ is $10 \times 5$. What are the dimensions of the five zero matrices and the identity matrix in the definition of $A$? What are the dimensions of $A$
+$$
+B= 10\times5 \quad \quad B^\top =5\times10
+$$
+$$
+BB^\top = 10\times10
+$$
