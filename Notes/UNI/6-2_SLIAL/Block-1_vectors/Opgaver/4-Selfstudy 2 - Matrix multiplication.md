@@ -68,10 +68,10 @@ $$
         5\times10       & 5\times5  & 5\times10  \\
         10\times10      & 10\times5 & 10\times10 \\
     \end{bmatrix}
+    =
 $$
-$$
-
-\matrixnums
+$$ 
+    \matrixnums
     {3}                                    
     {10 & 10 & 10}           
     {10 \\ 5 \\ 10}           
@@ -82,6 +82,8 @@ $$
         0      & 0 & BB^\top \\
     }
 $$
+
+
 
 
 
