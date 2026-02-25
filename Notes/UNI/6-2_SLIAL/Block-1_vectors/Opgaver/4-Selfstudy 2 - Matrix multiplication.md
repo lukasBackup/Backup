@@ -7,3 +7,30 @@ Scalar row vector multiplication. Suppose a is a number and $x= [x_1 \cdots x_n]
 #### 10.2 
 One matrix. There is no spacial notation for an $m \times n$ matrix all of whose entries are one. Five a simple expression for this matrix in terms of matrix multiplication, transpose, and the ones vectors $1_m, 1_n$ (where the subscripts denote the dimension).
 
+Solution: The $m \times n$ matrix of all ones can be written as
+$$
+    \mathbf{1}_m \mathbf{1}_n^\top.
+$$
+Here: $\mathbf{1}_m \in \mathbb{R}^{m \times 1}$ and $\mathbf{1}_n^\top \in \mathbb{R}^{1 \times n}$,
+so their product is an $m \times n$ matrix:
+$$
+\begin{array}
+    \mathbf{1}_m \mathbf{1}_n^\top
+    =
+    \begin{bmatrix} 1 \\ 1 \\ \vdots \\ 1 \end{bmatrix}_{m \times 1}
+    \begin{bmatrix} 1 & 1 & \cdots & 1 \end{bmatrix}_{1 \times n}
+    =
+    \begin{bmatrix}
+        1      & 1      & \cdots & 1      \\
+        1      & 1      & \cdots & 1      \\
+        \vdots & \vdots & \ddots & \vdots \\
+        1      & 1      & \cdots & 1
+    \end{bmatrix}_{m \times n}.
+$$
+The $(i,j)$-th entry is
+\[
+    \bigl(\mathbf{1}_m \mathbf{1}_n^\top\bigr)_{ij}
+    = (\mathbf{1}_m)_i \, (\mathbf{1}_n)_j
+    = 1 \cdot 1 = 1,
+\]
+which confirms that every entry is one.
