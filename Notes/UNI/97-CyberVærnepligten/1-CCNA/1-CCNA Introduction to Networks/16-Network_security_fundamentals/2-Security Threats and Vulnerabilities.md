@@ -79,3 +79,11 @@ Unauthorized changes to the network topology and installation of unapproved appl
 Without a disaster recovery plan chaos panic and confusion may occur when a natural disaster occurs or a threat actor attacks the enterprise
 
 
+# Physical security
+Network security does not mater if the physical security is not there. If someone can physically go to the enterprise service and compromise it; it could have servere consequences 
+
+Like the network vulnerbillities there is 4 classes of phycial threats when we talk IT:
+1. Hardware threats
+2. Environmental threats
+3. Electrical threats 
+4. maintenance threats
