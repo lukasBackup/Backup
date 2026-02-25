@@ -55,3 +55,17 @@ $$
 $$
 BB^\top = 10\times10
 $$
+$$
+    A =     
+     \begin{bmatrix}
+        I      & B & 0       \\
+        B^\top & 0 & 0       \\
+        0      & 0 & BB^\top \\
+    \end{bmatrix} 
+    = 
+    \begin{bmatrix}
+        10\times10      & 10\times5 & 10\times10 \\
+        5\times10       & 5\times5  & 5\times10  \\
+        10\times10      & 10\times5 & 10\times10 \\
+    \end{bmatrix}
+$$
