@@ -4,11 +4,11 @@ Left and right inverses of a vector. Suppose that x is a non-zero n-vector with 
 
 $$
     \begin{bmatrix}
-        1 \\
-        0 \\
-        0 \\
-        0
-    \end{bmatrix}_{m \times n}=
+        x_1 \\
+        x_2 \\
+        \vdots \\
+        x_n
+    \end{bmatrix}_{n \times p}=
     \begin{bmatrix}
         1 & 0 & 0 & 0 \\
         0 & 1 & 0 & 0 \\
