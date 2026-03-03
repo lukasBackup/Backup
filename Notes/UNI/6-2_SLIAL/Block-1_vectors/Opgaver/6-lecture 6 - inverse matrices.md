@@ -2,6 +2,15 @@
 Left and right inverses of a vector. Suppose that x is a non-zero n-vector with $n > 1$.
 (a) Does x have a left inverse?
 
+$Ax=1$
+$A^Tx=1$
+We need to find
+
+
+Because $n > 1$ therefore it cannot be right inverse
+
+
+
 $$
     \begin{bmatrix}
         x_1 \\
