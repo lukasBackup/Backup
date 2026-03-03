@@ -1,4 +1,4 @@
-6.1 
+#### 6.1 
 matrix and vector notation. Suppose $a_1 \dots, a_n$ are m-vectors. Determine whether each expression below makes sense (i.e., uses valid notation). If the expression does make sense, give its dimensions
 a)
 $$
@@ -49,7 +49,7 @@ $$
 [a_1^T \cdots a_n^T ] = 1\times (m\times n)
 $$
 ---
-6.3 
+#### 6.3 
 Block matrix. Assuming the matrix.
 $$
 K= 
@@ -168,10 +168,11 @@ d) The identity and zero submatrices in K have the same dimensions
 It is not. We can see this since $n_1$ and $n_2$ does not need to be the same, the same with $m_1$ and $m_2$
 
 ---
-6.6 Matrix vector multiplication. For each of the following matrices, describe in words how $x$ and $y = Ax$ are related. In each case $x$ and $y$ are n-vectors, with $n = 3k$
+#### 6.6 
+Matrix vector multiplication. For each of the following matrices, describe in words how $x$ and $y = Ax$ are related. In each case $x$ and $y$ are n-vectors, with $n = 3k$
 
 ---
-### Example description with k = 2
+##### Example description with k = 2
 When the identy matrices 3. spot becomes the first in the output
 K is the dimentions in our identies matrices
 If $k= 2$ then $I$ would:
