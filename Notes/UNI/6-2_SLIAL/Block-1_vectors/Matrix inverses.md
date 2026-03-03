@@ -1,3 +1,7 @@
 
 # Matrix multiplication
 Its very important
+
+
+## inverse
+What this means for numbers
