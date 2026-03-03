@@ -20,4 +20,4 @@ What this means for numbers
 for a given square matrix A the following statement are all equivalent:
 
 
-if A^k is invertible then 
+if A^k is invertible then k must also be invertible
