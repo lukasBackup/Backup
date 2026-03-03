@@ -115,9 +115,9 @@ So $AX = AY$ even though $X \neq Y$. The matrix $A$ "destroys" information in th
 
 ## (b) Left-invertible $A$ $\implies$ cancellation works - Proof
 
-**Given:** $A$ is left-invertible, meaning there exists a matrix $B$ such that
+**Given:** $A$ is left-invertible, meaning there exists a matrix $L$ such that
 
-$$BA = I$$
+$$LA = I$$
 
 **Assume:** $AX = AY$
 
@@ -125,15 +125,15 @@ $$BA = I$$
 
 **Proof.**
 
-Multiply both sides of $AX = AY$ on the left by $B$:
+Multiply both sides of $AX = AY$ on the left by $L$:
 
-$$B(AX) = B(AY)$$
+$$L(AX) = L(AY)$$
 
 By associativity of matrix multiplication:
 
-$$(BA)X = (BA)Y$$
+$$(LA)X = (LA)Y$$
 
-Since $BA = I$:
+Since $LA = I$:
 
 $$IX = IY$$
 
