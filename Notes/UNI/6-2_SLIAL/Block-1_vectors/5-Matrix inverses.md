@@ -25,3 +25,5 @@ if A^k is invertible then k must also be invertible
 
 ## Orthogonal matrices
 ## triangular matrices with non zero diagonal entries
+
+## Calculation the inverse
