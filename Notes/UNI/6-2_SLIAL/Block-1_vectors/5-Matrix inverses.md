@@ -14,3 +14,10 @@ What this means for numbers
 
 
 ## What this means
+
+
+## Inverse 
+for a given square matrix A the following statement are all equivalent:
+
+
+if A^k is invertible then 
