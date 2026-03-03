@@ -113,7 +113,7 @@ So $AX = AY$ even though $X \neq Y$. The matrix $A$ "destroys" information in th
 
 ---
 
-## (b) Left-invertible $A$ $\implies$ cancellation works — ✅ Proof
+## (b) Left-invertible $A$ $\implies$ cancellation works - Proof
 
 **Given:** $A$ is left-invertible, meaning there exists a matrix $B$ such that
 
@@ -144,7 +144,7 @@ $$\boxed{X = Y} \quad \blacksquare$$
 
 ---
 
-## (c) Not left-invertible $\implies$ cancellation fails — ✅ Proof
+## (c) Not left-invertible $\implies$ cancellation fails — Proof
 
 **Given:** $A$ is an $m \times n$ matrix that is **not** left-invertible.
 
