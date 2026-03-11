@@ -8,11 +8,9 @@ Kontakt: Navn (llabel25@student.aau.dk)
 ## Faste opgaver
 
 ### Hver semester
-
 - Hvad man skal gøre til sem start/slut
 
 ### Hver måned
-
 - Hvad man skal gøre hver måned
 
 ### Hver uge
@@ -21,18 +19,21 @@ Onsdag:
 - Sæt flasker i kasser ud på gangen foran Favlen (tavlen inden Jægerstuen)
 
 Torsdag:
-- 
-
-Fredag:
-
-- Hvad man skal hver fredag
+- Nye dåser, flasker og kasser kommer flyt det ind hvis ingen andre gør.
 
 ## Extra opgaver
-
-- Extra opgaver der ikke har et fast tidspunk
-- Adhoc opgaver
+- Scan poser med pant dåser
+	- Afhentning af poser sættes ud i slusen 
+- Glas flasker med pant skal også til slusen
 
 # FAQ
+- Hvor er slusen
+- Hvilke flasker skal tages
+	- 
+- Skal jeg tage glasflasker (Cocio)
+- Hvor skal glas flasker hen
+
+
 
 - Hvordan fungere der?
     
