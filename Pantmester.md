@@ -18,7 +18,7 @@ Torsdag:
 - Scan poser med pant dåser
 	- Afhentning af poser sættes ud i vindfanget 
 - Glas flasker med pant skal også til vindfanget
-- Dåse poser flyttes til  anretter (ligger ved 0.2.11)
+- Dåse poser flyttes til  anretter **Nøglen findes ved havne** (ligger ved 0.2.11)
 
 # FAQ
 - Hvor er vindfang
