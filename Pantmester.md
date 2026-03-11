@@ -14,7 +14,6 @@ Kontakt: Navn (llabel25@student.aau.dk)
 - Hvad man skal gøre hver måned
 
 ### Hver uge
-
 Onsdag:
 - Sæt flasker i kasser ud på gangen foran Favlen (tavlen inden Jægerstuen)
 
@@ -27,12 +26,12 @@ Torsdag:
 - Glas flasker med pant skal også til slusen
 
 # FAQ
-- Hvor er slusen
+- Hvor er vindfang
+	- vareindlevering / nordøstlig indgang
 - Hvilke flasker skal tages
-	- 
+	- Alle kasser der ikke er tuborg eller Coca Cola kasserne skal sættes ud foran Favlen Carlsberg tager de andre 2 typer af kasser 
 - Skal jeg tage glasflasker (Cocio)
-- Hvor skal glas flasker hen
-
+	- Nej det går ikke ind under dit job det er duksene der skal gøre 
 
 
 - Hvordan fungere der?
