@@ -38,9 +38,7 @@ Fredag:
 - Hvad man skal hver fredag
 
 ## Extra opgaver
-
-- Extra opgaver der ikke har et fast tidspunk
-- Adhoc opgaver
+- Lav videoer når bliver spurgt om det
 
 # FAQ
 
