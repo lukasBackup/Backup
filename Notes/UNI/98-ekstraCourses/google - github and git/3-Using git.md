@@ -269,3 +269,70 @@ git worktree add -b hotfix/critical-bug ../hotfix
 git config --global merge.conflictstyle diff3
 
 git config --global rerere.enabled true
+
+
+
+
+ALIASES from Sofie
+
+
+## From `~/.config/git/config` or `~/.gitconfig`
+
+# Quality of Life Aliases
+
+```shell
+# Safe force push
+force = push --force-with-lease --force-if-includes
+
+# Better log view
+hist = log --pretty='%C(auto)%h - %s %C(green)(%ar) %C(bold blue)<%an>%C(auto)%d' --graph
+
+# Switch to main/master automatically
+main = !f() { git switch $(git branch -l main master --format '%(refname:short)' | head -n1); }; f
+
+# Interactive staging
+parts = add --patch
+
+# Fix last commit without changing message
+fix = commit --amend --no-edit --date=now
+
+# Who's been contributing?
+rank = shortlog --summary --numbered --no-merges
+
+# Get to repo root
+root = rev-parse --show-toplevel
+```
+
+# Worktree Clone Alias
+
+```shell
+# Usage: git worktree-clone https://github.com/company/taskmaster.git
+worktree-clone = "!f() { \
+    set -e; \
+    project=$(basename \"$1\" .git); \
+    mkdir \"$project\" && cd \"$project\"; \
+    git clone --bare \"$1\" .bare; \
+    cd .bare; \
+    git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'; \
+    git fetch origin; \
+    branch=$(git symbolic-ref --short HEAD); \
+    git worktree add -f \"../$branch\"; \
+}; f"
+```
+
+# More Useful Aliases
+
+```shell
+# Stash with better naming
+stash-rename = !f() { rev=$(git rev-parse $1) && git stash drop $1 || exit 1 ; git stash store -m "$2" $rev; }; f
+
+# Retrigger CI without changing code
+retriggerchecks = !f() { git commit -m 'Retriggering checks' --allow-empty && git push; }; f
+
+# Get remote URL
+upstream = config --get remote.origin.url
+
+# Fun ones
+yeet = push
+yoink = pull
+```
