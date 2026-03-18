@@ -252,13 +252,13 @@ git rebase --autosqush main
 
 
 
-Git worktree
-
+Worktree
 ```bash
 git worktree add ../hotfix main
 
-git worktr
+git worktreee list
 
-git worktree rm ../hotfix main
+git worktree remove ../hotfix main
+
+git worktree add -b hotfix/critical-bug ../hotfix
 ```
-
