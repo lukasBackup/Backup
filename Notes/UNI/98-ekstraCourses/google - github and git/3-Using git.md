@@ -267,3 +267,5 @@ git worktree add -b hotfix/critical-bug ../hotfix
 
 
 git config --global merge.conflictstyle diff3
+
+git config --global rerere.enabled true
