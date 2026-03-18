@@ -1,3 +1,4 @@
+[cheetSheet](https://education.github.com/git-cheat-sheet-education.pdf)
 This is just a list of all the commands there is very common, but if you want to learn more about it and how its used visit [[2-Git]] 
 ## Need to know commands
 Configuring username and email
@@ -262,3 +263,7 @@ git worktree remove ../hotfix main
 
 git worktree add -b hotfix/critical-bug ../hotfix
 ```
+
+
+
+git config --global merge.conflictstyle diff3
