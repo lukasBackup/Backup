@@ -243,5 +243,22 @@ git rebase --continue
 git rebase --abort
 # Interractive version
 git rebase -i branchName
+
+# Show all commits on the main and change in them
+git rebase --interactive main
+
+git rebase --autosqush main
+```
+
+
+
+Git worktree
+
+```bash
+git worktree add ../hotfix main
+
+git worktr
+
+git worktree rm ../hotfix main
 ```
 
