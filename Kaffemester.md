@@ -1,10 +1,10 @@
-# Your Name
+# Lukas Leander Laebel
 **AAU software engineer / 2. sem, student**
 
-Niels bohrs vej 36, 2, 14, Aalborg East  
-52 22 68 90
-lukaslaebel@gmail.com  
-[linkedin]() | [GitHub]() | [Portfolio]()  
+loc: Niels bohrs vej 36, 2, 14, Aalborg East  
+tlf: 52 22 68 90
+mail: lukaslaebel@gmail.com  
+[linkedin](https://dk.linkedin.com/in/lukas-leander-l%C3%A6bel-314b292a7) | [GitHub]() | [Portfolio](http://lukasleander.dk)  
 
 ---
 
@@ -74,12 +74,12 @@ Location | Start Date – End Date
 ---
 
 ## Languages
-- Language – Level
-- Language – Level
+- Danish – Level
+- English – Level
 
 ---
 
 ## Additional Information
-- Interests
+- Proxmox, Home Network
 - Volunteer work
 - Other relevant info
