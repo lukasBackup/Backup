@@ -4,7 +4,7 @@
 loc: Niels bohrs vej 36, 2, 14, Aalborg East  
 tlf: 52 22 68 90
 mail: lukaslaebel@gmail.com  
-[linkedin](https://dk.linkedin.com/in/lukas-leander-l%C3%A6bel-314b292a7) | [GitHub]() | [Portfolio](http://lukasleander.dk)  
+[linkedin](https://dk.linkedin.com/in/lukas-leander-l%C3%A6bel-314b292a7) | [GitHub](https://github.com/LukasLLaebel) | [Portfolio](http://lukasleander.dk)  
 
 ---
 
@@ -18,9 +18,22 @@ Short summary about you.
 - **Technical Skills:** 
 	- (e.g. Networking, Python, Linux, Docker)
 - **Tools & Technologies:** 
-	- (e.g. Cisco, Proxmox, Git, MySQL)
+	- Cisco appiances 
+	- Git 
+	- MySQL
+	- Active directory
+	- Windows server and Linux
 - **Soft Skills:** 
-	- (e.g. Teamwork, Communication, Discipline)
+	- Teamwork 
+	- Communication
+	- Discipline
+- Programming skills:
+	- C - Medium
+	- Powershell - Medium
+	- C++ - A little
+	- Javascript - Medium
+	- PHP - A lot
+	- Python - Medium
 
 ---
 
