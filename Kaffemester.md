@@ -1,10 +1,10 @@
 # Your Name
 **AAU software engineer / 2. sem, student**
 
-Niels  
-Phone Number  
-Email  
-LinkedIn | GitHub | Portfolio  
+Niels bohrs vej 36, 2, 14, Aalborg East  
+52 22 68 90
+lukaslaebel@gmail.com  
+[linkedin]() | [GitHub]() | [Portfolio]()  
 
 ---
 
@@ -15,16 +15,19 @@ Short summary about you.
 ---
 
 ## Skills
-- **Technical Skills:** (e.g. Networking, Python, Linux, Docker)
-- **Tools & Technologies:** (e.g. Cisco, Proxmox, Git, MySQL)
-- **Soft Skills:** (e.g. Teamwork, Communication, Discipline)
+- **Technical Skills:** 
+	- (e.g. Networking, Python, Linux, Docker)
+- **Tools & Technologies:** 
+	- (e.g. Cisco, Proxmox, Git, MySQL)
+- **Soft Skills:** 
+	- (e.g. Teamwork, Communication, Discipline)
 
 ---
 
 ## Experience
 
-### Job Title – Company Name  
-Location | Start Date – End Date  
+### Private Cyber – Royal Danish Air Force
+Karup -> Frederacia | Start Date – End Date  
 
 - Responsibility or achievement
 - Responsibility or achievement
