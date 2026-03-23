@@ -16,13 +16,16 @@ Short summary about you.
 
 ## Skills
 - **Technical Skills:** 
-	- (e.g. Networking, Python, Linux, Docker)
+	- Netoworking
+	- Linux
+	- Windows server
+	- Arduino
+	- Figma
 - **Tools & Technologies:** 
 	- Cisco appiances 
 	- Git 
 	- MySQL
 	- Active directory
-	- Windows server and Linux
 - **Soft Skills:** 
 	- Teamwork 
 	- Communication
