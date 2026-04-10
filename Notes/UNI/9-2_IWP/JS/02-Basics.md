@@ -1,0 +1,13 @@
+01-the_basics           14-spread_operator     27-classes
+02-Variables            15-restParameters      28-staticKeyword
+03-ArithmeticOperators  16-randomPasswords     29-inheritance
+04-userInput            17-callback            30-superKeyword
+05-typeconvertions      18-forEach             31-Accessors
+06-Consts               19-mapMethod           32-Destructuring
+07-CounterProgram       20-filterMethod        33-NestedObjects
+08-Math                 21-reduceMethod        34-sort
+09-randomNum            22-functionExpression  35-shuffelCards
+10-Ternary-Operator     23-arrowFunctions      36-dateObjects
+11-StringMethods        24-objects             37-closure
+12-numberGuess          25-this                38-compoundInterestCalc
+13-tempConvert          26-Constructors        ser.js
