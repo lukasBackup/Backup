@@ -148,3 +148,9 @@ this mean that if we look at the examples from before we would have:
 - [[#^exampleRowVec|(3)]] $1\times3$ : row vector
 - [[#^exampleOfSquare1|(4)]] $2\times2$ : square matrix
 - [[#^exampleOfSquare2|(5)]] $2\times2$ : square matrix
+
+> [!definition] Double-subscript notation
+> For the entries, the first subscript always denotes the **row** and the second the **column** in which the given entry stands.
+
+This says that $a_{2\times3}$ is the entry in the second row and third column.
+We can then say "if $m = n$ in **A**. **A** must be a **square matrix**"
