@@ -15,10 +15,41 @@ a `Matrix`is a rectangular array that  can include numbers or functions. This is
 ## Examples
 $$
     \left[
-        \begin{array}{ccc|c}
-            1 & 1 & 1 & 4 \\
-            0 & 1 & 3 & -4 \\
-            0 & 0 & 2 & 16
+        \begin{array}{ccc}
+            2 & 0.4 & 8 \\
+            5 & -32 & 0 \\
         \end{array}
     \right]
 $$
+^exampleOfMatrix1
+$$
+    \left[
+        \begin{array}{c}
+            6 \\
+            1 \\
+        \end{array}
+    \right]
+$$
+^exampleOfMatrix2
+$$
+    \left[a_1\quad a_2 \quad a_3\right]
+$$
+^exampleOfMatrix3
+$$
+    \left[
+        \begin{array}{cc}
+            a & b \\
+            c & d \\
+        \end{array}
+    \right]
+$$
+^exampleOfMatrix4
+$$
+    \left[
+        \begin{array}{cc}
+            a & b \\
+            c & d \\
+        \end{array}
+    \right]
+$$
+^exampleOfMatrix5
