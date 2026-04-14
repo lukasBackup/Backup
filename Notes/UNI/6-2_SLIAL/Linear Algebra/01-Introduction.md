@@ -12,7 +12,7 @@ Matrices (and vectors) lets us consider an array of many numbers as a single obj
 
 # Basic Concepts
 a `Matrix`is a rectangular array that  can include numbers or functions. This is then enclidesed in brackets. We call these numbers or functions for: `Entries` or `Elements` of the matrix.
-## Examples
+## Examples of matrices
 $$
     \left[
         \begin{array}{ccc}
@@ -55,9 +55,23 @@ $$
     \right]
 $$
 ^exampleOfSquare2
+
 These are all types of matrices. The [[#^example1|first]] example shows an matrix that has two *rows* (horizontal lines) and three *columns* (vertical lines). 
 The [[#^exampleColumnVec|next]] example is what we call an `column vector` because it only has one column of entries. 
 Like wise the [[#^exampleRowVec|thrid]] example consists of only one row, therefore we call it an `Row Vector`.
 The last two examples are two illustrations of an `square matrix`. 
-> [!definition]
+
+> [!definition] Square Matrix
+> An matrix that has as many rows as it has columns
+> See [[#^exampleOfSquare1|example 1]] or [[#^exampleOfSquare2|example 2]]
+
+## Use case
+An matrix can be practical in many situations.
+as an example if we have:
+$$
+  \begin{array}{c}
+     5x-2y+z=0 \\
+     e^{2x} & x² \\
+  \end{array}
+$$
 
