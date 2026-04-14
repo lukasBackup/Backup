@@ -13,6 +13,7 @@ Matrices (and vectors) lets us consider an array of many numbers as a single obj
 # Basic Concepts
 a `Matrix`is a rectangular array that  can include numbers or functions. This is then enclosed in brackets. We call these numbers or functions for: `Entries` or `Elements` of the matrix.
 ## Examples of matrices
+****
 $$
     \left[
         \begin{array}{ccc}
@@ -22,6 +23,7 @@ $$
     \right]
 $$
 ^example1
+****
 $$
     \left[
         \begin{array}{c}
@@ -32,10 +34,12 @@ $$
 $$
 
 ^exampleColumnVec
+****
 $$
     \left[a_1\quad a_2 \quad a_3\right]
 $$
 ^exampleRowVec
+****
 $$
     \left[
         \begin{array}{cc}
@@ -45,6 +49,7 @@ $$
     \right]
 $$
 ^exampleOfSquare1
+****
 
 $$
     \left[
@@ -55,7 +60,7 @@ $$
     \right]
 $$
 ^exampleOfSquare2
-
+****
 These are all types of matrices. The [[#^example1|first]] example shows an matrix that has two *rows* (horizontal lines) and three *columns* (vertical lines). 
 The [[#^exampleColumnVec|next]] example is what we call an `column vector` because it only has one column of entries. 
 Like wise the [[#^exampleRowVec|third]] example consists of only one row, therefore we call it an `Row Vector`.
@@ -138,4 +143,8 @@ A = [a_{j\times k}]=
   \right]
 $$
 this mean that if we look at the examples from before we would have:
-- $$
+- [[#^example1|(1)]] $2\times3$
+- [[#^exampleColumnVec|(2)]] $2\times1$ : column vector
+- [[#^exampleRowVec|(3)]] $1\times3$ : row vector
+- [[#^exampleOfSquare1|(4)]] $2\times2$ : square matrix
+- [[#^exampleOfSquare2|(5)]] $2\times2$ : square matrix
