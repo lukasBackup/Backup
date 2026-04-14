@@ -67,6 +67,7 @@ The last two examples are two illustrations of an `square matrix`.
 
 ## Use case
 An matrix can be practical in many situations.
+### System of equations
 as an example if we have:
 $$
   \begin{array}{c}
@@ -84,7 +85,11 @@ A =
         \end{array}
     \right]
 $$
-which displays these coefficients in the pattern of the equations. Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for each week be arranged in a matrix:
+which displays these coefficients in the pattern of the equations. 
+
+### 
+
+Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for each week be arranged in a matrix:
 $$
 A=
   \begin{array}{cc}
@@ -105,5 +110,10 @@ A=
     \text{III}
   \end{array}
 $$
-
+and if the company has ten stores , we can set up ten such matrices, one for each store; then by adding corresponding entries of tehse matrices we can get a matrix showing the total sales of each product on each day.
+This is just an example matrices can also be useful in so many other cases, like:
+- Transportation
+- Storage problems
+- Recording phonecalls
+- Listing distances in a network of roads
 
