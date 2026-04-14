@@ -123,3 +123,5 @@ This is just an example matrices can also be useful in so many other cases, like
 ## General notations and concepts
 Matrices are denoted by:
 - bold-face (**A**, **B**, **C**)
+- General entry in brackets ( $[a_{jk}]$ )
+- **$\bm{m\times n}$ 
