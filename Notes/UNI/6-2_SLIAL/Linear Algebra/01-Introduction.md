@@ -143,6 +143,7 @@ A = [a_{j\times k}]=
   \right]
 $$
 ^mXn
+
 this mean that if we look at the examples from before we would have:
 - [[#^example1|(1)]] $2\times3$
 - [[#^exampleColumnVec|(2)]] $2\times1$ : column vector
@@ -306,4 +307,19 @@ b^\top =
 $$
 
 ## Transposition
-It is practical to define **transposition** for any matrix. The transpose $A $
+It is practical to define **transposition** for any matrix. The transpose $A^\top$ of an $m\times n$ will become $n\times m$ lets look at $A = [a_{jk}]$ as seen [[#^mXn|before]]. it will become:
+$$
+A^\top = [a_{j\times k}]=
+  \left[
+    \begin{array}{cccc}
+       a_{1\times1} & a_{2\times1} & \cdots &  a_{m\times1} \\
+       a_{1\times 2} & a_{2\times2} & \cdots & a_{m\times 2}  \\
+       \vdots & \vdots & \cdots & \vdots \\
+       a_{1\times n} & a_{2\times n} & \cdots & a_{m\times n}
+    \end{array}
+  \right]
+$$
+^mXnTranspose
+
+
+> [!definition] Symetric matrices and 
