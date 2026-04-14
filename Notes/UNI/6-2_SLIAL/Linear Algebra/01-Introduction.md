@@ -142,6 +142,7 @@ A = [a_{j\times k}]=
     \end{array}
   \right]
 $$
+^mXn
 this mean that if we look at the examples from before we would have:
 - [[#^example1|(1)]] $2\times3$
 - [[#^exampleColumnVec|(2)]] $2\times1$ : column vector
@@ -153,4 +154,6 @@ this mean that if we look at the examples from before we would have:
 > For the entries, the first subscript always denotes the **row** and the second the **column** in which the given entry stands.
 
 This says that $a_{2\times3}$ is the entry in the second row and third column.
-We can then say "if $m = n$ in **A**. **A** must be a **square matrix**"
+We can then say "if $m = n$ in **A**. **A** must be a **square matrix**".
+The diagonal containing $a_{1\times1},a_{2\times2}\cdots,a_{n\times n}$ is called: `main diagonal` or `Principal diagonal`of **A**. 
+
