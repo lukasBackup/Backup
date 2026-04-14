@@ -157,6 +157,35 @@ This says that $a_{2\times3}$ is the entry in the second row and third column.
 We can then say "if $m = n$ in **A**. **A** must be a **square matrix**".
 The diagonal containing $a_{1\times1},a_{2\times2}\cdots,a_{n\times n}$ is called: `main diagonal` or `Principal diagonal`of **A**. 
 
-A `submatrix`of an $m\times n$ matrix **A** is a matrix obtained by omitting some rows or columns (or both) from **A**. For convenience, this includes **A** itself (As the matrix obtained by omitting no rows or columns of **A**)
+A **submatrix** is created by selecting a subset of rows and columns from the original matrix. Think of it as:
 
+- Start with an $m \times n$ matrix
+- Choose which rows to keep (delete the rest)
+- Choose which columns to keep (delete the rest)
+- What remains is your submatrix
 
+**Key point**: The original matrix itself counts as a submatrix (when you omit zero rows and zero columns).
+
+### Example
+The $2\times3$
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} & a_{1\times2} & a_{1\times3}\\
+       a_{2\times 1} & a_{2\times2} & a_{2\times3}
+    \end{array}
+  \right]
+  $$
+Some examples:
+#### Omitting columns
+Omit column 3 (a 2 × 2 matrix):
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} & a_{1\times2} & a_{1\times3}\\
+       a_{2\times 1} & a_{2\times2} & a_{2\times3}
+    \end{array}
+  \right]
+  $$
+****
+Omit columns 2 and 3 (a 2 × 1 matrix):
