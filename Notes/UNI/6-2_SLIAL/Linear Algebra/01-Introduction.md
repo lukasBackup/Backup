@@ -182,10 +182,44 @@ Omit column 3 (a 2 × 2 matrix):
 $$
   \left[
     \begin{array}{ccc}
-       a_{1\times1} & a_{1\times2} & a_{1\times3}\\
-       a_{2\times 1} & a_{2\times2} & a_{2\times3}
+       a_{1\times1} & a_{1\times2} \\
+       a_{2\times 1} & a_{2\times2}
     \end{array}
   \right]
   $$
 ****
 Omit columns 2 and 3 (a 2 × 1 matrix):
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} \\
+       a_{2\times 1}
+    \end{array}
+  \right]
+  $$
+
+
+#### Omitting rows
+Omit row 2 (a 1 × 3 matrix):
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} & a_{1\times2} & a_{1\times3}
+    \end{array}
+  \right]
+$$
+
+#### Omitting rows and columns
+Omit row 2 and column 2 (a 1 × 2 matrix):
+
+
+#### Omitting nothing (Valid submatrix)
+The $2\times3$
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} & a_{1\times2} & a_{1\times3}\\
+       a_{2\times 1} & a_{2\times2} & a_{2\times3}
+    \end{array}
+  \right]
+  $$
