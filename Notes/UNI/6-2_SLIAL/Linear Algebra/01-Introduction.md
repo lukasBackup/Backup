@@ -124,4 +124,10 @@ This is just an example matrices can also be useful in so many other cases, like
 Matrices are denoted by:
 - bold-face (**A**, **B**, **C**)
 - General entry in brackets ( $[a_{jk}]$ )
-- **$\bm{m\times n}$ 
+- ${m\times n}$ matrix (read it as *m by n* )
+When we talk about $m\times n$ we see $m$ as rows (Row vectors) and $n$ as columns (Column vectors) of the matrix. 
+$$
+  \left[
+
+\right]
+$$
