@@ -11,7 +11,7 @@ Linear algebra make use of `Vectors`  and `Matrices`, as well as small amount of
 Matrices (and vectors) lets us consider an array of many numbers as a single object, denote it by a single symbol, as well performing calculations with these symbols in a very compact form.
 
 # Basic Concepts
-a `Matrix`is a rectangular array that  can include numbers or functions. This is then enclidesed in brackets. We call these numbers or functions for: `Entries` or `Elements` of the matrix.
+a `Matrix`is a rectangular array that  can include numbers or functions. This is then enclosed in brackets. We call these numbers or functions for: `Entries` or `Elements` of the matrix.
 ## Examples of matrices
 $$
     \left[
@@ -68,7 +68,7 @@ The last two examples are two illustrations of an `square matrix`.
 ## Use case
 An matrix can be practical in many situations.
 ### System of equations
-as an example if we have:
+As an example if we have:
 $$
   \begin{array}{c}
      5x-2y+z=0 \\
@@ -87,7 +87,7 @@ A =
 $$
 which displays these coefficients in the pattern of the equations. 
 
-### 
+### Sales data organization
 
 Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for each week be arranged in a matrix:
 $$
@@ -110,10 +110,16 @@ A=
     \text{III}
   \end{array}
 $$
-and if the company has ten stores , we can set up ten such matrices, one for each store; then by adding corresponding entries of tehse matrices we can get a matrix showing the total sales of each product on each day.
+and if the company has ten stores , we can set up ten such matrices, one for each store; then by adding corresponding entries of these matrices we can get a matrix showing the total sales of each product on each day.
+
+### Other use cases
 This is just an example matrices can also be useful in so many other cases, like:
 - Transportation
 - Storage problems
-- Recording phonecalls
+- Recording phone calls
 - Listing distances in a network of roads
 
+
+## General notations and concepts
+Matrices are denoted by:
+- bold-face (**A**, **B**, **C**)
