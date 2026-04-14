@@ -84,5 +84,15 @@ A =
         \end{array}
     \right]
 $$
-which displays these coefficients in the pattern of the equations. Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for 
+which displays these coefficients in the pattern of the equations. Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for each week be arranged in a matrix:
+$$
+
+\begin{array}{cc}
+\text{} & \text{M} & \text{T} & \text{W} \\
+\text{I} & 40 & 33 & 81 \\
+\text{II} & 0 & 12 & 78 \\
+\text{III} & 10 & 0 & 0 \\
+\end{array}
+
+$$
 
