@@ -21,7 +21,7 @@ $$
         \end{array}
     \right]
 $$
-^exampleOfMatrix1
+^exampleEntriesAsNumbers
 $$
     \left[
         \begin{array}{c}
@@ -30,11 +30,11 @@ $$
         \end{array}
     \right]
 $$
-^exampleOfMatrix2
+^exampleColumnVec
 $$
     \left[a_1\quad a_2 \quad a_3\right]
 $$
-^exampleOfMatrix3
+^exampleRowVec
 $$
     \left[
         \begin{array}{cc}
@@ -43,13 +43,16 @@ $$
         \end{array}
     \right]
 $$
-^exampleOfMatrix4
+^exampleOfSquare1
+
 $$
     \left[
         \begin{array}{cc}
-            a & b \\
-            c & d \\
+            e^x & 3_x \\
+            e^{2x} & x² \\
         \end{array}
     \right]
 $$
-^exampleOfMatrix5
+^exampleOfSquare2
+These are all types of matrices. The [[^example]] 
+
