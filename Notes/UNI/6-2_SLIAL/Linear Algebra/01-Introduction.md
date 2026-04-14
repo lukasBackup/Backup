@@ -21,7 +21,7 @@ $$
         \end{array}
     \right]
 $$
-^exampleEntriesAsNumbers
+^example1
 $$
     \left[
         \begin{array}{c}
@@ -30,6 +30,7 @@ $$
         \end{array}
     \right]
 $$
+
 ^exampleColumnVec
 $$
     \left[a_1\quad a_2 \quad a_3\right]
@@ -54,5 +55,5 @@ $$
     \right]
 $$
 ^exampleOfSquare2
-These are all types of matrices. The [[^example]] 
+These are all types of matrices. The [[#^example1|first]] example shows an matrix that has two *rows* (horizontal lines) and three *columns* (vertical lines). The next example is what we call an `column vector` [[#^exampleColumnVec|]] 
 
