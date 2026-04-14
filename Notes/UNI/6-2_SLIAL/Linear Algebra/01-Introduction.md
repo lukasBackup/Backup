@@ -211,7 +211,13 @@ $$
 
 #### Omitting rows and columns
 Omit row 2 and column 2 (a 1 × 2 matrix):
-
+$$
+  \left[
+    \begin{array}{ccc}
+       a_{1\times1} & a_{1\times3}\\
+    \end{array}
+  \right]
+$$
 
 #### Omitting nothing (Valid submatrix)
 The $2\times3$
@@ -223,3 +229,9 @@ $$
     \end{array}
   \right]
   $$
+## Vectors
+An vector is a matrix that only has one row (row vector) or only one column (column vector).
+In both these cases we will call its entries `Components` and denote the by: 
+- a *lowercase* boldface letter: (**a**, **b**, **c**)
+- general component in brackets: ( $[a_j]$ )
+### Row vector
