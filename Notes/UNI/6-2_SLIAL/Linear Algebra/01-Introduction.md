@@ -87,21 +87,23 @@ $$
 which displays these coefficients in the pattern of the equations. Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for each week be arranged in a matrix:
 $$
 A=
-\begin{array}{cc}
-& \text{M} \quad \text{T} \quad \text{W} \\
-&
-\left[
-\begin{array}{ccc}
-40 & 33 & 81 \\
-0 & 12 & 78 \\
-10 & 0 & 0 \\
-\end{array}
-\right] \\ \\
-\end{array} 
-\begin{array}{c}
-\text{I} \\
-\text{II} \\
-\text{III}
-\end{array}
+  \begin{array}{cc}
+    & \text{M}\quad\text{T}\quad\text{W}\quad\text{Th}\quad\text{F}\quad\text{S} \\
+    &
+    \left[
+    \begin{array}{cccccc}
+      40 & 33 & 81 & 0 & 21 & 47\\
+      0 & 12 & 78 & 50 & 50 & 96 \\
+      10 & 0 & 0 & 27 & 43 & 78 \\
+    \end{array}
+    \right] \\ \\
+  \end{array}
+  \quad
+  \begin{array}{c}
+    \text{I} \\
+    \text{II} \\
+    \text{III}
+  \end{array}
 $$
+
 
