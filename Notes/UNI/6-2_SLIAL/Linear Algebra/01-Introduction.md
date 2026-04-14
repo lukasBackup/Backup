@@ -259,4 +259,26 @@ b =
   $$
  ^colVec
 
-Depending on the purpose we chose which to use, but it is common to switch between them. We do that by 
+Depending on the purpose we chose which to use, but it is common to switch between them. We do that by `transposition` this is indicated by: $^\top$ 
+
+### Example
+**Column vector $\rightarrow$ Row vector :**
+$$
+a =
+  \left[
+    \begin{array}{c}
+       4 \\
+       0 \\
+       -7 
+    \end{array}
+  \right]
+  ,
+  \qquad
+  a^\top =
+  \left[
+    \begin{array}{ccc}
+       4 & 0 & -7
+    \end{array}
+  \right]
+$$
+****
