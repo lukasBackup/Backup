@@ -71,7 +71,18 @@ as an example if we have:
 $$
   \begin{array}{c}
      5x-2y+z=0 \\
-     e^{2x} & x² \\
+     3x+\qquad4z=0 \\
   \end{array}
 $$
+The coefficients of the unknowns: *x, y, z* are the entries of the `coefficient matrix`. We can call that *A*
+$$
+A =
+    \left[
+        \begin{array}{ccc}
+            5 & -2 & 1 \\
+            3 & 0 & 4 \\
+        \end{array}
+    \right]
+$$
+which displays these coefficients in the pattern of the equations. Sales figures for three products *I, II, III* in a store on Monday(M), Tuesday (T) $\cdots$ may for 
 
