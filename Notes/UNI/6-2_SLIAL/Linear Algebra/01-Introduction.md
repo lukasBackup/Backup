@@ -89,11 +89,6 @@ $$
 A=
 \begin{array}{cc}
 & \text{M} \quad \text{T} \quad \text{W} \\
-\begin{array}{c}
-\text{I} \\
-\text{II} \\
-\text{III}
-\end{array}
 &
 \left[
 \begin{array}{ccc}
@@ -101,7 +96,12 @@ A=
 0 & 12 & 78 \\
 10 & 0 & 0 \\
 \end{array}
-\right]
+\right] \\ \\
+\end{array} 
+\begin{array}{c}
+\text{I} \\
+\text{II} \\
+\text{III}
 \end{array}
 $$
 
