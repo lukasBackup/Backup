@@ -273,7 +273,9 @@ a =
     \end{array}
   \right]
   ,
-  \qquad
+  \quad
+  \text{then}
+  \quad
   a^\top =
   \left[
     \begin{array}{ccc}
@@ -281,4 +283,27 @@ a =
     \end{array}
   \right]
 $$
-****
+****Row vector $\rightarrow$  Column vector :**
+$$
+  b =
+  \left[
+    \begin{array}{ccc}
+       5 & 3 & \frac{1}{2}
+    \end{array}
+  \right]
+,
+  \quad
+  \text{then}
+  \quad
+b^\top =
+  \left[
+    \begin{array}{c}
+       5 \\
+       3 \\
+       \frac{1}{2} 
+    \end{array}
+  \right]
+$$
+
+## Transposition
+It is practical to define **transposition** for any matrix. The transpose $A $
