@@ -55,5 +55,9 @@ $$
     \right]
 $$
 ^exampleOfSquare2
-These are all types of matrices. The [[#^example1|first]] example shows an matrix that has two *rows* (horizontal lines) and three *columns* (vertical lines). The next example is what we call an `column vector` [[#^exampleColumnVec|]] 
+These are all types of matrices. The [[#^example1|first]] example shows an matrix that has two *rows* (horizontal lines) and three *columns* (vertical lines). 
+The [[#^exampleColumnVec|next]] example is what we call an `column vector` because it only has one column of entries. 
+Like wise the [[#^exampleRowVec|thrid]] example consists of only one row, therefore we call it an `Row Vector`.
+The last two examples are two illustrations of an `square matrix`. 
+> [!definition]
 
