@@ -5,8 +5,11 @@ Linear algebra includes
 
 Linear algebra make use of `Vectors`  and `Matrices`, as well as small amount of `Determinants` 
 
-## What is a matrix
-- rectangular 
+> [!question] What is a matrix
+> A matrix is a Rectangular array of numbers.
+
+Matrices (and vectors) lets us consider an array of many numbers as a single object, denote it by a single symbol, as well performing calculations with these symbols in a very compact form.
+
 
 
 
