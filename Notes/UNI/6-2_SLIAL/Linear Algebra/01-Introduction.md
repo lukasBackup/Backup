@@ -157,3 +157,6 @@ This says that $a_{2\times3}$ is the entry in the second row and third column.
 We can then say "if $m = n$ in **A**. **A** must be a **square matrix**".
 The diagonal containing $a_{1\times1},a_{2\times2}\cdots,a_{n\times n}$ is called: `main diagonal` or `Principal diagonal`of **A**. 
 
+A `submatrix`of an $m\times n$ matrix **A** is a matrix obtained by omitting some rows or columns (or both) from **A**. For convenience, this includes **A** itself (As the matrix obtained by omitting no rows or columns of **A**)
+
+
