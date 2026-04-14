@@ -234,4 +234,29 @@ An vector is a matrix that only has one row (row vector) or only one column (col
 In both these cases we will call its entries `Components` and denote the by: 
 - a *lowercase* boldface letter: (**a**, **b**, **c**)
 - general component in brackets: ( $[a_j]$ )
-### Row vector
+
+**Row vector:**
+$$
+a =
+  \left[
+    \begin{array}{ccc}
+       a_1 & a_2 & \cdots & a_n
+    \end{array}
+  \right]
+  $$
+^rowVec
+**column vector:**
+$$
+b =
+  \left[
+    \begin{array}{c}
+       b_1 \\
+       b_2 \\
+       \vdots \\
+       b_m
+    \end{array}
+  \right]
+  $$
+ ^colVec
+
+Depending on the purpose we chose which to use, but it is common to switch between them. We do that by 
