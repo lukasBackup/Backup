@@ -127,7 +127,15 @@ Matrices are denoted by:
 - ${m\times n}$ matrix (read it as *m by n* )
 When we talk about $m\times n$ we see $m$ as rows (Row vectors) and $n$ as columns (Column vectors) of the matrix. 
 $$
+A = [a_{j\times k}]=
   \left[
-
-\right]
+    \begin{array}{cccc}
+       a_{1\times1} & a_{1\times2} & \cdots &  a_{1\times n} \\
+       a_{2\times 1} & a_{2\times2} & \cdots & a_{2\times n} &  \\
+       \vdots & \vdots & \cdots & \vdots \\
+       a_{m\times1} & a_{m\times2} & \cdots & a_{m\times n}
+    \end{array}
+  \right]
 $$
+this mean that if we look at the examples from before we would have:
+- $$
