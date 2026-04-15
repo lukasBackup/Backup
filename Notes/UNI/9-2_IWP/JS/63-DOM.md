@@ -303,16 +303,29 @@ if we changed the HTML to look like this instead:
 ...
 <body>
   <div>
-    <span id="hi" data-some-thing="This is a test">Hello</span>
+    <span id="hi" data-some-thing="NEW">Hello</span>
     <span id="bye" style="display:none;">Bye</span>
   </div>
 </body>
 ...
 ```
 
-if we console log this again we get:
+if we `console log`  this again we get:
 ```json
-DOMStringMap {something: "This is a test"}
-  someThing: "this is a test"
+DOMStringMap {someThing: "NEW"}
+  someThing: "NEW"
   __proto__: DOMStringMap
 ```
+
+#### access or set property
+its easy to manipulate an data attribute if we look at the same thing as before:
+```js
+// instead we add what we look for
+console.log(spanHi.dataset.someThing);  // <-- This will show NEW in console
+// to add a new data attribute
+spanHi.dataset.NewAttribute = "somethingNEW";
+```
+This will look like kebab case in the HTML: `data-new-attribute`.
+
+### modifying Element classes
+
