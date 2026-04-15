@@ -328,4 +328,45 @@ spanHi.dataset.NewAttribute = "somethingNEW";
 This will look like kebab case in the HTML: `data-new-attribute`.
 
 ### modifying Element classes
+lets say our HTML looks like this:
+```HTML
+...
+<body>
+  <div>
+    <span id="hi" class="hi1 hi2">Hello</span>
+    <span id="bye" style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
 
+How to use classLists
+```js 
+const body = document.body;
+const div = document.querySelector("div")
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); 
+const spanBye = document.querySelector("#bye"); 
+
+// this can do a lot of things!
+spanHi.classList.add("hi3"); // <-- adds hi3
+spanHi.classList.remove("hi2") // <-- remove hi2
+
+spanHi.classList.toggle("hi3") // <-- if exists remove else add
+spanHi.classList.toggle("hi3", false); // <-- remove if exist
+spanHi.classList.toggle("hi3", true); // <-- add if exist
+
+```
+
+
+### directly modify styling
+Here its im
+```js 
+const body = document.body;
+const div = document.querySelector("div")
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); 
+const spanBye = document.querySelector("#bye"); 
+```
