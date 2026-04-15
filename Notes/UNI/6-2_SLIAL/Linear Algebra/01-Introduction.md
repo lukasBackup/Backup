@@ -322,4 +322,9 @@ $$
 ^mXnTranspose
 
 
-> [!definition] Symetric matrices and 
+> [!definition] Symetric matrices and skew-symetric matrices
+> These are square matrices whose transpose equals the matrix or minus the matrix, respectively: 
+> $A^\top = A$ (Symmetric matrix)
+> $A^\top = -A$ (skew-symmetric matrix)
+> 
+
