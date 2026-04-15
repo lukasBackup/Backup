@@ -270,21 +270,49 @@ lets say our html looked like this:
 ...
 <body>
   <div>
-    <span tittlid="hi">Hello</span>
+    <span id="hi" data-something="This is a test">Hello</span>
     <span id="bye" style="display:none;">Bye</span>
   </div>
 </body>
 ...
 ```
 
+dataset is used to manipulate the data-attribute.
 ```js 
 const body = document.body;
-const div = document.querySelector("div") // select our div
+const div = document.querySelector("div")
 
 // select tags with the IDs = "hi, bye"
 const spanHi = document.querySelector("#hi"); 
 const spanBye = document.querySelector("#bye"); 
 
-spanHi.setAttribute("title", "something");
-spanHi.title = "something"; // does the same
+spanHi.dataset
+
+```
+
+if we look this dataset ``console.log(spanHi.dataset);``
+we will get:
+```json
+DOMStringMap {something: "This is a test"}
+  something: "this is a test"
+  __proto__: DOMStringMap
+```
+
+if we changed the HTML to look like this instead:
+```HTML
+...
+<body>
+  <div>
+    <span id="hi" data-some-thing="This is a test">Hello</span>
+    <span id="bye" style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
+
+if we console log this again we get:
+```json
+DOMStringMap {something: "This is a test"}
+  someThing: "this is a test"
+  __proto__: DOMStringMap
 ```
