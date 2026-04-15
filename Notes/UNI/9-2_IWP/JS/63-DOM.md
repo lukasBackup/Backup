@@ -102,7 +102,7 @@ Lets say our HTML looks like this:
 ```HTML
 ...
 <body>
-  <div> <!--  <--- We are going to select this div -->
+  <div> <!--We are going to select this div -->
     <span>Hello</span>
     <span style="display:none;">Bye</span>
   </div>
@@ -111,10 +111,23 @@ Lets say our HTML looks like this:
 ```
 in this situation without any Javascript will the span including Hello be the only one appearing on the screen for the user.
 
-if we then select the `div` using querySelector ([[64-selectors|chapter 64: Selectors]]) and then console.log() both innerText and textContent to see the difference
+if we then select the `div` using `querySelector` ([[64-selectors|chapter 64: Selectors]]) and then console.log() both `innerText` and `textContent` to see the difference
 
 ```js
 // selects the div
 const div = document.querySelector("div");
 
+// we log in console:
+console.log(div.textContent)
+console.log(div.innerText);
 ```
+
+This would be the console output (web browser - inspect tool):
+```bash
+    # textContent:
+    Hello
+    Bye
+# innerText
+Hello
+```
+Meaning `textContent` takes both indentation and the full content. While `innerText` takes what the page sees aka. What the user can see.
