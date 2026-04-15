@@ -178,10 +178,36 @@ const div = document.createElement("div");
 // ^this is same as this bellow
 const strong = document.createElement("strong"); // <-- create strong tag
 strong.innerText = "Hello Word 2"; // <-- add string to tag
-div.append(strong) // <-- append it to the div co
-
+div.append(strong) // <-- append it to the div container
 
 // appending a div
 body.append(div);
 ```
+### Removing elements
+Lets go back to the html before, we just want to now add an id to the tags:
+```HTML
+...
+<body>
+  <div> <!--We are going to select this div -->
+    <span id="hi">Hello</span>
+    <span id="bye" style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
 
+now we can build our Javascript around this:
+```js
+const body = document.body;
+const div = document.querySelector("div") // select our div
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); // <-- notice the # 
+const spanBye = document.querySelector("#bye"); // this means its an ID
+
+// remove the element from HTML completly
+spanBye.remove();
+
+// manually add it back
+div.append(spanBye);
+```
