@@ -152,4 +152,20 @@ div.textContent = "<strong>Hello World 2</strong>";
 // appending a div
 body.append(div);
 ```
-If we do this the 
+If we do this the hole thing will be displayed as an string. Meaning the user will see:
+`<strong>Hello World 2</strong>`
+This is nothing to do with if we use `textContent`or `innerText`.
+
+If we want to do something like this we have to use `innerHTML`instead:
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+
+div.innerHTML = "<strong>Hello World 2</strong>"; // <-- Adding HTML tags
+
+// appending a div
+body.append(div);
+```
+Now it will be bold.
+This can though be an big security issue, if you make an user able to directly manipulate using html tags it can be a problem. Inste
