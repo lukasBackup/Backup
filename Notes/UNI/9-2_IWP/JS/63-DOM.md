@@ -102,11 +102,19 @@ Lets say our HTML looks like this:
 ```HTML
 ...
 <body>
-  <div>
-  <span>Hello</span>
-  <span style="display:none;">Bye</span>
+  <div> <!--  <--- We are going to select this div -->
+    <span>Hello</span>
+    <span style="display:none;">Bye</span>
   </div>
 </body>
 ...
 ```
-in this situation without any Javascript will the span including Hello 
+in this situation without any Javascript will the span including Hello be the only one appearing on the screen for the user.
+
+if we then select the `div` using querySelector ([[64-selectors|chapter 64: Selectors]]) and then console.log() both innerText and textContent to see the difference
+
+```js
+// selects the div
+const div = document.querySelector("div");
+
+```
