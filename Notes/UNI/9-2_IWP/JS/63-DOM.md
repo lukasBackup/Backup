@@ -129,5 +129,27 @@ This would be the console output (web browser - inspect tool):
     Bye
 # innerText
 Hello
+     # <--- Bye has styling that makes it invisible
 ```
-Meaning `textContent` takes both indentation and the full content. While `innerText` takes what the page sees aka. What the user can see.
+Meaning `textContent` takes both indentation and the full content aka. the exact content. While `innerText` takes what the page sees aka. What the user can see.
+
+### Modifying elements HTML
+lets go back to what we had before. The HTML will look like this:
+```HTML
+...
+<body>
+</body>
+...
+```
+Lets say we want to add some text and make it bold
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+
+div.textContent = "<strong>Hello World 2</strong>";
+
+// appending a div
+body.append(div);
+```
+If we do this the 
