@@ -20,6 +20,7 @@ This is how everything looks nothing special
 </html>
 ```
 ### Adding Elements
+Append over appendChild
 ```js
 // select element
 const body document.body
@@ -28,4 +29,48 @@ body.append("something", "something")
 // can only append elements / tags and only one thing at the time
 body.appendChild(); 
 ```
-``
+The HTML will now look like this:
+```HTML
+...
+<body>
+  some
+</body>
+...
+```
+
+
+appending a div
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+// appending a div
+body.append(div);
+```
+The HTML will now look like this:
+```HTML
+...
+<body>
+  <div>Hello World</div>
+</body>
+...
+```
+### Modifying element text
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+
+div.innerText = "Hello World";
+
+// appending a div
+body.append(div); // use append or appendChild
+```
+The HTML will now look like this:
+```HTML
+...
+<body>
+  <div>Hello World</div>
+</body>
+...
+```
