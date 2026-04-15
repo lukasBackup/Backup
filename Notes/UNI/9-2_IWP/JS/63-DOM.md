@@ -168,4 +168,20 @@ div.innerHTML = "<strong>Hello World 2</strong>"; // <-- Adding HTML tags
 body.append(div);
 ```
 Now it will be bold.
-This can though be an big security issue, if you make an user able to directly manipulate using html tags it can be a problem. Inste
+This can though be an big security issue, if you make an user able to directly manipulate using html tags it can be a problem. Instead its more common to break it up to separate parts:
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+
+// div.innerHTML = "<strong>Hello World 2</strong>";
+// ^this is same as this bellow
+const strong = document.createElement("strong"); // <-- create strong tag
+strong.innerText = "Hello Word 2"; // <-- add string to tag
+div.append(strong) // <-- append it to the div co
+
+
+// appending a div
+body.append(div);
+```
+
