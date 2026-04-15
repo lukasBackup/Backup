@@ -211,3 +211,33 @@ spanBye.remove();
 // manually add it back
 div.append(spanBye);
 ```
+
+We can also remove using the `removeChild` instead:
+```js
+// this would look something like this:
+div.removeChild(spanHi);
+```
+
+### Modifying Element attributes
+lets say we add a `title` to one of the html elements.
+```HTML
+...
+<body>
+  <div> <!--We are going to select this div -->
+    <span title="HELLO WORLD" id="hi">Hello</span>
+    <span id="bye" style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
+To access these attributes: `title` or `id` we do this:
+```js 
+const body = document.body;
+const div = document.querySelector("div") // select our div
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); 
+const spanBye = document.querySelector("#bye"); 
+
+spanHi.getAttribute("id")
+```
