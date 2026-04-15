@@ -223,7 +223,7 @@ lets say we add a `title` to one of the html elements.
 ```HTML
 ...
 <body>
-  <div> <!--We are going to select this div -->
+  <div> 
     <span title="HELLO WORLD" id="hi">Hello</span>
     <span id="bye" style="display:none;">Bye</span>
   </div>
@@ -239,5 +239,52 @@ const div = document.querySelector("div") // select our div
 const spanHi = document.querySelector("#hi"); 
 const spanBye = document.querySelector("#bye"); 
 
-spanHi.getAttribute("id")
+spanHi.getAttribute("id"); // gets the ID
+spanHi.id;  // does the same
+```
+To change the attribute
+```js 
+const body = document.body;
+const div = document.querySelector("div") // select our div
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); 
+const spanBye = document.querySelector("#bye"); 
+
+spanHi.setAttribute("title", "something");
+spanHi.title = "something"; // does the same
+```
+
+Now the attribute `title`would have the string *something* attached to it.
+
+To remove the attribute we can just use:
+```js
+...
+spanHi.removeAttribute("title");
+...
+```
+
+### Modifying Data attributes
+lets say our html looked like this:
+```HTML
+...
+<body>
+  <div>
+    <span tittlid="hi">Hello</span>
+    <span id="bye" style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
+
+```js 
+const body = document.body;
+const div = document.querySelector("div") // select our div
+
+// select tags with the IDs = "hi, bye"
+const spanHi = document.querySelector("#hi"); 
+const spanBye = document.querySelector("#bye"); 
+
+spanHi.setAttribute("title", "something");
+spanHi.title = "something"; // does the same
 ```
