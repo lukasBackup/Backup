@@ -27,13 +27,13 @@ const body document.body
 // can append strings, and elements
 body.append("something", "something")
 // can only append elements / tags and only one thing at the time
-body.appendChild(); 
+body.appendChild(); // <-- this is not shown in html bellow
 ```
 The HTML will now look like this:
 ```HTML
 ...
 <body>
-  some
+  somethingsomething
 </body>
 ...
 ```
@@ -51,11 +51,12 @@ The HTML will now look like this:
 ```HTML
 ...
 <body>
-  <div>Hello World</div>
+  <div></div>
 </body>
 ...
 ```
 ### Modifying element text
+innerText
 ```js
 const body document.body
 // create element
@@ -74,3 +75,38 @@ The HTML will now look like this:
 </body>
 ...
 ```
+textContent
+```js
+const body document.body
+// create element
+const div = document.createElement("div");
+
+div.textContent = "Hello World 2";
+
+// appending a div
+body.append(div); // use append or appendChild
+```
+The HTML will now look like this:
+```HTML
+...
+<body>
+  <div>Hello World 2</div>
+</body>
+...
+```
+
+What is the difference between innerText and textContent
+They look like they do the same thing. but when you view it
+
+Lets say our HTML looks like this:
+```HTML
+...
+<body>
+  <div>
+  <span>Hello</span>
+  <span style="display:none;">Bye</span>
+  </div>
+</body>
+...
+```
+in this situation without any Javascript will the span including Hello 
