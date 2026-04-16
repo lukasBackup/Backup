@@ -1,4 +1,4 @@
-# What is the DOM
+
 
 
 
@@ -359,9 +359,8 @@ spanHi.classList.toggle("hi3", true); // <-- add if exist
 
 ```
 
-
-### directly modify styling
-Here its im
+### Directly modify styling
+Here its important to understand that Javascript uses cammel casing while css uses kebab case, just watch:
 ```js 
 const body = document.body;
 const div = document.querySelector("div")
@@ -369,4 +368,8 @@ const div = document.querySelector("div")
 // select tags with the IDs = "hi, bye"
 const spanHi = document.querySelector("#hi"); 
 const spanBye = document.querySelector("#bye"); 
+
+spanHi.style.backgroundColor = "red"; // this makes background color red!
+// in css it looks like this: background-color: red;
+spanHi.style.color = "red"; // makes color of font red
 ```
