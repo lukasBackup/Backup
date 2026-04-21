@@ -3,9 +3,11 @@
 
 ## Javascript is weird
 ASCII Table
+![[Pasted image 20260421121409.png]]
 ## Node.js
 
 ## Before starting
+before an node.js enviroment can be setup to dependencies needs to be downloaded and installed. First we need node it self. I can be downloaded with your AUR or on the official page. To handle all the packages we download we need npm (Node Package Manager) this can be downloaded an
 get npm 
 get node
 
@@ -28,7 +30,7 @@ const mimeTypes = {
 const server = createServer(async (req, res) => {
   try {
     let filePath = req.url === '/' ? '/index.html' : req.url;
-    const fullPath = join(__dirname, '31-Accessors', filePath);
+    const fullPath = join(__dirname, 'where/is/the/main.js', filePath);
     const ext = extname(filePath);
     const contentType = mimeTypes[ext] || 'text/plain';
 
