@@ -28,9 +28,66 @@ import { readFile } from 'node:fs/promises';
 import { join, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 ```
+
 Since ES modules don’t have `__dirname` by default, we recreate it using:
-```js 
+```js
+const __dirname = fileURLToPath(new URL('.', import.meta.url)); 
 ```
+
+Next, we define a simple object to map file extensions to MIME types.  
+This ensures the browser knows how to interpret the file (HTML, CSS, JS, etc.):
+```js
+const mimeTypes = {
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.css': 'text/css',
+};
+```
+
+Then we create the server:
+```js
+const server = createServer(async (req, res) => {
+```
+
+Inside the request handler:
+
+1. **Determine which file to serve**
+    - If the user visits `/`, we serve `index.html`
+    - Otherwise, we use the requested URL directly
+2. **Build the full file path**
+	- We join the current directory with our project folder and requested file
+
+3. **Detect file type**
+	- Extract the file extension and match it to a MIME type
+```js
+const content = await readFile(fullPath);  
+res.writeHead(200, { 'Content-Type': contentType });  
+res.end(content);
+```
+
+4. **Read and return the file**
+	- If the file exists, we send it back with a `200 OK` status
+```js
+const content = await readFile(fullPath);  
+res.writeHead(200, { 'Content-Type': contentType });  
+res.end(content);
+```
+
+5. **Handle errors**
+	- If the file doesn’t exist, we return a `404 Not Found`
+```js
+} catch (error) {  
+	res.writeHead(404, { 'Content-Type': 'text/plain' });  
+	res.end('404 Not Found');  
+}
+```
+Finally, we start the server on a specific IP and port:
+```js
+server.listen(3000, '127.0.0.1', () => {
+  console.log('listening on 127.0.0.1:3000');
+});
+```
+
 
 Full version:
 ```js
@@ -50,7 +107,7 @@ const mimeTypes = {
 const server = createServer(async (req, res) => {
   try {
     let filePath = req.url === '/' ? '/index.html' : req.url;
-    const fullPath = join(__dirname, 'where/is/the/main.js', filePath);
+    const fullPath = join(__dirname, 'public', filePath);
     const ext = extname(filePath);
     const contentType = mimeTypes[ext] || 'text/plain';
 
