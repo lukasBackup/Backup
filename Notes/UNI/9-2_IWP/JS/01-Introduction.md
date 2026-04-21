@@ -54,8 +54,14 @@ Inside the request handler:
 1. **Determine which file to serve**
     - If the user visits `/`, we serve `index.html`
     - Otherwise, we use the requested URL directly
+```js
+let filePath = req.url === '/' ? '/index.html' : req.url; 
+```
 2. **Build the full file path**
 	- We join the current directory with our project folder and requested file
+```js
+const fullPath = join(__dirname, 'public', filePath);
+```
 
 3. **Detect file type**
 	- Extract the file extension and match it to a MIME type
