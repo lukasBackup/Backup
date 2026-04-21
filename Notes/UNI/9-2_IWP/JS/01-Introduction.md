@@ -132,12 +132,13 @@ server.listen(3000, '127.0.0.1', () => {
 ```
 
 # Folder Structure
-A good way to structure a node enviroment is with the 3 layered approach. This uses routes an middleware functionallities as well as 
+A good way to structure a node enviroment is with the 3 layered approach. This uses routes an middleware functionallities. This gives a great structure for what everything needs to do.
 ```
 Main/
 ├── config/         # App configurations (DB, keys)
 ├── controllers/    # Handles requests, calls services, sends responses
 ├── services/       # Core business logic
+├── public/         # displays the static files (HTML, CSS, JS)
 ├── repositories/   # Database interactions (CRUD)
 ├── models/         # Database schemas/data structures
 ├── routes/         # API endpoint definitions
