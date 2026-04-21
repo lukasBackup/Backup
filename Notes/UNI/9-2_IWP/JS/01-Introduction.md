@@ -132,10 +132,20 @@ server.listen(3000, '127.0.0.1', () => {
 ```
 
 # Folder Structure
-A good way to structure a node enviroment is with the 3 layered appoach 
+A good way to structure a node enviroment is with the 3 layered approach. This uses routes an middleware functionallities as well as 
 ```
-
+Main/
+├── config/         # App configurations (DB, keys)
+├── controllers/    # Handles requests, calls services, sends responses
+├── services/       # Core business logic
+├── repositories/   # Database interactions (CRUD)
+├── models/         # Database schemas/data structures
+├── routes/         # API endpoint definitions
+├── middlewares/    # Express middlewares (auth, validation)
+├── utils/          # Reusable helper functions
+└── app.ts          # Express app initialization
 ```
+![[Pasted image 20260421163500.png]]
 
 
 # Frameworks
