@@ -5,6 +5,30 @@ If we have 2 matrices with the same size ($m\times n$) for both is ($3\times4$),
 > [!definition] Equality of matrices
 > Two matrices $A=[a_{jk}]$ and $B=[b_{jk}]$ are equal, written $A = B$, if an only if they have the same size and the correspnding entries are equal, that is: $a_{11} = b_{11}, a_{12} = b_{12}$, and so on
 
+## Example 1
+$$
+A=
+    \left[
+        \begin{array}{ccc}
+            a_{11}  & a_{12} \\
+            a_{21} & a_{22} \\
+        \end{array}
+    \right]
+    = B =
+    \left[
+        \begin{array}{ccc}
+            4  & 0 \\
+            3 & -1 \\
+        \end{array}
+    \right]
+    \quad \text{If and only if} \quad
+    \begin{array}{ccc}
+        a_{11} = 4  & a_{12} = 0 \\
+        a_{21} = 3 & \ \ \ a_{22} = -1 \\
+    \end{array}
+$$
+> 
+
 
 
 
