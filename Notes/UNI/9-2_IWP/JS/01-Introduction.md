@@ -7,12 +7,32 @@ ASCII Table
 ## Node.js
 
 ## Before starting
-before an node.js enviroment can be setup to dependencies needs to be downloaded and installed. First we need node it self. I can be downloaded with your AUR or on the official page. To handle all the packages we download we need npm (Node Package Manager) this can be downloaded an
-get npm 
-get node
+before an node.js enviroment can be setup to dependencies needs to be downloaded and installed. First we need node it self. I can be downloaded with your AUR or on the official page. To handle all the packages we download we need npm (Node Package Manager) this can be downloaded an installed the same way as node (official page or using AUR).
+Then go to your terminal and check if its downloaded propperly. Run:
+```bash
+npm -v
+node -v
+```
+This should then display the current version downloaded and installed.
 
 # Setup a server
+With the help of simple Node.js modules, we can set up a very basic server.
+We start by importing built-in modules from Node:
+- `node:http` → used to create the server
+- `node:fs/promises` → lets us read files asynchronously
+- `node:path` → helps safely handle file paths
+- `node:url` → used to resolve the current directory when using ES modules
+```js
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { join, extname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+```
+Since ES modules don’t have `__dirname` by default, we recreate it using:
+```js 
+```
 
+Full version:
 ```js
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
