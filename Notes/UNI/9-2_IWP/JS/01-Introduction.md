@@ -132,6 +132,7 @@ server.listen(3000, '127.0.0.1', () => {
 ```
 
 # Folder Structure
+A good way to structure a node enviroment is with the 3 layered appoach 
 ```
 
 ```
