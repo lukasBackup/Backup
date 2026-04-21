@@ -27,8 +27,10 @@ A=
         a_{21} = 3 & \ \ \ a_{22} = -1 \\
     \end{array}
 $$
+A cannot be equal to lets say a $2\times3$ matrix. A column vector cannot be equal to a row vector, by the very definition of equality. 
+
+
+# Addition of matrices
+
+> [!definition] Addition of matrices
 > 
-
-
-
-
