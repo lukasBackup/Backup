@@ -147,6 +147,14 @@ Main/
 └── app.ts          # Express app initialization
 ```
 ![[Pasted image 20260421163500.png]]
+## Example
+If you think of an restaurant there are a lot of steps between you (Client) and you getting your food.
+
+a way to look at it using the idea of the Threeway Approach also known by Layered-architecture is like this:
+
+Client 
+
+
 
 
 # Frameworks
