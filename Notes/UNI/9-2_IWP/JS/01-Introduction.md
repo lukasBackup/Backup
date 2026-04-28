@@ -147,13 +147,17 @@ Main/
 └── app.ts          # Express app initialization
 ```
 ![[Pasted image 20260421163500.png]]
-## Example
+## Example : Restaurant 
 If you think of an restaurant there are a lot of steps between you (Client) and you getting your food.
 
 a way to look at it using the idea of the Threeway Approach also known by Layered-architecture is like this:
 
-Client 
-
+**Client**              -> You that wants your food
+**Middleware**    -> The Host, The guy who checks if you has a resevation or if you can enter.
+**Controller**       -> The waiter, He takes your order and gives you the food.
+**Service**           -> The kitchen / chef, Its where the food gets developed so you can eat
+**Model**             -> The kitchen boy, the guy that gets all the ingredients for the chef
+**DB**                   -> The storage, Where all the ingredients are stored 
 
 
 
