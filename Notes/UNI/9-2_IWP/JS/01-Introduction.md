@@ -159,7 +159,8 @@ a way to look at it using the idea of the Threeway Approach also known by Layere
 **Model**             -> The kitchen boy, the guy that gets all the ingredients for the chef
 **DB**                   -> The storage, Where all the ingredients are stored 
 
-
+****
+The **Middleware** takes everything from *Authorization*, *authentication*, *logging*, *validation* and so on. While the **Controller** is more like the bridge between the *HTTP communication* and the *application logic*. Then the real *logic* happens in the **Service** layer this is where all *functions* is located. At last the *data handling* is happening in the **Model** layer, this ask the Database for what is needed and nothing else. The DB layer is the database layer this is where the connection to the database is establis
 
 # Frameworks
 Backend:
