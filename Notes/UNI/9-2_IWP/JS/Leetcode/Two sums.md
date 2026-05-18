@@ -1,6 +1,6 @@
 
 My simple version:
-This works by just going trough each number twice and see if they fit together
+This works by just starting with the 1. number then going through the whole array to see if they fit together. This happens for each number in the array meaning a time complex of $O(m\times n)$
 ```js
 var twoSum = function(nums, target) {
 	for (let i = 0; i < nums.length; i++) {
@@ -13,7 +13,10 @@ var twoSum = function(nums, target) {
 };
 ```
 
-
+This was the best option:
+This option uses map to store numbers and their indexes while looping throigh the array once. For each number, it calculates the needed complement 
+This solution uses a `Map` to store numbers and their indexes while looping through the array once.  
+For each number, it calculates the needed complement (`target - currentNum`) and checks if it has already been seen.
 ```js
 
 function twoSum(nums, target) {
