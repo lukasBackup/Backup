@@ -14,9 +14,7 @@ var twoSum = function(nums, target) {
 ```
 
 This was the best option:
-This option uses map to store numbers and their indexes while looping throigh the array once. For each number, it calculates the needed complement 
-This solution uses a `Map` to store numbers and their indexes while looping through the array once.  
-For each number, it calculates the needed complement (`target - currentNum`) and checks if it has already been seen.
+This option uses map to store numbers and their indexes while looping throigh the array once. For each number, it calculates the needed complement (target - currentNum) and checks if it has already been seen. The map here acts as an hash map and we end up with an time and space complexity of $O(n)$
 ```js
 
 function twoSum(nums, target) {
