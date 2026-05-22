@@ -61,7 +61,30 @@ Convert 900 MB to megabits:
 ```
 
 ## Question 3
-In a TCP handshake there is 
+A new laptop is connected to a network and needs to obtain an IP address automatically from a DHCP server.
+
+The laptop sends a broadcast message looking for a DHCP server.  
+The server replies with an available IP address.  
+The laptop accepts the offer.  
+Finally, the server confirms the configuration.
+
+
+
+- 
+
+### Explaination
+DORA is the 4-step process used by the Dynamic Host Configuration Protocol protocol when a device wants to automatically receive an IP address from a DHCP server.
+
+The steps are:
+
+1. **Discover**  
+    The client broadcasts a message to find DHCP servers.
+2. **Offer**  
+    The DHCP server offers an available IP address.
+3. **Request**  
+    The client requests to use the offered IP address.
+4. **Acknowledge**  
+    The server confirms the lease and configuration.
 
 
 # JavaScript
