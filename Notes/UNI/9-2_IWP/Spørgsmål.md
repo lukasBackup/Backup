@@ -60,5 +60,11 @@ Convert 900 MB to megabits:
 7200 / 50 = 144 seconds
 ```
 
+## Question 3
+In a TCP handshake there is 
+
 
 # JavaScript
+
+
+
