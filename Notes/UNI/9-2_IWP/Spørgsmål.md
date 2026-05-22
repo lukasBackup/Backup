@@ -2,10 +2,6 @@
 # Network
 ## Question 1
 Build the TCP/IP protocol suite for DNS protocol. Cross everything that is part of that.
-
-
-
-
 - DNS
 - Ethernet
 - IP
@@ -68,11 +64,10 @@ The server replies with an available IP address.
 The laptop accepts the offer.  
 Finally, the server confirms the configuration.
 
+- The acronym
+- Or all four step names in order.
 
-
-- 
-
-### Explaination
+### Explanation
 DORA is the 4-step process used by the Dynamic Host Configuration Protocol protocol when a device wants to automatically receive an IP address from a DHCP server.
 
 The steps are:
@@ -86,6 +81,8 @@ The steps are:
 4. **Acknowledge**  
     The server confirms the lease and configuration.
 
+
+## Question 4 
 
 # JavaScript
 
