@@ -63,7 +63,6 @@ The laptop sends a broadcast message looking for a DHCP server.
 The server replies with an available IP address.  
 The laptop accepts the offer.  
 Finally, the server confirms the configuration.
-
 - The acronym
 - Or all four step names in order.
 
@@ -80,7 +79,6 @@ The steps are:
     The client requests to use the offered IP address.
 4. **Acknowledge**  
     The server confirms the lease and configuration.
-
 
 ## Question 4 
 
