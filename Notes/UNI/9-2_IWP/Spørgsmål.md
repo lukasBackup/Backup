@@ -45,15 +45,11 @@ graph LR
 2. Which link limits the speed?
 3. How long does it take to transfer a 900 MB file?
 
-
-
-
-
 > [!alert] Answer
 > 1. Final speed: 50 Mbps
 > 2. Bittleneck: Firewall to Server Link
 > 3. Transfer time: 144 seconds
-#### File Transfer Calculation:
+### File Transfer Calculation:
 Convert 900 MB to megabits:
 
 ```
