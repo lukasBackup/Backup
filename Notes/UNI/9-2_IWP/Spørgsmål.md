@@ -63,6 +63,8 @@ The laptop sends a broadcast message looking for a DHCP server.
 The server replies with an available IP address.  
 The laptop accepts the offer.  
 Finally, the server confirms the configuration.
+
+you can eather provide:
 - The acronym
 - Or all four step names in order.
 
