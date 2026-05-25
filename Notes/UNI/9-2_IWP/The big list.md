@@ -589,7 +589,7 @@ console.log(arr2);
 # Quick Tips
 
 - Use `const` by default
-- Use `===` instead of `==`
+- Use === instead of ==
 - Prefer `map`, `filter`, and `find`
 - Learn async/await well
 - Practice DOM manipulation
