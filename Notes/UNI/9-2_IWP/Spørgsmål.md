@@ -81,6 +81,26 @@ The steps are:
     The server confirms the lease and configuration.
 
 ## Question 4 
+which layer of the OSI model defines services to segment and reassemble data for idividual communication between end devices.
+- Application
+- pressentation
+- session
+- transport
+- network
+## Question 5
+which type of communication sends a message to a group of host destinations simultaneously
+- broadcast
+- multicast
+- unicast
+- anycast
+
+## Question 6
+What is the purpose of protocols in data communications?
+- Specifying the bandwidth of the channel or medium for each type of communicatoin
+- Specifying the device Operation systems that will support the communication
+- Providing the rules required for a specific type of communication
+- Dictating the content of a message sent during communication
+
 
 # JavaScript
 
