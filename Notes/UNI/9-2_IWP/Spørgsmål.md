@@ -87,6 +87,14 @@ which layer of the OSI model defines services to segment and reassemble data for
 - session
 - transport
 - network
+
+Answer:
+The **Transport layer** is responsible for segmenting data into smaller pieces and reassembling it at the destination device.  
+It also handles end-to-end communication between devices, reliability, flow control, and error checking.
+
+Therefore the correct answer is:
+
+**D: Transport**
 ## Question 5
 which type of communication sends a message to a group of host destinations simultaneously
 - broadcast
@@ -94,6 +102,17 @@ which type of communication sends a message to a group of host destinations simu
 - unicast
 - anycast
 
+answer:
+**Multicast** communication is used when one sender sends data to a specific group of devices at the same time.  
+Only devices that are members of the multicast group receive the message.
+
+- **Broadcast** = sends to everyone on the network
+- **Unicast** = one-to-one communication
+- **Anycast** = sends to the nearest/best destination in a group
+
+Therefore the correct answer is:
+
+**B: Multicast**
 ## Question 6
 What is the purpose of protocols in data communications?
 - Specifying the bandwidth of the channel or medium for each type of communicatoin
@@ -101,6 +120,14 @@ What is the purpose of protocols in data communications?
 - Providing the rules required for a specific type of communication
 - Dictating the content of a message sent during communication
 
+Answer:
+Protocols are sets of rules that determine how devices communicate over a network.  
+They define how messages are formatted, transmitted, received, and interpreted.  
+Protocols also handle addressing, timing, error checking, and acknowledgements between sender and receiver.
+
+Therefore the correct answer is:
+
+**C: Providing the rules required for a specific type of communication**
 
 # JavaScript
 
