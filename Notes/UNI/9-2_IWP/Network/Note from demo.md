@@ -165,3 +165,11 @@ It should support the specified HTTP method and resource name with the coffee re
 The request processing must call the specified functions to 1) validate the client inputs, and then 2) based on the validated data, process the order (insert in database and generate the result object). Show only changed/added code, including where the change is made.
 
 ![[Pasted image 20260526210655.png]]
+
+
+
+![[Pasted image 20260526211109.png]]
+HERE b), c), d) is correct
+
+![[Pasted image 20260526211155.png]]
+HERE b), c), d) is correct
