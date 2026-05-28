@@ -98,7 +98,7 @@ var validIPAddress = function(queryIP) {
 		  
 		for (let i = 0; i < parts.length; i++) {
 			let part = parts[i];
-		
+		nc -vz 89.168.65.36 25
 			if (part.length < 1 || part.length > 4) {
 				return "Neither";
 			}
