@@ -103,17 +103,16 @@ var validIPAddress = function(queryIP) {
 				return "Neither";
 			}
 		
-		for (let j = 0; j < part.length; j++) {
-		  
-		let ch = part[j];
-		
-		let isDigit = ch >= '0' && ch <= '9';
-		let isLower = ch >= 'a' && ch <= 'f';
-		let isUpper = ch >= 'A' && ch <= 'F';
-		if (!isDigit && !isLower && !isUpper) {
-		return "Neither";
-		}
-		}
+			for (let j = 0; j < part.length; j++) {  
+				let ch = part[j];
+			
+				let isDigit = ch >= '0' && ch <= '9';
+				let isLower = ch >= 'a' && ch <= 'f';
+				let isUpper = ch >= 'A' && ch <= 'F';
+				if (!isDigit && !isLower && !isUpper) {
+					return "Neither";
+				}
+			}
 		}
 		
 		return "IPv6";
