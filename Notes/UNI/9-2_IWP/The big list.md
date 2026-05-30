@@ -1,3 +1,4 @@
+![[Pasted image 20260530155750.png]]
 # JavaScript Common Functions and Methods
 
 ## Variables
