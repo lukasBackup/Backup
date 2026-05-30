@@ -31,3 +31,13 @@ function addBinary(a, b) {
 }
 
 ```
+
+255..toString(2)   // "11111111"  (binary)
+255..toString(8)   // "377"       (octal)
+255..toString(10)  // "255"       (decimal)
+255..toString(16)  // "ff"        (hexadecimal)
+```js
+function addBinary(a,b){
+  return (a+b).toString(2)
+}
+```
