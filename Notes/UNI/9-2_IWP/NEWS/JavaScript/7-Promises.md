@@ -1,13 +1,17 @@
 ## What a Promise represents
-A Promise represents a value that may be available now, later, or never:
-- pending → fulfilled (resolved) OR rejected
+A Promise represents the eventual completion (or failure) of an asynchronous operation and its resulting value.
 
-A Promise can be in one of three states:  
-- **pending** → initial state (not finished yet)  
-- **fulfilled** (resolved) → operation completed successfully  
-- **rejected** → operation failed  
-  
-Once a promise is settled (fulfilled or rejected), it can never change state again.
+A Promise can be in one of three states:
+- **pending** → initial state, neither fulfilled nor rejected
+- **fulfilled** → operation completed successfully
+- **rejected** → operation failed
+
+Once a promise is fulfilled or rejected, it is considered **settled**, and its state can no longer change.
+
+> Note: “resolved” is sometimes used informally, but the official states are **fulfilled** and **rejected**.
+
+---
+
 ## Basic usage
 ```js
 fetch("/api")
