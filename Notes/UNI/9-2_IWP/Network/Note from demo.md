@@ -173,3 +173,15 @@ HERE b), c), d) is correct
 
 ![[Pasted image 20260526211155.png]]
 HERE b), c), d) is correct
+
+
+
+
+
+|     |     |
+| --- | --- |
+|     |     |
+
+
+
+Performing iterative DNS lookups

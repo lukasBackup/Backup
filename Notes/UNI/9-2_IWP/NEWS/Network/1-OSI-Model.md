@@ -18,7 +18,7 @@ The **OSI model** is a 7-layer conceptual model describing how data moves from o
 ### 7. Application
 **What:** User-facing network services and application protocols.  
 **Examples:** HTTP, HTTPS, DNS (often taught here), SMTP.  
-**PDU:** Data
+**Protocol Data Unit:** Data
 
 ### 6. Presentation
 **What:** Data formatting, encoding, compression, encryption.  
@@ -50,7 +50,7 @@ The **OSI model** is a 7-layer conceptual model describing how data moves from o
 
 ### 1. Physical
 **What:** Bits on a medium (copper, fiber, radio).  
-**Examples:** cables, connectors, radio frequencies.  
+**Examples:** cables, connectors, radio frePDUquencies.  
 **PDU:** Bits
 
 ## Encapsulation (must know)
