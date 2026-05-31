@@ -1,7 +1,4 @@
-# Internet & Web Programming Master Vault
-
-See all linked notes.
-
+# Network
 - [[1-OSI-Model]]
 - [[2-TCP-IP-Model]]
 - [[3-Ethernet]]
@@ -9,13 +6,18 @@ See all linked notes.
 - [[5-IPv6]]
 - [[6-Subnetting]]
 - [[7-DNS]]
-- [[DHCP]]
-- [[NAT]]
+- [[8-DHCP]]
+- [[9-NAT]]
 - [[10-Routing]]
 - [[11-TCP]]
-- [[UDP]]
-- [[HTTP]]
-- [[HTTPS-TLS]]
+- [[12-UDP]]
+- [[13-HTTP]]
+- [[14-HTTPS-TLS]]
+- [[15-Firewalls]]
+- [[16-WebSockets]]
+- [[17-Network-Troubleshooting]]
+
+# Web
 - [[HTML]]
 - [[CSS]]
 - [[JavaScript]]
