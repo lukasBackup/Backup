@@ -1,7 +1,10 @@
 
-| Protocol | port |     |
-| -------- | ---- | --- |
-|          |      |     |
+| Port | transport Protocol | Protocol |
+| ---- | ------------------ | -------- |
+| 20   |                    |          |
+| 21   |                    |          |
+| 22   |                    |          |
+|      |                    |          |
 
 - 53 DNS (UDP/TCP)
 - 67/68 DHCP (UDP)
