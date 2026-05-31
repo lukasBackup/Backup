@@ -3,8 +3,9 @@
 	- Network Layer
 2) What does a router do vs a switch?  
 	- **Routing** is how packets move between different IP networks. **Routers** decide the next hop based on routing tables.
-	- ****
-3) What does `/24` mean and how many usable hosts?  
+	- **Switches** facilitate the sharing of resources by connecting together all the devices, including computers, printers, and servers, in a small business network. Thanks to the switch, these connected devices can share information and talk to each other, regardless of where they are in a building or on a campus. Building a small business network is not possible without switches to tie devices together.
+3) What does `/24` mean and how many usable hosts?
+	- This defines the usable hosts in a subnet, it splits the network into 
 4) What IP range indicates DHCP failure on many systems?  
 5) What does TTL do?
 
