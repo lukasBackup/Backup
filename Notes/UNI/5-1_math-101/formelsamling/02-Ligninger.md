@@ -261,4 +261,4 @@ Sidelængder: 8 cm og 4 cm
 
 ---
 
-*Navigation: [[00-Index|Tilbage til index]] | [[01-Brøker, Potenser, Rødder og Kvadratsætninger|← Forrige]] | [[03-Introduktion til Funktioner|Næste →]]*
+*Navigation: [[00-index|Tilbage til index]] | [[01-Brøker, Potenser, Rødder og Kvadratsætninger|← Forrige]] | [[03-Introduktion til Funktioner|Næste →]]*

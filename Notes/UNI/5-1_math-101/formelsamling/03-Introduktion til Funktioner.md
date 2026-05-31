@@ -292,4 +292,4 @@ $$I(50) = 50(50) - 0.5(50)^2 = 2500 - 1250 = 1250 \text{ kr}$$
 
 ---
 
-*Navigation: [[00-Index|Tilbage til index]] | [[02-Ligninger|← Forrige]] | [[04-Flere Funktioner|Næste →]]*
+*Navigation: [[00-index|Tilbage til index]] | [[02-Ligninger|← Forrige]] | [[04-Flere Funktioner|Næste →]]*

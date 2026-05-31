@@ -184,4 +184,4 @@ $$x^2 + 8x + 5 = (x+4)^2 - 16 + 5 = (x+4)^2 - 11$$
 
 ---
 
-*Navigation:  [[00-Index|Tilbage til index]] | [[02-Ligninger|Næste:  Ligninger →]]*
+*Navigation:  [[00-index|Tilbage til index]] | [[02-Ligninger|Næste:  Ligninger →]]*

@@ -314,4 +314,4 @@ f''(x) < 0  →  konveks  →  ⌢  (sur)
 
 ---
 
-*Navigation: [[00-Index|Tilbage til index]] | [[04-Flere Funktioner|← Forrige]] | [[06-Differentationsregler|Næste →]]*
+*Navigation: [[00-index|Tilbage til index]] | [[04-Flere Funktioner|← Forrige]] | [[06-Differentationsregler|Næste →]]*

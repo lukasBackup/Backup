@@ -308,4 +308,4 @@ $$= 1000e^{1} - 1000e^{0} = 1000(e - 1) \approx 1718 \text{ enheder}$$
 
 ---
 
-*Navigation: [[00-Index|Tilbage til index]] | [[06-Differentationsregler|← Forrige]] | [[08-Avanceret Integration|Næste →]]*
+*Navigation: [[00-index|Tilbage til index]] | [[06-Differentationsregler|← Forrige]] | [[08-Avanceret Integration|Næste →]]*

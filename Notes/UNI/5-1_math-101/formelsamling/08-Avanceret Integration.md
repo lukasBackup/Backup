@@ -396,4 +396,4 @@ $$= 2[-\sqrt{x}\cos(\sqrt{x}) + \sin(\sqrt{x})] + C$$
 
 ---
 
-*Navigation:  [[00-Index|Tilbage til index]] | [[07-Integration|← Forrige]] | [[09-Vektorregning|Næste →]]*
+*Navigation:  [[00-index|Tilbage til index]] | [[07-Integration|← Forrige]] | [[09-Vektorregning|Næste →]]*

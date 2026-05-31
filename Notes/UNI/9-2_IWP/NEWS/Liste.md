@@ -18,10 +18,18 @@
 - [[17-Network-Troubleshooting]]
 
 # Web
-- [[HTML]]
-- [[CSS]]
-- [[JavaScript]]
-- [[DOM]]
-- [[NodeJS]]
-- [[7-REST-APIs]]
-- [[Web-Security]]
+- [[1-URLs]]
+- [[2-HTML]]
+- [[3-CSS]]
+- [[4-JavaScript]]
+- [[5-DOM]]
+- [[6-Forms]]
+- [[7-REST-APIs]
+- [[8-JSON]]
+- [[9-Cookies]]
+- [[10-Sessions]]
+- [[11-Authentication]]
+- [[12-NodeJS]]
+- [[13-Web-Security]]
+
+# JavaScript

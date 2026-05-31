@@ -303,4 +303,4 @@ $$\text{Eksponentiel} > \text{Polynomial} > \text{Logaritmisk}$$
 
 ---
 
-*Navigation: [[00-Index|Tilbage til index]] | [[03-Introduktion til Funktioner|← Forrige]] | [[05-Introduktion Differentialregning|Næste →]]*
+*Navigation: [[00-index|Tilbage til index]] | [[03-Introduktion til Funktioner|← Forrige]] | [[05-Introduktion Differentialregning|Næste →]]*
