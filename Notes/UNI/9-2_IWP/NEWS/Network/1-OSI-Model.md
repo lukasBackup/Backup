@@ -1,6 +1,6 @@
-## Big picture (exam-friendly)
+## Big picture
 The **OSI model** is a 7-layer conceptual model describing how data moves from one application to another over networks. In exams, it’s often used to:
-- classify protocols (e.g., IP vs TCP vs HTTP),
+- classify protocols  IP vs TCP vs HTTP,
 - explain encapsulation,
 - reason about troubleshooting (“what layer is broken?”).
 

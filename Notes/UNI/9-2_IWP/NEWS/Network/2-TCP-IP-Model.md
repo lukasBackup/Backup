@@ -11,7 +11,7 @@ TCP, UDP (ports, reliability, multiplexing)
 ### Internet
 IP (IPv4/IPv6), ICMP (routing and addressing)
 
-### Link (Network Access)
+### Link + Physical (Network Access)
 Ethernet/Wi‑Fi, ARP, physical media
 
 ## Mapping OSI ↔ TCP/IP (typical)
