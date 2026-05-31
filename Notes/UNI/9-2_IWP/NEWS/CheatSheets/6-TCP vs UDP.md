@@ -1,5 +1,3 @@
-#  (CheatSheet)
-
 ## TCP
 - connection-oriented (3-way handshake)
 - reliable + ordered
@@ -12,4 +10,4 @@
 - low overhead/latency
 - common: DNS, streaming, QUIC/HTTP/3
 
-Links: [[TCP]], [[UDP]]
+Links: [[11-TCP]], [[12-UDP]]
