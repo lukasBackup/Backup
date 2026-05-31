@@ -1,4 +1,8 @@
 
+| Protocol | port |     |
+| -------- | ---- | --- |
+|          |      |     |
+
 - 53 DNS (UDP/TCP)
 - 67/68 DHCP (UDP)
 - 80 HTTP
