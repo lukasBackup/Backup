@@ -21,11 +21,11 @@ Avoid `var` in modern code (function-scoped + hoisting quirks).
 
 ### Functions
 - function declarations, expressions, arrow functions
-- closures (see [[Closures]])
+- closures (see [[6-Closures]])
 
 ### Async basics
 - Promises (see [[Promises]])
-- `async/await` (see [[Async-Await]])
+- `async/await` (see [[8-Async-Await]])
 
 ## If you need more
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript

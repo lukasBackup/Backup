@@ -4,6 +4,16 @@ The **OSI model** is a 7-layer conceptual model describing how data moves from o
 - explain encapsulation,
 - reason about troubleshooting (“what layer is broken?”).
 
+|Layer|Name|Purpose|
+|---|---|---|
+|7|Application|User-facing network applications|
+|6|Presentation|Data formatting and encryption|
+|5|Session|Session management|
+|4|Transport|End-to-end communication|
+|3|Network|Routing and IP|
+|2|Data Link|MAC addressing|
+|1|Physical|Electrical signals and cables|
+
 ## The 7 layers (top → bottom)
 ### 7. Application
 **What:** User-facing network services and application protocols.  
