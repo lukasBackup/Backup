@@ -178,10 +178,18 @@ HERE b), c), d) is correct
 
 
 
-|     |     |
-| --- | --- |
-|     |     |
+| Activity                                                     | Layer       |
+| ------------------------------------------------------------ | ----------- |
+| Performing iterative DNS lookups                             | Application |
+| Determine the route of a datagram                            | Network     |
+| Adding link-layer header to a datagram                       | Data Link   |
+| Forwarding an IP Packet                                      | Network     |
+| Sending data on a stream-oriented socket                     | Application |
+| Send data-frames from a router to its neighbor               | Data Link   |
+| Moving bits on twisted copper wires                          | Physical    |
+| Decrypting a password                                        | Application |
+| Performing flow-control in the transmission control protocol | Transport   |
+| Multiplexing data from different sockets                     | Trasport    |
 
 
 
-Performing iterative DNS lookups
