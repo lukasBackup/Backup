@@ -24,7 +24,7 @@
 - [[4-JavaScript]]
 - [[5-DOM]]
 - [[6-Forms]]
-- [[7-REST-APIs]
+- [[7-REST-APIs]]
 - [[8-JSON]]
 - [[9-Cookies]]
 - [[10-Sessions]]
@@ -33,3 +33,12 @@
 - [[13-Web-Security]]
 
 # JavaScript
+- [[1-Variables]]
+- [[2-Functions]]
+- [[3-Objects]]
+- [[4-Arrays]]
+- [[5-Classes]]
+- [[6-Closures]]
+- [[7-Promises]]
+- [[8-Async-Await]]
+- [[9]]
