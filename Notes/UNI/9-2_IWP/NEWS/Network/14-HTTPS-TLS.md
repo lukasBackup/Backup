@@ -9,7 +9,7 @@ TLS provides:
 - A server presents an X.509 certificate with a public key.
 - Browser verifies it is signed by a trusted **CA** and matches the domain.
 
-## What TLS protects (and what it doesn’t)
+## What TLS protects
 Protects:
 - URL path + query, headers, body content (encrypted)
 Does not fully hide:
