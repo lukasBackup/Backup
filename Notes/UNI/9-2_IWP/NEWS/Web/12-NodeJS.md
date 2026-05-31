@@ -4,7 +4,7 @@ Node.js runs JavaScript outside the browser using the V8 engine. It’s used for
 ## Core concepts
 ### Event-driven + async I/O
 Node handles many concurrent connections efficiently using non-blocking I/O and an event loop.
-See [[Event-Loop]].
+See [[9-Event-Loop]].
 
 ### Modules
 - CommonJS: `require(...)` / `module.exports`
