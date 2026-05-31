@@ -24,11 +24,11 @@ A REST-style API is typically:
 - 500 Server error
 
 ## JSON as the common format
-See [[JSON]].
+See [[8-JSON]].
 
 ## Auth in APIs
 Common: Bearer tokens (JWT or opaque), API keys, sessions/cookies.
-See [[11-Authentication]] and [[Web-Security]].
+See [[11-Authentication]] and [[13-Web-Security]].
 
 ## If you need more
 - https://developer.mozilla.org/en-US/docs/Glossary/REST
