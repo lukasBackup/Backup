@@ -50,6 +50,7 @@
 - [[4-HTML Tags]]
 - [[5-JavaScript]]
 - [[6-TCP vs UDP]]
+- [[7-ASCII-table]]
 
 # Questions
 - [[1-HTTP Questions]]
