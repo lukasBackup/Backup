@@ -23,5 +23,5 @@
 - [[JavaScript]]
 - [[DOM]]
 - [[NodeJS]]
-- [[REST-APIs]]
+- [[7-REST-APIs]]
 - [[Web-Security]]

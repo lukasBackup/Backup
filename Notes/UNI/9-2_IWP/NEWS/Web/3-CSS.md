@@ -1,5 +1,3 @@
-# CSS
-
 ## What CSS is
 **CSS** controls presentation: layout, colors, typography, spacing, responsiveness.
 
