@@ -2,6 +2,12 @@
 A Promise represents a value that may be available now, later, or never:
 - pending → fulfilled (resolved) OR rejected
 
+A Promise can be in one of three states:  
+- **pending** → initial state (not finished yet)  
+- **fulfilled** (resolved) → operation completed successfully  
+- **rejected** → operation failed  
+  
+Once a promise is settled (fulfilled or rejected), it can never change state again.
 ## Basic usage
 ```js
 fetch("/api")
