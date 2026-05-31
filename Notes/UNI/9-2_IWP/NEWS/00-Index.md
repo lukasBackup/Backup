@@ -2,8 +2,9 @@
 
 See all linked notes.
 
-- [[OSI-Model]]
-- [[TCP-IP-Model]]
+- [[1-OSI-Model]]
+- [[2-TCP-IP-Model]]
+- [[3-Ethernet]]
 - [[IPv4]]
 - [[IPv6]]
 - [[Subnetting]]
