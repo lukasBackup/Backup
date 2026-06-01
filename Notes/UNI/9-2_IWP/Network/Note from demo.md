@@ -193,3 +193,12 @@ HERE b), c), d) is correct
 
 
 
+
+
+
+What are Base Q and “nextseqnum” R of A’s window, after A sent the three segments to B?
+200
+2400
+
+
+What are Base S and “nextseqnum” T of B’s window, after B received two segments, before sending the cumulative ACK to A?
