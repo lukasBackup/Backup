@@ -14,7 +14,7 @@ Cookies are small key/value data stored by the browser and sent with requests to
 
 ## Cookie security (quick)
 - Use `HttpOnly + Secure + SameSite` when possible for session cookies.
-- Cookies can be abused in CSRF if not protected (see [[Web-Security]]).
+- Cookies can be abused in CSRF if not protected (see [[13-Web-Security]]).
 
 ## If you need more
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
