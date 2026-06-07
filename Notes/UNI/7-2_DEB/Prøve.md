@@ -124,3 +124,32 @@ The real answers :
 
 # Question 15
 ![[Pasted image 20260607201348.png]]
+
+# Question 16
+![[Pasted image 20260607201406.png]]
+
+# Question 17
+![[Pasted image 20260607201433.png]]
+The real answers : 
+- A
+- B
+- C
+- D
+
+# Question 18
+![[Pasted image 20260607201534.png]]
+The real answers :
+- Design
+- Understanding
+- Evaluation
+
+# Question 19
+![[Pasted image 20260607201617.png]]
+
+# Question 20
+![[Pasted image 20260607201729.png]]The real answers :
+- etinal Disparity,
+- Convergence,
+Accommodation,
+
+Stereopsis
