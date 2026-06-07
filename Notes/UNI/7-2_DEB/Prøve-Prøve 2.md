@@ -251,3 +251,27 @@ In the list below, select all that support perceived affordance. (select one or 
 
 # Question 29
 This logo for the Cincinnati Public Schools uses a clever technique in which the viewer may see hands reaching and uniting in the middle or a star shape in the center of the logo. What is the gestalt law that relates to this? (select one)
+![[Pasted image 20260607222251.png]]
+**X A. Law of Figure/Ground**
+B. Law of Similarity
+C. Law of Diversity
+D. Fitts Law
+
+# Question 30
+What are the disadvantages of using hi-fi prototypes over lo-fi prototypes? (select one or more options)
+
+A. Hi-fi prototypes are less realistic than Lo-fi prototypes
+B. Hi-fi prototypes are made at early stages in development
+C. Hi-fi prototypes lead to a high level of evaluation validity  
+**X D. Hi-fi prototypes support only a narrow exploration of new ideas, while Lo-fi prototypes can explore a wider variety of alternatives**  
+**X E. Hi-fi prototypes are more expensive and time consuming to create**
+
+
+# Question 31
+In the example design below (from Sport24) the aim is for a user to find women's products (Kvinder). Which part(s) of the design applies warning and reassurance signs to support exploration, i.e. which section(s) use(s) warning and reassurance signs in terms of showing that the user is located in women’s products? (select one or more options)
+![[Pasted image 20260607222656.png]]
+**X A.**
+**XB.**
+**C.**
+**D.**
+E.
