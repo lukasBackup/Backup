@@ -72,3 +72,35 @@ You are developing a smartwatch that enables Danish children with diabetes and t
 | - The system must enter into power saving mode after 13 minutes of inactivity                                                                            | Well Formulated     |
 | - The system should allow users to choose what they want to include in their customized menu                                                             | not Well Formulated |
 |                                                                                                                                                          |                     |
+
+
+# Question 6
+![[Pasted image 20260607200428.png]]
+Real answers are : 
+- Recognition rather than recall
+- Chunking
+
+# Question 7
+![[Pasted image 20260607200521.png]]
+
+# Question 8
+![[Pasted image 20260607200555.png]]
+Real answers are : 
+- Sketches
+- Lo-fi prototypes
+- Wireframes
+
+# Question 9
+![[Pasted image 20260607200701.png]]
+Real answers are : 
+- Option A
+- Option D
+
+# Question 10
+![[Pasted image 20260607200750.png]]
+
+# Question 11
+![[Pasted image 20260607200817.png]]
+The real Answers :
+- Cognitive walkthrough
+- Heu
