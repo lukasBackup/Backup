@@ -37,14 +37,38 @@
 
 _Note: The "W" in MoSCoW is omitted in this assignment._
 
-3 points
-
 You are developing a smartwatch that enables Danish children with diabetes and their families to monitor and manage their blood sugar levels to avoid deadly episodes. The watch is intended for Danish children between the ages of 5-10 years and will stay on throughout all the moments of life including bath time, play, school, and sleep. 
 
 1. The watch **MUST** 1 Question 3 use the Danish language in text menus and voice interactions.  
 2. The watch **COULD** 2 Question 3 include additional health-tracking features, such as a heart rate monitor or a step counter.  
 3. The watch **MUST** 3 Question 3 alert parents to dangerous blood sugar levels.
 4. The watch **MUST** 4 Question 3 have a continuous glucose monitoring system that accurately tracks blood sugar levels.
-5. The watch Blank 5 Question 3 indicate the child's current location on a webpage.
-6. The watch Blank 6 Question 3 support wireless battery charging.
-7. The watch Blank 7 Question 3 be durable and have acceptable styling to stand up to the demands of daily use.
+5. The watch **COULD** 5 Question 3 indicate the child's current location on a webpage.
+6. The watch **COULD** 6 Question 3 support wireless battery charging.
+7. The watch **SHOULD** 7 Question 3 be durable and have acceptable styling to stand up to the demands of daily use.
+
+# Question 4
+**Which of the following requirements are functional and which are non-functional? (select "functional" or "non-functional" for each requirement)**
+
+|                                                                                                                             |                |
+| --------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| - The system should allow users to choose any of the 5 widgets to include in their customized toolbar                       | Functional     |
+| - The system must calculate blood glucose levels based on the readings of the photodiode and adjusted for the patient's age | Functional     |
+| - The system must log user activity at all times                                                                            | Functional     |
+| - The system should enable users to complete more than 5 typical search queries within 2 minutes                            | non-Functional |
+| - The system could show additional health data obtained from the pulse sensor                                               | Functional     |
+| - The system should be pleasurable to use for new users                                                                     | non-Functional |
+
+# Question 5
+**Which of the following requirement descriptions are well formulated according to Benyon’s descriptions of important qualities for requirements? (select "Well formulated" or "Not well formulated" for each requirement)**
+  
+|                                                                                                                                                          |                     |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| -The system must log all user login events including the IP address and time in UTC. This should be written to a text file on the local cache directory. | Well Formulated     |
+| - The system should be easy to maintain and upgrade                                                                                                      | not Well Formulated |
+| - The system must be pleasurable to use for most users                                                                                                   | not Well Formulated |
+| - The system should enable users to complete at least 5 search queries within 1 minute                                                                   | Well Formulated     |
+| - The system must calculate the heart rate by measuring the signals from the pulse sensor and provide the median value over the last 5 samples           | Well Formulated     |
+| - The system must enter into power saving mode after 13 minutes of inactivity                                                                            | Well Formulated     |
+| - The system should allow users to choose what they want to include in their customized menu                                                             | not Well Formulated |
+|                                                                                                                                                          |                     |
