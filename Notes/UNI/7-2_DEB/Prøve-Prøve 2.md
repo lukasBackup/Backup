@@ -211,12 +211,43 @@ d. Observation
 **X e. Interview**
 f. Cultural probes
 
-# Question 26
+# Question 25
 Select one or more from the following that are considered expert evaluation techniques. (select one or more options)
-a.Cognitive walkthrough  
 
-b.Comparison  
-c.Heuristic evaluation  
-d.Exploratory  
-e.Validation  
-f.Assessment
+**X a.Cognitive walkthrough**  
+b. Comparison  
+**X c. Heuristic evaluation**  
+d. Exploratory  
+e. Validation  
+f. Assessment
+
+# Question 26
+The simple example below shows two different designs for listing a product on a website. The user can edit or remove the product by clicking the buttons. Select the Gestalt law that best describes why the design for "Product name B" is a better design. (select one option)
+
+![[Pasted image 20260607221821.png]]
+**X a. Law of Similarity**  
+b. Law of Proximity  
+c. Law of Closure
+
+# Question 27
+Petrie and Powers provided "evidence-based heuristics for designing and evaluating highly interactive websites." One of the elements related to content was the heuristic, "Provide sufficient but not excessive content."
+ In that heuristic, they suggest to provide sufficient content...
+(select the one most appropriate ending to this sentence)
+
+**X a. ...so that the user can complete their task but not excessive amounts of content that they are overwhelmed.**
+
+b. ...so that the system can run most efficiently using the least memory, while still satisfying the user requirements.
+
+c. ...so that the help and other documentation can be more useful.
+
+# Question 28
+In the list below, select all that support perceived affordance. (select one or more)
+
+**X a. Drop-down menus**
+**X b. Scroll bar**
+**X c. Widgets**
+**X d. Radio buttons**
+**X e. Slider**
+
+# Question 29
+This logo for the Cincinnati Public Schools uses a clever technique in which the viewer may see hands reaching and uniting in the middle or a star shape in the center of the logo. What is the gestalt law that relates to this? (select one)
