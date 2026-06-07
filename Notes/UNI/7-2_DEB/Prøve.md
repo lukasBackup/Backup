@@ -164,9 +164,38 @@ Real answers :
 - conceptual scenarios
 
 # Question 23
-The correct answers are: Percentage of tasks completed with a minimum timeframe at first attempt, Range (high and low) of completion times, Average time spent on non-task-related activities within the system, User engagement on social media related to the system, Standard deviation (SD) of completion times, Percentage of tasks successfully completed
 ![[Pasted image 20260607202237.png]]
 Real Answers :
 - Range (high and low) of completion times
+- User engagement on social media related to the system
 - Standard deviation (SD) of completion times
-- 
+- Average time spent on non-task-related activities within the system
+- Percentage of tasks completed with a minimum timeframe at first attempt
+-  Percentage of tasks successfully completed
+
+# Question 24
+![[Pasted image 20260607202543.png]]
+The real answers : 
+- None of the options
+
+# Question 25
+![[Pasted image 20260607202712.png]]
+
+# Question 26
+![[Pasted image 20260607202727.png]]
+
+# Question 27
+![[Pasted image 20260607202751.png]]
+The real answer is : 
+- C
+
+# Question 28
+![[Pasted image 20260607202819.png]]
+
+# Question 29
+![[Pasted image 20260607202836.png]]
+- Users should be able to edit the dates of existing appointments in their calendar,
+
+- Heart rate data should be logged locally on the device,
+
+- The system can run on Windows 8 and newer versions
