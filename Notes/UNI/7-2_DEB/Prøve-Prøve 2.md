@@ -134,10 +134,49 @@ Design an interface to support the registration process for visiting the Skagen 
 
 # Question 17
 For the case described below, use MoSCoW to prioritize the requirements, which are listed in random order (from each dropdown menu, select MUST, SHOULD or COULD to finish the sentences):
+**You are developing a smartwatch that enables Danish children with diabetes and their families to monitor and manage their blood sugar levels to avoid deadly episodes. The watch is intended for Danish children between the ages of 5-10 years and will stay on throughout all the moments of life including bath time, play, school, and sleep.**
 - he watch [MUST] use the Danish language in text menus and voice interactions.  
 - The watch [COULD] include additional health-tracking features, such as a heart rate monitor or a step counter.  
 - The watch [MUST] alert parents to dangerous blood sugar levels.
 - The watch [MUST] have a continuous glucose monitoring system that accurately tracks blood sugar levels.
 - The watch [COULD] indicate the child's current location on a webpage.
 - The watch [COULD] support wireless battery charging.
-- The watch [SHOULD] be durable and have acceptable styling to stand up to the demands of daily use.MUST
+- The watch [SHOULD] be durable and have acceptable styling to stand up to the demands of daily use.
+
+# Question 18
+Which of the following requirements are functional and which are non-functional? (select "functional" or "non-functional" for each requirement)
+
+- The system must calculate blood glucose levels based on the readings of the photodiode and adjusted for the patient's age → **functional**, 
+- The system should allow users to choose any of the 5 widgets to include in their customized toolbar → **functional**,  
+- The system should enable users to complete more than 5 typical search queries within 2 minutes → **non-functional**,  
+- The system should be pleasurable to use for new users → **non-functional,** 
+- The system could show additional health data obtained from the pulse sensor → **functional**, 
+- - The system must log user activity at all times → **functional**
+
+
+# Question 19
+Which of the following requirement descriptions are well formulated according to Benyon’s descriptions of important qualities for requirements? (select "Well formulated" or "Not well formulated" for each requirement)
+
+- The system should enable users to complete at least 5 search queries within 1 minute → **Well formulated**
+- The system must enter into power saving mode after 13 minutes of inactivity → **Well formulated**
+- The system must be pleasurable to use for most users → **Not well formulated** 
+- The system should allow users to choose what they want to include in their customized menu → **Not well formulated**
+- The system must log all user login events including the IP address and time in UTC. This should be written to a text file on the local cache directory. → **Well formulated** 
+- The system must calculate the heart rate by measuring the signals from the pulse sensor and provide the median value over the last 5 samples → **Well formulated** 
+- The system should be easy to maintain and upgrade → **Not well formulated**
+
+# Question 20
+Which of the design principle(s) and heuristic(s) below correlate to reducing the load on human working memory? (select one or more options)
+a.Flexibility and efficiency of use
+
+b. User control and freedom
+**X c. Recognition rather than recall**
+d. Visibility of system status
+**X e. Chunking**
+f. High contrast color palette
+
+# Question 21
+When developing requirements, what are the important qualities they should have? (select one or more options)
+a. Written in a clear, unambiguous language
+b. gives only a general direction or inspiration about what users might do 
+c. described in precise detail so that it is possible to test
