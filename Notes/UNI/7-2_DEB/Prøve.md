@@ -103,4 +103,24 @@ Real answers are :
 ![[Pasted image 20260607200817.png]]
 The real Answers :
 - Cognitive walkthrough
-- Heu
+- Heuristic evaluation
+
+# Question 12
+![[Pasted image 20260607201013.png]]
+The real answers : 
+- Law of Similarity
+
+# Question 13
+![[Pasted image 20260607201058.png]]
+
+# Question 14
+![[Pasted image 20260607201246.png]]
+The real answers : 
+- Radio Buttons
+- Slider
+- Widgets
+- Scroll bar
+- Drop-down menus
+
+# Question 15
+![[Pasted image 20260607201348.png]]
