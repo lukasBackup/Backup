@@ -148,8 +148,25 @@ The real answers :
 
 # Question 20
 ![[Pasted image 20260607201729.png]]The real answers :
-- etinal Disparity,
-- Convergence,
-Accommodation,
+-  Convergence
+- Stereopsis
+- Retinal Disparity
+- Accommodation
 
-Stereopsis
+# Question 21
+![[Pasted image 20260607202011.png]]
+
+# Question 22
+![[Pasted image 20260607202042.png]]
+Real answers :
+- concrete scenarios
+- Stories
+- conceptual scenarios
+
+# Question 23
+The correct answers are: Percentage of tasks completed with a minimum timeframe at first attempt, Range (high and low) of completion times, Average time spent on non-task-related activities within the system, User engagement on social media related to the system, Standard deviation (SD) of completion times, Percentage of tasks successfully completed
+![[Pasted image 20260607202237.png]]
+Real Answers :
+- Range (high and low) of completion times
+- Standard deviation (SD) of completion times
+- 
