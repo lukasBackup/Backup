@@ -194,8 +194,31 @@ The real answer is :
 
 # Question 29
 ![[Pasted image 20260607202836.png]]
+The real answers :
 - Users should be able to edit the dates of existing appointments in their calendar,
-
 - Heart rate data should be logged locally on the device,
-
 - The system can run on Windows 8 and newer versions
+
+# Question 30
+![[Pasted image 20260607203141.png]]
+
+
+# Question 31
+![[Pasted image 20260607203200.png]]
+
+# Question 32
+![[Pasted image 20260607203224.png]]
+Real answers :
+- Can you use it with a keyboard
+- Can you see it when zoomed
+- Does it provide the relevant information to screen readers
+- Is it easy to understand?
+- Are the color contrasts high enough
+
+# Question 33
+![[Pasted image 20260607203324.png]]
+
+# Question 34
+![[Pasted image 20260607203343.png]]
+The real answers :
+- 
