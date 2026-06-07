@@ -66,7 +66,7 @@ You are developing a smartwatch that enables Danish children with diabetes and t
 | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
 | -The system must log all user login events including the IP address and time in UTC. This should be written to a text file on the local cache directory. | Well Formulated     |
 | - The system should be easy to maintain and upgrade                                                                                                      | not Well Formulated |
-| - The system must be pleasurable to use for most users                                                                                                   | not Well Formulated |
+| - The system must be pleasurable to use for most users                                                                                                   | Well Formulated     |
 | - The system should enable users to complete at least 5 search queries within 1 minute                                                                   | Well Formulated     |
 | - The system must calculate the heart rate by measuring the signals from the pulse sensor and provide the median value over the last 5 samples           | Well Formulated     |
 | - The system must enter into power saving mode after 13 minutes of inactivity                                                                            | Well Formulated     |
