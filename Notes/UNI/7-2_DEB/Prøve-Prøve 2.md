@@ -46,3 +46,27 @@ C. Hi-fi prototyping
 **X D. Navigation Mapping**
 E. pixel perfect prototyping
 
+# Question 7
+In Chapter 7 (3rd & 4th edition) Benyon talks about the understanding phase. What is the main outcome of this phase? 
+
+a. Sketches
+b. Paper prototypes
+**X c. generating the requirements for the system that is to be designed**
+d. Processing of interview data
+e. Semi-functional prototypes
+
+# Question 8
+Which of the following is the most appropriate purpose for using envisionment techniques in the early stages of development? (choose one)
+**X a. Exploration**
+b. Accuracy
+
+# Question 9
+Which of the following are disadvantages of using lo-fi prototypes over hi-fi prototypes (select all that apply)
+a. Lo-fi prototypes are created in early stages of development  
+b. Lo-fi prototypes provide a higher level of detail  
+**X c. Lo-fi prototypes have a low level of validity when testing**
+**X d. Lo-fi protoypes may not verify if a design nearing its final stages is going in the correct direction**
+e. Lo-fi prototypes are cheaper and quicker to produce
+
+# Question 10
+**In the Benyon book, functional and non-functional requirements are described. In the list of requirements below, mark those that are _functional._ (select one or more options)
