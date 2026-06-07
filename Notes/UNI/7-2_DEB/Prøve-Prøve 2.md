@@ -107,3 +107,37 @@ c. Cultural norms for activities
 **X d. Input**
 e. Activity theory
 **X f. Communication**
+
+# Question 14
+What is the responsibility of the test moderator in user-based usability evaluations where a "think-aloud" protocol is used (select one or more options)?
+
+**X a. Intervening when it is clear that participants cannot solve the tasks**
+b. Encouraging the participants to write down any questions instead of speaking aloud
+**X c. Making sure participants think aloud and describe what they are trying to do while engaged in the tasks**
+d. Controlling participants by instructing them verbally "how to think" to complete the tasks
+
+# Question 15
+In a user-based usability evaluation, we identify and describe the tasks that users are asked to solve using the system. Which of the following characteristic(s) are important for formulating good evaluation tasks? (select four answers)
+
+**X A. Tasks should be designed to be closely related to the end use cases**  
+B. Tasks may take a long time to complete, thus showing the desired for system use  
+C. Tasks should avoid being too descriptive  
+**X D. Tasks should include a description of the goal of completing the task**  
+E. Tasks should not provide context, especially if it is a lab study  
+**X F. Tasks should provide the user with motivation for completing the task**  
+**X G. Tasks should be well defined and understandable**  
+H. Tasks should be ambiguous to allow the user to generate new ideas for system features
+
+# Question 16
+Design an interface to support the registration process for visiting the Skagen Hygge Research Center. The use case is that the visitor should use the page to register a new ticket request for their participation in the center's activities. To create a registration, the participant needs to enter information about their name, email, Student ID, physical address, field of study, and semester number. In order to plan for the accommodation and research seminar spaces, the participants should indicate the Start and End date of their research visit. The participants should also choose one of the 3 food options according to their dietary requirements selecting between vegan, vegetarian, and regular meals. They also have the ability to indicate one or more pre-defined food allergies. They can also type in other allergies they may have, which are not included in the original list. The participant needs to choose their payment method (Mobilepay, cash, or credit card). We can presume that on the next screen, there will be further input requested about the payment method. Lastly, the participant can choose either to "continue" or "cancel" the registration. In the mock-up design below, fill in the box next to each label with a suitable widget type (drag widget images and drop them into each of the boxes next to the labels)
+![[Pasted image 20260607220630.png]]
+
+# Question 17
+For the case described below, use MoSCoW to prioritize the requirements, which are listed in random order (from each dropdown menu, select MUST, SHOULD or COULD to finish the sentences):
+- he watch [MUST] use the Danish language in text menus and voice interactions.  
+- The watch [COULD] include additional health-tracking features, such as a heart rate monitor or a step counter.  
+- The watch [MUST] alert parents to dangerous blood sugar levels.
+- The watch [MUST] have a continuous glucose monitoring system that accurately tracks blood sugar levels.
+- The watch [COULD] indicate the child's current location on a webpage.
+- The watch [COULD] support wireless battery charging.
+- The watch [SHOULD] be durable and have acceptable styling to stand up to the demands of daily use.MUST
