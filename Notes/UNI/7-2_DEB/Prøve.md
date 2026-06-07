@@ -221,4 +221,22 @@ Real answers :
 # Question 34
 ![[Pasted image 20260607203343.png]]
 The real answers :
-- 
+- Cultural aspects
+- Social situations
+- Physical Environment
+
+# Question 35
+![[Pasted image 20260607203452.png]]
+The real answers :
+- Ensure the participants think aloud during the process and describe their thoughts while trying to solve the tasks 
+- Provide help to the participants if they are not able to solve or progress with the tasks
+
+
+# Question 36
+![[Pasted image 20260607203548.png]]
+The real answers :
+- Tasks should include a description of the goal of completing the task
+- Tasks should not be ambigious.
+- Tasks should provide the user with motivation for completing the task
+- Tasks should be measurable, allowing for the collection of quantitative data
+
