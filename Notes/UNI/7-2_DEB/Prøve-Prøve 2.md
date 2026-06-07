@@ -177,6 +177,46 @@ f. High contrast color palette
 
 # Question 21
 When developing requirements, what are the important qualities they should have? (select one or more options)
-a. Written in a clear, unambiguous language
+
+**X a. Written in a clear, unambiguous language**
 b. gives only a general direction or inspiration about what users might do 
-c. described in precise detail so that it is possible to test
+**X c. described in precise detail so that it is possible to test**
+
+# Question 22
+When designing a system, what is/are most suitable for evaluating your understanding of the users and envisioning possible solutions that might help them? (select one or more)
+
+**X a. Sketches**
+**X b. Wireframes**
+**X c. Lo-fi prototypes**
+d. Hi-fi prototypes
+
+# Question 23
+In the example below from the IKEA website, there are some elements circled. Select all of these that represent "Directional signs" or wayfinding within the pages of the site. (select one or more options)
+![[Pasted image 20260607221452.png]]
+**X A.** 
+B.
+C.
+**X D.**
+
+# Question 24
+Imagine a new project that has kicked off involves developing a new application for office workers to manage incoming customer requests and track the work they perform to answer these requests. Considering the various data collection techniques in the Benyon book focused on “Understanding”, select the one data collection technique that is most suitable for a project that has just begun.  :
+1. Similar systems may be out there, but it is unclear if the needs are unique at this office
+2. Time is limited
+3. Budget/resources are limited but you have access to a few workers and managers
+
+a. Usability evaluation
+b. Participatory design
+c. Questionnaires
+d. Observation  
+**X e. Interview**
+f. Cultural probes
+
+# Question 26
+Select one or more from the following that are considered expert evaluation techniques. (select one or more options)
+a.Cognitive walkthrough  
+
+b.Comparison  
+c.Heuristic evaluation  
+d.Exploratory  
+e.Validation  
+f.Assessment
