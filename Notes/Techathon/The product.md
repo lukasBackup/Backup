@@ -72,4 +72,4 @@ We can do this with the server (Cordinator / initiator) calling the clients (Ini
 # Heat map Example
 
 
-![[Pasted image 20251026091848.png]]
+![[Techathon-museum.png]]

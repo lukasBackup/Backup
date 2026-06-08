@@ -45,7 +45,7 @@ void foo () {
 > [!defination] Sikkerhed
 > The ability of a system to satisfy its goals in the presence of an adversary
 
-![[Pasted image 20260209133224.png]]
+![[Sec-intruder.png]]
 
 
 Kryptering, Dekryptering
@@ -112,6 +112,6 @@ What is a system?
 		- Trusels model
 	- ... Threat mode
 ## CIA Modellen (FIT)
-![[Pasted image 20260209125732.png]]
+![[CIA-2.png]]
 
 
