@@ -1,5 +1,5 @@
 
-![[Pasted image 20260206084932.png]]
+![[Server-client-relation.png]]
 
 Headless der er ingen grafisk brugerflade
 Frontend, backend

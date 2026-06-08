@@ -16,7 +16,7 @@ Insertion-sort(A)
 ```
 
 
-![[Pasted image 20260211082918.png]]
+![[InsertionSort.png]]
 
 ## Loop Invariants
 ### Initialisation

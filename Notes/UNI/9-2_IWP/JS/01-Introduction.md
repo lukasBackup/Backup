@@ -3,7 +3,7 @@
 
 ## Javascript is weird
 ASCII Table
-![[Pasted image 20260421121409.png]]
+![[ASCII-1.png]]
 ## Node.js
 
 ## Before starting
@@ -146,7 +146,7 @@ Main/
 ├── utils/          # Reusable helper functions
 └── app.ts          # Express app initialization
 ```
-![[Pasted image 20260421163500.png]]
+![[Threeway-approach.png]]
 ## Example : Restaurant 
 If you think of an restaurant there are a lot of steps between you (Client) and you getting your food.
 ****
