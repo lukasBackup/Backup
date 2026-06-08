@@ -271,7 +271,40 @@ C. Hi-fi prototypes lead to a high level of evaluation validity
 In the example design below (from Sport24) the aim is for a user to find women's products (Kvinder). Which part(s) of the design applies warning and reassurance signs to support exploration, i.e. which section(s) use(s) warning and reassurance signs in terms of showing that the user is located in women’s products? (select one or more options)
 ![[Pasted image 20260607222656.png]]
 **X A.**
-**XB.**
-**C.**
-**D.**
+**X B.**
+**X C.**
+**X D.**
 E.
+
+# Question 32
+In which of the following phases are envisionment techniques used? (select one or more options)
+
+**X A.Design**
+**X B.Evaluation**
+**X C.Understanding**
+D.None of the above
+
+# Question 33
+Envisionment techniques that support exploration are used in order to (select one or more options):
+
+**X A. generate many ideas to explore thespaces of possible experiences**
+**X B. Represent requirements**
+**X C. Align understanding of the domain between stakeholders**
+D. Represent detailed design ideas
+E. Conduct heuristic evaluations for general feedback
+
+
+# Question 34
+Visual perception of depth and form involves primary and secondary depth cues. Which of the following visual perceptual cue(s) are considered Primary depth cues?  
+
+a. Relative size  
+b. Light and shade  
+c. Motion parallax  
+**X d. Convergence**  
+e. Overlap  
+**X f. Accommodation**  
+g. Texture gradient  
+h. Height in horizontal plane  
+**X i. Retinal Disparity**  
+**X j. Stereopsis**  
+k. Linear perspective
