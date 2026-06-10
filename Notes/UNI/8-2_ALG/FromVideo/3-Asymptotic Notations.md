@@ -42,10 +42,15 @@ $$
 This is also the case for everything that is upperbound for $n$
 
 $$
-\underset{
-  \text{fdsa} %% UnderSetted element this is bellow
+\underset{\text{\textbf{Upperbound}} %% UnderSetted element this is bellow}{
+\boxed{
+	\underset{
+	  \text{\textbf{Averagebound}} %% UnderSetted element this is bellow
+	}
+	{
+	  \boxed{n}
+	}
+    < n\log_2(n) < n^2 < n^3 < \dots < 2^n < 3^n < n^n
 }
-{
-  \boxed{n}
 }
 $$
