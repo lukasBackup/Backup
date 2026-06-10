@@ -42,15 +42,25 @@ $$
 This is also the case for everything that is upperbound for $n$
 
 $$
-\underset{\text{\textbf{Upperbound}} %% UnderSetted element this is bellow}{
-\boxed{
-	\underset{
-	  \text{\textbf{Averagebound}} %% UnderSetted element this is bellow
-	}
-	{
-	  \boxed{n}
-	}
-    < n\log_2(n) < n^2 < n^3 < \dots < 2^n < 3^n < n^n
-}
+\textcolor{red}{\underset{\text{\textbf{Lowerbound}}}{
+    \boxed{
+        1 < 
+        \log_2(n) < 
+        \sqrt{n} <
+    }
+}}
+\te\underset{\text{\textbf{Upperbound}}}{
+    \boxed{
+        \underset{\text{\textbf{Averagebound}}}{
+            \boxed{n}
+        }
+        < n\log_2(n)
+        < n^2
+        < n^3
+        < \dots
+        < 2^n
+        < 3^n
+        < n^n
+    }
 }
 $$
