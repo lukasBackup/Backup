@@ -32,9 +32,20 @@ $$
   
   2n+3 \leq 2n^2+3n^2 \ \ \Leftrightarrow \ \ 2n+3 \leq 5\ \ n^2 \qquad n\geq1 \\
   \qquad\qquad\qquad\qquad\qquad\ \ \quad \uparrow \qquad \ \uparrow \ \uparrow \\
-  \ \ f(n) \qquad c \ \ \ g(n) \\
+  \qquad\qquad\qquad\qquad\qquad\ \ \ \ f(n) \qquad c \ \ \ g(n) \\
    \\
 
   \therefore f(n) = O(n) \\
+  \ \ \ f(n) = O(n^2)
 \end{array}
+$$
+This is also the case for everything that is upperbound for $n$
+
+$$
+\underset{
+  \text{fdsa} %% UnderSetted element this is bellow
+}
+{
+  \boxed{n}
+}
 $$
