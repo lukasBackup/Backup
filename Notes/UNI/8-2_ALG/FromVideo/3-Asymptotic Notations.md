@@ -39,28 +39,43 @@ $$
   \ \ \ f(n) = O(n^2)
 \end{array}
 $$
-This is also the case for everything that is upperbound for $n$
+This is also the case for everything that is upperbound for $2n+3$
 
 $$
 \textcolor{red}{\underset{\text{\textbf{Lowerbound}}}{
     \boxed{
         1 < 
+        \underset{}{
         \log_2(n) < 
+        }
         \sqrt{n} <
     }
 }}
-\te\underset{\text{\textbf{Upperbound}}}{
-    \boxed{
-        \underset{\text{\textbf{Averagebound}}}{
-            \boxed{n}
-        }
-        < n\log_2(n)
-        < n^2
-        < n^3
-        < \dots
-        < 2^n
-        < 3^n
-        < n^n
-    }
+\textcolor{lightblue}{
+	\underset{\text{\textbf{Upperbound}}}{
+	    \boxed{
+		        \textcolor{green}{\underset{\text{\textbf{Averagebound}}}{
+		            n
+		        }
+	        }
+	        < n\log_2(n)
+	        < n^2
+	        < n^3
+	        < \dots
+	        < 2^n
+	        < 3^n
+	        < n^n
+	    }
+	}
 }
 $$
+So in this senario:
+$$
+\begin{array}{l}
+  \therefore f(n) = O(n) \\
+  \ \ \ f(n) = O(n\log_2(n)) \\
+  \ \ \ f(n) = O(n^2) \\
+  
+\end{array}
+$$
+
