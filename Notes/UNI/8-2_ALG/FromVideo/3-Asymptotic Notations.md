@@ -7,7 +7,7 @@
 
 # Big-oh
 The Big-oh function states:
-$$f(n)=O(g(n)) \leftrightarrow \exists \text{Possitive constants}$$
+$$f(n)=O(g(n)) \leftrightarrow \exists \text{Positive constants}$$
 These possitive constants could be: $c \ \ \text{and} \ \ n_0$
 Such that: $f(n) \leq c \cdot g(n) \ \forall \ n\geq n_0$
 
@@ -68,7 +68,7 @@ $$
     }
 }}
 $$
-So in this senario all these would be correct!
+So in this scenario all these would be correct!
 $$
 \begin{array}{l}
   \therefore f(n) = O(n) \\
@@ -77,10 +77,11 @@ $$
   \ \ \ f(n) = O(n^n)
 \end{array}
 $$
+----
 # Big Omega
 The Big-Omega function states:
-$$f(n)=\Omega(g(n)) \leftrightarrow \exists \text{Possitive constants}$$
-These possitive constants could be: $c \ \ \text{and} \ \ n_0$
+$$f(n)=\Omega(g(n)) \leftrightarrow \exists \text{Positive constants}$$
+These positive constants could be: $c \ \ \text{and} \ \ n_0$
 Such that: $f(n) \geq c \cdot g(n) \ \forall \ n\geq n_0$
 
 Its nearly the same as the big-oh except the $\leq$ is changed to $\geq$
@@ -90,10 +91,19 @@ $$
 \begin{array}{l}
   f(n)=2n+3 \\ \\
   
-  2n+3 \leq 10 \ n \qquad n\geq1 \\
+  2n+3 \geq 1 \times n \qquad \forall n\geq1 \\
   \quad \uparrow \qquad \ \uparrow \ \uparrow \\
   \ \ f(n) \qquad c \ \ \ g(n) \\
    \\
-  \therefore f(n) = O(n) \\
+  \therefore f(n) = \Omega(n) \\ \\
+   \\
+    2n+3 \geq 1 \times \log_2(n) \qquad \forall n\geq1 \\
+  \quad \uparrow \qquad \ \uparrow \ \ \quad \uparrow \\
+  \ \ f(n) \qquad c \ \ \quad g(n) \\
+   \\
+  \therefore f(n) = \Omega\bigl(\log_2(n)\bigl) \\ \\
 \end{array}
 $$
+
+----
+# T
