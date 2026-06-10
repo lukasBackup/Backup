@@ -42,32 +42,31 @@ $$
 This is also the case for everything that is upperbound for $2n+3$
 
 $$
-\textcolor{red}{\underset{\text{\textbf{Lowerbound}}}{
+\textcolor{red}{
+\underset{\text{\textbf{Lowerbound}}}{
     \boxed{
-        1 < 
-        \underset{}{
-        \log_2(n) < 
+        1 < \log_2(n) < \sqrt{n} < 
+        \textcolor{lightgreen}{
+            \underset{\text{\textbf{Averagebound}}}{\boxed{n}}
         }
-        \sqrt{n} <
     }
 }}
+\qquad
 \textcolor{lightblue}{
-	\underset{\text{\textbf{Upperbound}}}{
-	    \boxed{
-		        \textcolor{green}{\underset{\text{\textbf{Averagebound}}}{
-		            n
-		        }
-	        }
-	        < n\log_2(n)
-	        < n^2
-	        < n^3
-	        < \dots
-	        < 2^n
-	        < 3^n
-	        < n^n
-	    }
-	}
-}
+\underset{\text{\textbf{Upperbound}}}{
+    \boxed{
+        \textcolor{lightgreen}{
+            \underset{\text{\textbf{Averagebound}}}{\boxed{n}}
+        }
+        < n\log_2(n)
+        < n^2
+        < n^3
+        < \dots
+        < 2^n
+        < 3^n
+        < n^n
+    }
+}}
 $$
 So in this senario all these would be correct!
 $$
@@ -84,8 +83,17 @@ $$f(n)=\Omega(g(n)) \leftrightarrow \exists \text{Possitive constants}$$
 These possitive constants could be: $c \ \ \text{and} \ \ n_0$
 Such that: $f(n) \geq c \cdot g(n) \ \forall \ n\geq n_0$
 
-Its nearly the same as the big-oh exept the $\leq$ is changed to $\geq$
+Its nearly the same as the big-oh except the $\leq$ is changed to $\geq$
 
 ## Example
-
-
+$$
+\begin{array}{l}
+  f(n)=2n+3 \\ \\
+  
+  2n+3 \leq 10 \ n \qquad n\geq1 \\
+  \quad \uparrow \qquad \ \uparrow \ \uparrow \\
+  \ \ f(n) \qquad c \ \ \ g(n) \\
+   \\
+  \therefore f(n) = O(n) \\
+\end{array}
+$$
