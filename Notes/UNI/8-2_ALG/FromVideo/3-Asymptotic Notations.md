@@ -69,13 +69,23 @@ $$
 	}
 }
 $$
-So in this senario:
+So in this senario all these would be correct!
 $$
 \begin{array}{l}
   \therefore f(n) = O(n) \\
   \ \ \ f(n) = O(n\log_2(n)) \\
   \ \ \ f(n) = O(n^2) \\
-  
+  \ \ \ f(n) = O(n^n)
 \end{array}
 $$
+# Big Omega
+The Big-Omega function states:
+$$f(n)=\Omega(g(n)) \leftrightarrow \exists \text{Possitive constants}$$
+These possitive constants could be: $c \ \ \text{and} \ \ n_0$
+Such that: $f(n) \geq c \cdot g(n) \ \forall \ n\geq n_0$
+
+Its nearly the same as the big-oh exept the $\leq$ is changed to $\geq$
+
+## Example
+
 
