@@ -441,7 +441,7 @@ $$
 |                            | $\odot$           | \odot           |
 | Empty element in set { }   | $\emptyset$       | \emptyset       |
 | Empty element in set { }   | $\varnothing$     | \varnothing     |
-|                            | $\exists$         | \exists         |
+| Exists                     | $\exists$         | \exists         |
 | Equivalent                 | $\equiv$          | \equiv          |
 |                            |                   |                 |
 ### Unions
