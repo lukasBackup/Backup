@@ -15,8 +15,21 @@ Such that: $f(n) \leq c \cdot g(n) \ \forall \ n\geq n_0$
 $$
 \begin{array}{l}
   f(n)=2n+3 \\
-  2n+3 \leq 10n \ \ \ n\geq1 \\
-  \uparrow \quad\quad\quad \ \uparrow
+  2n+3 \leq 10 \ n \qquad n\geq1 \\
+  \quad \uparrow \qquad \ \uparrow \ \uparrow \\
+  \ \ f(n) \qquad c \ \ \ g(n) \\
+   \\
+  \therefore f(n) = O(n) \\
 \end{array}
-
+$$
+But this is what we call an upperbound. What this mean is that not only is $n$ correct. $n²$ is correct as well lets see why
+$$
+\begin{array}{l}
+  f(n)=2n+3 \\
+  2n+3 \leq 10 \ n \qquad n\geq1 \\
+  \quad \uparrow \qquad \ \uparrow \ \uparrow \\
+  \ \ f(n) \qquad c \ \ \ g(n) \\
+   \\
+  \therefore f(n) = O(n) \\
+\end{array}
 $$
