@@ -59,15 +59,18 @@ $f(n)=2^n \qquad g(n)=2^{2n}$
 Because we have applyed $\log$ we cannot call these $2$ equal
 
 # Example 7
-$$
-g1(n) = \begin{cases}
-    n^3 & n < 100, \\
-    n^2 & n\geq 100
-\end{cases}
-$$
-$$
-g2(n) = \begin{cases}
-    n^2 & n < 100, \\
-    n^3 & n\geq 10
-\end{cases}
-$$
+$g1(n) = \begin{cases} n^3 & n < 100 \\ n^2 & n\geq 100 \end{cases}$           $g2(n) = \begin{cases} n^2 & n < 10.000 \\ n^3 & n\geq 10.000 \end{cases}$
+
+
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.11 - 23.20pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+
+
+
