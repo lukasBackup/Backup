@@ -20,7 +20,7 @@ Apply log on both sides!
 | 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
 
 # Log rules
-$\boxed{ \begin{array}{l} \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\ \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{Aquamarine}{a^{\log_c^b} = b^{\log_c^a}} \\ \textcolor{orange}{a^b=n \ \ \text{then} \ \ b=\log_a^n} \end{array} }$
+$\boxed{ \begin{array}{l} 1. & \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\  & \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{Aquamarine}{a^{\log_c^b} = b^{\log_c^a}} \\ \textcolor{orange}{a^b=n \ \ \text{then} \ \ b=\log_a^n} \end{array} }$
 
 
 
@@ -32,10 +32,14 @@ Applying log See [[#Log rules|log rules]]
 
 | WHY                                                                                                                        | f(n)                                                     |     | g(n)                                                      |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --- | --------------------------------------------------------- |
-|                                                                                                                            | $log\left[n^2\log\left(n\right)\right]$                  |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$  |
+|                                                                                                                            | $\log\left[n^2\log\left(n\right)\right]$                 |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$  |
 |                                                                                                                            | $\log(n^2)+\log\left(\log\left(n\right)\right)$          |     | $\log(n)+\log\left(\log\left(n\right)\right)^{10}$        |
 | Now we can see on the left we have $2\log_2(n)$ while on the right we only have $\log_2(n)$ otherwise its nearly the same! | $\boxed{2\log_2(n)}+\log\left(\log\left(n\right)\right)$ | >   | $\boxed{\log_2(n)}+10\log\left(\log\left(n\right)\right)$ |
 
 ## example 2
+$f(n)=3n^{\sqrt{n}} \qquad g(n)=2^{\sqrt{n}\log_2(n)}$
 
-
+| F(n)            | G(n)                       |                         |
+| --------------- | -------------------------- | ----------------------- |
+| $3n^{\sqrt{n}}$ | $2^{\log_2(n^{\sqrt{n}})}$ | On g we use the 3. rule |
+| $3n^{\sqrt{n}}$ |                            |                         |
