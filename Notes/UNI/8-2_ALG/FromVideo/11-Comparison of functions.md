@@ -21,4 +21,5 @@ Apply log on both sides!
 | 3      | $3^2=9$       |     | $3³=27$       |
 | 4      | $4^2=16$      |     | $4^3=64$      |
 Log rules:
-$\boxed{ \begin{array}{l} \log(ab)=\log(a)+\log(b) \\ \log\frac{a}{b}=\log(a)-\log(b) \\ \end{array}}$
+$\boxed{ \begin{array}{l} \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\ \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{aquarmarine}{a^{\log_c^b} = b^{\log_c^a}} \end{array} }$
+
