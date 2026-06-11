@@ -50,7 +50,12 @@ they are both equal
 # Example 6
 $f(n)=2^n \qquad g(n)=2^{2n}$
 
-| f(n)          | g(n)             |
-| ------------- | ---------------- |
-| $\log_2(2^n)$ | $\log_2(2^{2n})$ |
-| $n\log_2^2$   |                  |
+| f(n)          |     | g(n)             |                                                           |
+| ------------- | --- | ---------------- | --------------------------------------------------------- |
+| $\log_2(2^n)$ |     | $\log_2(2^{2n})$ |                                                           |
+| $n\log_2^2$   |     | $2n\log_2^2$     |                                                           |
+| $n$           | <   | $2n$             | Because we on g have $\log_2^2$ we can make it become $1$ |
+
+Because we have applyed log we cannot call these 2 equal
+
+# Example 7
