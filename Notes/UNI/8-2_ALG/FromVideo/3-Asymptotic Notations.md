@@ -127,4 +127,5 @@ $$
 $$
 If you are able to show theta notation it is better.
 Do not mix this with best case and worst case
+You can use every notation for best case and worst case not only upperbound as best case and lowerbound as worst case. That is wrong!
 
