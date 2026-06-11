@@ -2,7 +2,7 @@
 using method 2 (LOG)
 $f(n)=n^2\log_2(n) \qquad g(n)=n(\log_2(n))^{10}$
 
-Applying log See [[11-comparison of functions# Useful Logarithm Rules|log rules]]
+Applying log See [[11-Comparison of functions# Useful Logarithm Rules|log rules]]
 
 | WHY                                                                                                                        | f(n)                                                     |     | g(n)                                                      |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --- | --------------------------------------------------------- |
@@ -16,8 +16,8 @@ $f(n)=3n^{\sqrt{n}} \qquad g(n)=2^{\sqrt{n}\log_2(n)}$
 
 | F(n)            |     | G(n)                        |                                                                                           |
 | --------------- | --- | --------------------------- | ----------------------------------------------------------------------------------------- |
-| $3n^{\sqrt{n}}$ |     | $2^{\log_2(n^{\sqrt{n}})}$  | On g we use the 3. rule [[11-comparison of functions# Useful Logarithm Rules\|log rules]] |
-| $3n^{\sqrt{n}}$ |     | $(n^{\sqrt{n}})^{\log_2^2}$ | On g we use the 4. rule [[11-comparison of functions# Useful Logarithm Rules\|log rules]] |
+| $3n^{\sqrt{n}}$ |     | $2^{\log_2(n^{\sqrt{n}})}$  | On g we use the 3. rule [[11-Comparison of functions# Useful Logarithm Rules\|log rules]] |
+| $3n^{\sqrt{n}}$ |     | $(n^{\sqrt{n}})^{\log_2^2}$ | On g we use the 4. rule [[11-Comparison of functions# Useful Logarithm Rules\|log rules]] |
 | $3n^{\sqrt{n}}$ | =   | $n^{\sqrt{n}}$              | Because we on g have $\log_2^2$ we can make it become $1$                                 |
 value wise the left is greater, but notation wise they are equal 
 # Example 3
@@ -88,5 +88,6 @@ $2^{2n}=O(2^n) \qquad\qquad 4^n>2^n$
 ## 4. FALSE
 $\sqrt{\log_2(n)}=O(\log_2(\log_2(n)))$ 
 This cannot be an upperbound because the left one is greater than the right one.
-## 5. 
-$$
+## 5. TRUE
+$n^{\log_2(n)}=O(2^n)\qquad\qquad \log_2(n)\times\log_2(n) \Leftrightarrow n$
+If we just apply $\log$ on it we get this and this was the same as $n$

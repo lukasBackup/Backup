@@ -1,4 +1,3 @@
-# Characteristics of an Algorithm
 
 | Charactaristic | Explination                |
 | -------------- | -------------------------- |
