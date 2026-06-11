@@ -20,7 +20,7 @@ Apply log on both sides!
 | 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
 
 # Log rules
-$\boxed{ \begin{array}{l} 1. & \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\  & \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{Aquamarine}{a^{\log_c^b} = b^{\log_c^a}} \\ \textcolor{orange}{a^b=n \ \ \text{then} \ \ b=\log_a^n} \end{array} }$
+$\boxed{ \begin{array}{l} 1. & \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\  2. & \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ 3. & \textcolor{pink}{\log(a^b)=b\log(a)} \\ 4. & \textcolor{Aquamarine}{a^{\log_c^b} = b^{\log_c^a}} \\ 5. & \textcolor{orange}{a^b=n \ \ \text{then} \ \ b=\log_a^n} \end{array} }$
 
 
 
@@ -39,7 +39,9 @@ Applying log See [[#Log rules|log rules]]
 ## example 2
 $f(n)=3n^{\sqrt{n}} \qquad g(n)=2^{\sqrt{n}\log_2(n)}$
 
-| F(n)            | G(n)                       |                         |
-| --------------- | -------------------------- | ----------------------- |
-| $3n^{\sqrt{n}}$ | $2^{\log_2(n^{\sqrt{n}})}$ | On g we use the 3. rule |
-| $3n^{\sqrt{n}}$ |                            |                         |
+| F(n)            |     | G(n)                        |                                                           |
+| --------------- | --- | --------------------------- | --------------------------------------------------------- |
+| $3n^{\sqrt{n}}$ |     | $2^{\log_2(n^{\sqrt{n}})}$  | On g we use the 3. rule [[#Log rules\|log rules]]         |
+| $3n^{\sqrt{n}}$ |     | $(n^{\sqrt{n}})^{\log_2^2}$ | On g we use the 4. rule [[#Log rules\|log rules]]         |
+| $3n^{\sqrt{n}}$ | =   | $n^{\sqrt{n}}$              | Because we on g have $\log_2^2$ we can make it become $1$ |
+value wise the left is greater, but notation wise they are equal 
