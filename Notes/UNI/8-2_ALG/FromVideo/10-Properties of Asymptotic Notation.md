@@ -44,4 +44,22 @@ This is true for Big-O and Big-Omega notation
 
 ## Example
 $f(n)=n\quad g(n)=n^2$
-then 
+then:
+$n$ is $O(n^2)$ and
+$n^2$ is $\Omega(n)$
+
+
+# function is the same uppebound as lowerbound
+if       $f(n)=O(g(n))$
+and   $f(n)=\Omega(g(n))$
+
+$g(n)\leq f(n) \leq g(n)$
+
+$\therefore f(n)=\Theta(g(n))$
+What this mean is that the functions are equal!
+
+
+
+# Example problem
+if $f(n)=O(g(n))$
+and $d(n)$
