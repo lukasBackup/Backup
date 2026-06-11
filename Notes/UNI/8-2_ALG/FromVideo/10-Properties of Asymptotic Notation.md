@@ -19,4 +19,13 @@ Upperbound is any function greater then or equal to!
 >[!definetion] 
 >if $f(n)$ is $O(g(n))$ and $g(n)$ is $O(h(n))$ then $f(n)=O(h(n))$
 ## Example
-$f(n)$
+$f(n)=n \quad g(n)=n^2 \quad h(n)=n^3$
+$n$ is $O(n^2)$ and $n^2$ is $O(n^3)$
+then $n$ is $O(n^3)$
+
+So it says when $h(n)$ is a upperbound for $g(n)$ and $g(n)$ is a upperbound for $f(n)$ then $h(n)$ must be a upperbound for $f(n)$
+
+# Symmetric
+>[!definetion] 
+>if $f(n)$ is $\Theta(g(n))$ then $g(n)$ is $\Theta(f(n))$
+>This is true only for $$
