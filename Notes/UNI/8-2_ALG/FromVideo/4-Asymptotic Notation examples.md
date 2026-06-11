@@ -21,8 +21,19 @@ Lets look at another example
 $$
 \begin{array}{l} 
     f(n) = n^2\log_2 (n) + n \\ \\
-    1\times \boxed{n^2\log_2(n)} \leq n^2\log_2(n)+n\leq 10\times \boxed{n^2\log_2(n)}
+    1\times \boxed{n^2\log_2(n)} \leq n^2\log_2(n)+n\leq 10\times \boxed{n^2\log_2(n)} \\ \\
     
+    \therefore O(n^2\log_2(n)) \\
+    \quad \Omega(n^2\log_2(n)) \\
+    \quad \Theta(n^2\log_2(n))
 \end{array}
 $$
+Lets look at a factorial function
+$$
+\begin{array}{l}
+    f(n)=n!=n\times(n-1)\times(n-2)\times\cdots\times3\times2\times1 \\
+    1\times1\times1\times1\times\\leq1\times2\times3\times\cdots\times n\leq n\times n\times n \times\cdots\times n 
+\end{array}
+$$
+
 
