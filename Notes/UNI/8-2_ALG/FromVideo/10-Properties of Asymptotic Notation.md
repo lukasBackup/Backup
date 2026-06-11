@@ -60,7 +60,8 @@ What this mean is that the functions are equal!
 
 
 
-# Example problem
+# Example problems
+## Addition
 if        $f(n)=O(g(n))$
 and    $d(n)=O(e(n))$
 then   $f(n)+d(n)=??$
@@ -69,3 +70,12 @@ $\boxed{ \begin{array}{l} f(n)=n=O(n) \\ d(n)=n^2=O(n^2) \\ f(n)+d(n)=n+n^2=O(n^
 
 
 then $f(n)+d(n)=O\Bigl(max\bigl(g(n),e(n)\bigr)\Bigr)$
+
+## Multiplication
+if        $f(n)=O(g(n))$
+and    $d(n)=O(e(n))$
+then   $f(n)\cdot d(n)=??$
+      $\uparrow$          $\uparrow$
+       $n$         $n^2$
+       
+$\boxed{ \begin{array}{l} f(n)=n=O(n) \\ d(n)=n^2=O(n^2) \\ f(n)+d(n)=n+n^2=O(n^2)\end{array}}$
