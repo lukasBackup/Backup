@@ -74,8 +74,7 @@ then $f(n)+d(n)=O\Bigl(max\bigl(g(n),e(n)\bigr)\Bigr)$
 ## Multiplication
 if        $f(n)=O(g(n))$
 and    $d(n)=O(e(n))$
-then   $f(n)\cdot d(n)=??$
-      $\uparrow$          $\uparrow$
+then   $f(n)\cdot d(n)=O(g(n)\cdot e(n))$
+       $\uparrow$          $\uparrow$
        $n$         $n^2$
        
-$\boxed{ \begin{array}{l} f(n)=n=O(n) \\ d(n)=n^2=O(n^2) \\ f(n)+d(n)=n+n^2=O(n^2)\end{array}}$
