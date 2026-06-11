@@ -56,6 +56,18 @@ $f(n)=2^n \qquad g(n)=2^{2n}$
 | $n\log_2^2$   |     | $2n\log_2^2$     |                                                           |
 | $n$           | <   | $2n$             | Because we on g have $\log_2^2$ we can make it become $1$ |
 
-Because we have applyed log we cannot call these 2 equal
+Because we have applyed $\log$ we cannot call these $2$ equal
 
 # Example 7
+$$
+g1(n) = \begin{cases}
+    n^3 & n < 100, \\
+    n^2 & n\geq 100
+\end{cases}
+$$
+$$
+g2(n) = \begin{cases}
+    n^2 & n < 100, \\
+    n^3 & n\geq 10
+\end{cases}
+$$
