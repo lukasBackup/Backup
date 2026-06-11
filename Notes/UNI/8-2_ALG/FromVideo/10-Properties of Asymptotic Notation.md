@@ -61,5 +61,11 @@ What this mean is that the functions are equal!
 
 
 # Example problem
-if $f(n)=O(g(n))$
-and $d(n)$
+if        $f(n)=O(g(n))$
+and    $d(n)=O(e(n))$
+then   $f(n)+d(n)=??$
+
+$\boxed{ \begin{array}{l} f(n)=n=O(n) \\ d(n)=n^2=O(n^2) \\ f(n)+d(n)=n+n^2=O(n^2)\end{array}}$
+
+
+then $f(n)+d(n)=O(n^2)$
