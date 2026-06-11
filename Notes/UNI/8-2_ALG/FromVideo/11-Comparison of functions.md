@@ -30,10 +30,10 @@ $f(n)=n^2\log_2(n) \qquad g(n)=n(\log_2(n))^{10}$
 
 Applying log See [[#Log rules|log rules]]
 
-| number | f(n)                                    |     | g(n)                                                     |
-| ------ | --------------------------------------- | --- | -------------------------------------------------------- |
-| n      | $log\left[n^2\log\left(n\right)\right]$ |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$ |
-| 2      |                                         |     |                                                          |
-|        |                                         |     |                                                          |
+| f(n)                                            |     | g(n)                                                     |
+| ----------------------------------------------- | --- | -------------------------------------------------------- |
+| $log\left[n^2\log\left(n\right)\right]$         |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$ |
+| $\log(n^2)+\log\left(\log\left(n\right)\right)$ |     | $\log(n)+\log\left(\log\left(n\right)\right)^{10}$       |
+|                                                 |     |                                                          |
 
 
