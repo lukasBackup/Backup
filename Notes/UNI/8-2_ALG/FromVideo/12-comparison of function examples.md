@@ -21,4 +21,10 @@ $f(n)=3n^{\sqrt{n}} \qquad g(n)=2^{\sqrt{n}\log_2(n)}$
 | $3n^{\sqrt{n}}$ | =   | $n^{\sqrt{n}}$              | Because we on g have $\log_2^2$ we can make it become $1$                                 |
 value wise the left is greater, but notation wise they are equal 
 # Example 3
+$f(n)=n^{\log_2(n)} \qquad g(n)=2^{\sqrt{n}}$
 
+Applying log
+
+| F(n)                     | g(n) |
+| ------------------------ | ---- |
+| $\log_2 (n^{\log_2(n)})$ |      |
