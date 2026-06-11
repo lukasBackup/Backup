@@ -25,6 +25,10 @@ $f(n)=n^{\log_2(n)} \qquad g(n)=2^{\sqrt{n}}$
 
 Applying log
 
-| F(n)                     | g(n) |
-| ------------------------ | ---- |
-| $\log_2 (n^{\log_2(n)})$ |      |
+| F(n)                       | g(n)                                                    |                                                                   |
+| -------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------- |
+| $\log_2(n^{\log_2(n)})$    | $\log_2(2^{\sqrt{n}})$                                  |                                                                   |
+| $\log_2(n)\times\log_2(n)$ | $\sqrt(n)\times\log_2^2$                                |                                                                   |
+| $\log_2(n)$                | $\sqrt{n}$                                              | Because we on g have $\log_2^2$ we can make it become $1$         |
+| $2\log_2(\log_2(n))$       | $\sqrt{n}=n^{\frac12} \Leftrightarrow \frac12\log_2(n)$ | If we are still not sure which is largest we can add $\log$ again |
+|                            |                                                         |                                                                   |
