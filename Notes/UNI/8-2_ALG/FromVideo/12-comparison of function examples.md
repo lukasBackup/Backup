@@ -39,3 +39,18 @@ $f(n)=2^{\log_2(n)} \qquad g(n)=n^{\sqrt{n}}$
 | ------------------------- | --- | ------------------- |
 | $\log_2(n)\times\log_2^2$ |     | $\sqrt{n}\log_2(n)$ |
 | $\log_2(n)$               | <   | $\sqrt{n}\log_2(n)$ |
+
+
+# Example 5
+$f(n)=2n \qquad g(n)=3n$
+
+they are both equal
+
+
+# Example 6
+$f(n)=2^n \qquad g(n)=2^{2n}$
+
+| f(n)          | g(n)             |
+| ------------- | ---------------- |
+| $\log_2(2^n)$ | $\log_2(2^{2n})$ |
+| $n\log_2^2$   |                  |
