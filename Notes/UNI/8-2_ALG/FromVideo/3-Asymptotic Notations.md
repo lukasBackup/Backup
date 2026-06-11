@@ -118,10 +118,13 @@ $$
 \begin{array}{l}
   f(n)=2n+3 \\ \\
   
-  2n+3 \leq 10 \ n \qquad n\geq1 \\
-  \quad \uparrow \qquad \ \uparrow \ \uparrow \\
-  \ \ f(n) \qquad c \ \ \ g(n) \\
+  1\times n \leq 2n+3 \leq 5 \times n \qquad \\
+  \ \uparrow \ \uparrow \qquad \ \uparrow \qquad \uparrow  \ \ \ \uparrow\\
+   c_2 \ \ \ g(n) \quad f(n) \quad  c_2 \ \  \ g(n) \\
    \\
-  \therefore f(n) = O(n) \\
+  \therefore f(n) = \Theta(n) \\
 \end{array}
 $$
+If you are able to show theta notation it is better.
+Do not mix this with best case and worst case
+
