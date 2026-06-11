@@ -10,7 +10,7 @@ There are several ways to compare them.
 
 ---
 
-# Method 1 — Sample Values
+# Method 1  Sample Values
 
 Evaluate both functions for a few values of $n$:
 
