@@ -28,4 +28,20 @@ So it says when $h(n)$ is a upperbound for $g(n)$ and $g(n)$ is a upperbound for
 # Symmetric
 >[!definetion] 
 >if $f(n)$ is $\Theta(g(n))$ then $g(n)$ is $\Theta(f(n))$
->This is true only for $$
+>This is true only for Theta notation
+
+## Example
+$f(n)=n^2\quad g(n)= n^2$
+Then: 
+$f(n)=\Theta(n^2)$
+$g(n)=\Theta(n^2)$
+
+# Transpose symmetric
+This is true for Big-O and Big-Omega notation
+
+>[!definetion] 
+>if $f(n)=O(g(n))$ then $g(n)$ is $\Omega(f(n))$
+
+## Example
+$f(n)=n\quad g(n)=n^2$
+then 
