@@ -13,3 +13,12 @@ We can do this by sampling some values
 # Method 2
 Apply log on both sides!
 
+
+| number | func 1        |     | func 2        |
+| ------ | ------------- | --- | ------------- |
+| n      | $\log_2(n^2)$ |     | $\log_2(n^3)$ |
+| 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
+| 3      | $3^2=9$       |     | $3³=27$       |
+| 4      | $4^2=16$      |     | $4^3=64$      |
+Log rules:
+$\boxed{ \begin{array}{l} \log(ab)=\log(a)+\log(b) \\ \log\frac{a}{b}=\log(a)-\log(b) \\ \end{array}}$
