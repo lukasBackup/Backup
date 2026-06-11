@@ -68,4 +68,4 @@ then   $f(n)+d(n)=??$
 $\boxed{ \begin{array}{l} f(n)=n=O(n) \\ d(n)=n^2=O(n^2) \\ f(n)+d(n)=n+n^2=O(n^2)\end{array}}$
 
 
-then $f(n)+d(n)=O(n^2)$
+then $f(n)+d(n)=O\Bigl(max\bigl(g(n),e(n)\bigr)\Bigr)$
