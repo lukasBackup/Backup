@@ -67,10 +67,19 @@ $g1(n) = \begin{cases} n^3 & n < 100 \\ n^2 & n\geq 100 \end{cases}$           $
 {
 	"versionAtEmbed": "0.3.4",
 	"filepath": "Ink/Drawing/2026.6.11 - 23.20pm.drawing",
-	"width": 500,
-	"aspectRatio": 1
+	"width": 1040,
+	"aspectRatio": 3.2342454159397724
 }
 ```
 
 
 
+$g2>g1$ because from 10.000 to infinity g2 is always greater because this is infinite
+
+
+
+# True and False Example
+## 1.
+$(n+k)^m= \Theta(n^m) \qquad\qquad (n+3)^2=\Theta(n^2)$   THIS IS TRUE!
+##
+$$
