@@ -30,10 +30,12 @@ $f(n)=n^2\log_2(n) \qquad g(n)=n(\log_2(n))^{10}$
 
 Applying log See [[#Log rules|log rules]]
 
-| f(n)                                            |     | g(n)                                                     |
-| ----------------------------------------------- | --- | -------------------------------------------------------- |
-| $log\left[n^2\log\left(n\right)\right]$         |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$ |
-| $\log(n^2)+\log\left(\log\left(n\right)\right)$ |     | $\log(n)+\log\left(\log\left(n\right)\right)^{10}$       |
-|                                                 |     |                                                          |
+| WHY                                                                                                                        | f(n)                                                     |     | g(n)                                                      |
+| -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --- | --------------------------------------------------------- |
+|                                                                                                                            | $log\left[n^2\log\left(n\right)\right]$                  |     | $\log\left[n\left(\log\left(n\right)\right)^{10}\right]$  |
+|                                                                                                                            | $\log(n^2)+\log\left(\log\left(n\right)\right)$          |     | $\log(n)+\log\left(\log\left(n\right)\right)^{10}$        |
+| Now we can see on the left we have $2\log_2(n)$ while on the right we only have $\log_2(n)$ otherwise its nearly the same! | $\boxed{2\log_2(n)}+\log\left(\log\left(n\right)\right)$ | >   | $\boxed{\log_2(n)}+10\log\left(\log\left(n\right)\right)$ |
+
+## example 2
 
 
