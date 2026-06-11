@@ -8,7 +8,7 @@
 # Big-oh
 The Big-oh function states:
 $$f(n)=O(g(n)) \leftrightarrow \exists \text{Positive constants}$$
-These possitive constants could be: $c \ \ \text{and} \ \ n_0$
+These are positive constants: $c \ \ \text{and} \ \ n_0$
 Such that: $f(n) \leq c \cdot g(n) \ \forall \ n\geq n_0$
 
 ## Example
@@ -81,7 +81,7 @@ $$
 # Big Omega
 The Big-Omega function states:
 $$f(n)=\Omega(g(n)) \leftrightarrow \exists \text{Positive constants}$$
-These positive constants could be: $c \ \ \text{and} \ \ n_0$
+These are positive constants: $c \ \ \text{and} \ \ n_0$
 Such that: $f(n) \geq c \cdot g(n) \ \forall \ n\geq n_0$
 
 Its nearly the same as the big-oh except the $\leq$ is changed to $\geq$
@@ -108,3 +108,20 @@ $$
 ----
 # Big Theta
 
+The Big-oh function states:
+$$f(n)=\Theta(g(n)) \leftrightarrow \exists \text{Positive constants}$$
+These are positive constants: $c_1 ,\ \  c_2 \ \ \text{and} \ \ n_0$
+Such that: $c_1 \cdot g(n) \leq f(n) \leq c_2\cdot g(n)$
+
+## Example
+$$
+\begin{array}{l}
+  f(n)=2n+3 \\ \\
+  
+  2n+3 \leq 10 \ n \qquad n\geq1 \\
+  \quad \uparrow \qquad \ \uparrow \ \uparrow \\
+  \ \ f(n) \qquad c \ \ \ g(n) \\
+   \\
+  \therefore f(n) = O(n) \\
+\end{array}
+$$
