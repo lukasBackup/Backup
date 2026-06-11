@@ -28,11 +28,11 @@ $\boxed{ \begin{array}{l} \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\ \te
 ## using method 2 (LOG)
 $f(n)=n^2\log_2(n) \qquad g(n)=n(\log_2(n))^{10}$
 
-Applying log
+Applying log See [[#Log rules|log rules]]
 
-| number | func 1        |     | func 2        |
-| ------ | ------------- | --- | ------------- |
-| n      | $\log_2(n^2)$ |     | $\log_2(n^3)$ |
-| 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
+| number | f(n)                                    |     | g(n)        |
+| ------ | --------------------------------------- | --- | ----------- |
+| n      | $log\left[n^2\log\left(n\right)\right]$ |     | \log[n\log] |
+| 2      |                                         |     |             |
 
 
