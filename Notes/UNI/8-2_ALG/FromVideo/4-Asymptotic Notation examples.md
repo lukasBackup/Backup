@@ -32,8 +32,23 @@ Lets look at a factorial function
 $$
 \begin{array}{l}
     f(n)=n!=n\times(n-1)\times(n-2)\times\cdots\times3\times2\times1 \\
-    1\times1\times1\times1\times\\leq1\times2\times3\times\cdots\times n\leq n\times n\times n \times\cdots\times n 
+    1\times1\times1\times1\times\cdots\times1\leq1\times2\times3\times\cdots\times n\leq n\times n\times n \times\cdots\times n  \\
+    1\leq n!\leq n^n \\
+    \therefore \Omega(1) \\
+    \quad O(n^n)
 \end{array}
 $$
+This happes because we cannot find a place for $n$
+
+Lets try with log factorial
+
+$$
+\begin{array}{l}
+    f(n)=\log_2(n!) \\ \\
+    \log_2(1\times1\times1\times1\times\cdots\times1)\leq\log_2(1\times2\times3\times\cdots\times n)\leq\log_2()
+    
+\end{array}
+$$
+
 
 
