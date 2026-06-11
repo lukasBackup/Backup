@@ -79,7 +79,14 @@ $g2>g1$ because from 10.000 to infinity g2 is always greater because this is inf
 
 
 # True and False Example
-## 1.
-$(n+k)^m= \Theta(n^m) \qquad\qquad (n+3)^2=\Theta(n^2)$   THIS IS TRUE!
-##
+## 1. TRUE
+$(n+k)^m= \Theta(n^m) \qquad\qquad (n+3)^2=\Theta(n^2)$
+## 2. True
+$2^{n+1}=O(2^n) \qquad\qquad 2\times2^n$ Coeffecient can be ignored so it is true
+## 3. FALSE
+$2^{2n}=O(2^n) \qquad\qquad 4^n>2^n$
+## 4. FALSE
+$\sqrt{\log_2(n)}=O(\log_2(\log_2(n)))$ 
+This cannot be an upperbound because the left one is greater than the right one.
+## 5. 
 $$
