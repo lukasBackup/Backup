@@ -35,7 +35,7 @@ Applying log
 # Example 4
 $f(n)=2^{\log_2(n)} \qquad g(n)=n^{\sqrt{n}}$
 
-
-|     |     |
-| --- | --- |
-|     |     |
+| F(n)                      |     | g(n)                |
+| ------------------------- | --- | ------------------- |
+| $\log_2(n)\times\log_2^2$ |     | $\sqrt{n}\log_2(n)$ |
+| $\log_2(n)$               | <   | $\sqrt{n}\log_2(n)$ |
