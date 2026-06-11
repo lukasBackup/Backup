@@ -18,8 +18,21 @@ Apply log on both sides!
 | ------ | ------------- | --- | ------------- |
 | n      | $\log_2(n^2)$ |     | $\log_2(n^3)$ |
 | 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
-| 3      | $3^2=9$       |     | $3³=27$       |
-| 4      | $4^2=16$      |     | $4^3=64$      |
-Log rules:
-$\boxed{ \begin{array}{l} \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\ \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{aquarmarine}{a^{\log_c^b} = b^{\log_c^a}} \end{array} }$
+
+# Log rules
+$\boxed{ \begin{array}{l} \textcolor{lightblue}{\log(ab)=\log(a)+\log(b)} \\ \textcolor{lightgreen}{\log\frac{a}{b}=\log(a)-\log(b)} \\ \textcolor{pink}{\log(a^b)=b\log(a)} \\ \textcolor{Aquamarine}{a^{\log_c^b} = b^{\log_c^a}} \\ \textcolor{orange}{a^b=n \ \ \text{then} \ \ b=\log_a^n} \end{array} }$
+
+
+
+# Example
+## using method 2 (LOG)
+$f(n)=n^2\log_2(n) \qquad g(n)=n(\log_2(n))^{10}$
+
+Applying log
+
+| number | func 1        |     | func 2        |
+| ------ | ------------- | --- | ------------- |
+| n      | $\log_2(n^2)$ |     | $\log_2(n^3)$ |
+| 2      | $2\log_2(n)$  | <   | $32\log_2(n)$ |
+
 
