@@ -9,9 +9,11 @@
 [[7-Types of Time functions]]
 [[8-Asymptotic Notations]]
 [[9-Asymptotic Notation examples]]
-[[10-]]
+[[10-Properties of Asymptotic Notation]]
+[[11-Comparison of functions]]
+[[12-comparison of function examples]]
 # Chapter 2 Strategies
-
+[[1-Best, Worst and average case analysis]]
 
 
 # Chapter 3
