@@ -181,6 +181,32 @@ now lets do it on the 6. edge. That would mean find $(2,5)$ and union on new set
 ```
 You can now see that 1 become the parent of 5. It does that because the set $s_5$ has more elements.
 
-When looking at the 7. edge ()
+When looking at the 7. edge (the cycle) we can see the 2 elements $(1,3)$ has the same parent therefore its a cycle so we do not go further.
 # Array Representation
+We will now do the same as before just by using an array instead
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 15.12pm.drawing",
+	"width": 738,
+	"aspectRatio": 4.369305064160682
+}
+```
+we will do this on the same illustation as before:
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 14.32pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+we will just use an array instead 
+
+| Parent | -1  | -1  | -1  | -1  | -1  | -1  | -1  | -1  |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(1,2)$ to find its constant time.
+in this senario - shows its an parent the number tells how many nodes there are.
+meaning if we do 
 # Weighted Union and collapsing find
