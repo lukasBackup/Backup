@@ -271,7 +271,221 @@ This is just 2 constant steps all time
 1. Find
 2. Union
 It can take a long time.
-# Collapsing find
-We can directly find the parent and give the same parent to the ejasont node. 
-This is faster! 
-at first we 
+# Collapsing Find (Path Compression)
+
+The problem with the previous approach is that the trees can become deep.
+
+Consider the following set:
+
+```text
+1
+↑
+2
+↑
+3
+↑
+4
+↑
+5
+↑
+6
+```
+
+The array representation would be:
+
+| Parent | -6 | 1 | 2 | 3 | 4 | 5 |
+| ------- | --- | --- | --- | --- | --- | --- |
+| Node | 1 | 2 | 3 | 4 | 5 | 6 |
+
+If we want to find the parent of node $6$, we must follow:
+
+```text
+6 → 5 → 4 → 3 → 2 → 1
+```
+
+This takes several steps.
+
+## Path Compression
+
+When performing a `find(6)` operation, we already know that the root is `1`.
+
+Instead of leaving the structure unchanged, we make every node on the path point directly to the root.
+
+Before compression:
+
+```text
+1
+↑
+2
+↑
+3
+↑
+4
+↑
+5
+↑
+6
+```
+
+After compression:
+
+```text
+      1
+   ↗ ↑ ↖ ↖ ↖
+  2  3  4  5  6
+```
+
+Now every node points directly to the root.
+
+The array becomes:
+
+| Parent | -6 | 1 | 1 | 1 | 1 | 1 |
+| ------- | --- | --- | --- | --- | --- | --- |
+| Node | 1 | 2 | 3 | 4 | 5 | 6 |
+
+## Example
+
+Suppose we perform:
+
+```cpp
+find(6);
+```
+
+We traverse:
+
+```text
+6 → 5 → 4 → 3 → 2 → 1
+```
+
+and discover that `1` is the root.
+
+We then update all visited nodes:
+
+```cpp
+parent[6] = 1;
+parent[5] = 1;
+parent[4] = 1;
+parent[3] = 1;
+parent[2] = 1;
+```
+
+The next time we perform:
+
+```cpp
+find(6);
+```
+
+we immediately get:
+
+```text
+6 → 1
+```
+
+which takes only one step.
+
+# Weighted Union + Path Compression
+
+The two optimizations are usually used together.
+
+## 1. Weighted Union (Union by Size)
+
+Always attach the smaller tree under the larger tree.
+
+```text
+Small tree → Large tree
+```
+
+This prevents tall trees from being created.
+
+## 2. Path Compression
+
+Whenever we perform a find operation, we make every visited node point directly to the root.
+
+```cpp
+find(x);
+```
+
+compresses the path.
+
+# Time Complexity
+
+Without any optimizations:
+
+| Operation | Complexity |
+| ---------- | ---------- |
+| Find | $O(n)$ |
+| Union | $O(n)$ |
+
+With **Weighted Union**:
+
+| Operation | Complexity |
+| ---------- | ---------- |
+| Find | $O(\log n)$ |
+| Union | $O(\log n)$ |
+
+With **Weighted Union + Path Compression**:
+
+| Operation | Complexity |
+| ---------- | ---------- |
+| Find | $O(\alpha(n))$ |
+| Union | $O(\alpha(n))$ |
+
+where $\alpha(n)$ is the **inverse Ackermann function**.
+
+The inverse Ackermann function grows so slowly that for any realistic value of $n$:
+
+$$
+\alpha(n) \leq 5
+$$
+
+Therefore, Union-Find with path compression is considered **almost constant time** in practice.
+
+# Summary
+
+A **Disjoint Set (Union-Find)** data structure supports two operations:
+
+## 1. Find
+
+- Determine which set an element belongs to.
+- Implemented by following parent pointers until the root is found.
+
+## 2. Union
+
+- Merge two different sets together.
+- Usually performed using weighted union to keep trees shallow.
+
+To make the structure efficient, we use:
+
+- **Union by Size (Weighted Union)** → keeps trees small.
+- **Path Compression (Collapsing Find)** → flattens trees during find operations.
+
+Together they allow cycle detection in graphs and provide nearly constant-time set operations.
+
+## Cycle Detection Algorithm
+
+Given an edge $(u,v)$:
+
+1. Find the root of $u$.
+2. Find the root of $v$.
+3. If the roots are the same:
+   - A cycle exists.
+   - Do **not** perform the union.
+4. Otherwise:
+   - Perform a union operation.
+   - Merge the two sets.
+
+```cpp
+for (Edge e : edges)
+{
+    if (find(e.u) == find(e.v))
+    {
+        // Cycle detected
+    }
+    else
+    {
+        union(e.u, e.v);
+    }
+}
+```
+
+This is one of the most common applications of the Disjoint Set data structure and is heavily used in graph algorithms such as Kruskal's Minimum Spanning Tree algorithm.
