@@ -45,9 +45,21 @@ We have this example, in this example we have numbered the lines!
 ```
 We have included all the edges of this graph
 $$
+u=\{1,2,3,4,5,6,7,8\}
+$$
+What we will do is go through all the edges
+we start from 1 and goes to 2 $(1,2)$
+we find $(1,2)$ and preform union on it.
+$s_1=\{1,2\}$
+Then its removed and put into set 1 ($s_1$)
+now we find $(3,4)$
+$s_2=\{3,4\}$
+Then remove and put into set 2 ($s_2$)
+you get the point. We can ilustate it like this:
+$$
+\beign
 
 $$
-What we will do is go through all the a
 
 # Graphical Representation
 # Array Representation
