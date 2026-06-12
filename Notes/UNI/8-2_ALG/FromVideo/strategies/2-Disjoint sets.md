@@ -57,9 +57,28 @@ $s_2=\{3,4\}$
 Then remove and put into set 2 ($s_2$)
 you get the point. We can ilustate it like this:
 $$
-\beign
-
+\begin{array}{l}
+    u=\{1,2,3,4,5,6,7,8\} \\ \\
+    
+    \text{find} \ \ (1,2) \\
+    \text{Union preform} \ \ s_1=\{1,2\} \\
+    u=\{\not1,\not2,3,4,5,6,7,8\} \\ \\
+    
+    \text{find} \ \ (3,4) \\
+    \text{Union preform} \ \ s_2=\{3,4\} \\
+    u=\{\not1,\not2,\not3,\not4,5,6,7,8\} \\ \\
+    
+    \text{find} \ \ (5,6) \\
+    \text{Union preform} \ \ s_3=\{5,6\} \\
+    u=\{\not1,\not2,\not3,\not4,\not5,\not6,7,8\} \\ \\
+     
+    \text{find} \ \ (7,8) \\
+    \text{Union preform} \ \ s_4=\{7,8\} \\
+    u=\{\not1,\not2,\not3,\not4,\not5,\not6,\not7,\not8\} \\ \\
+\end{array}
 $$
+Then now all is removed but we are not done because the next edge we need to look at is line 5 $(2,4)$
+Because the $
 
 # Graphical Representation
 # Array Representation
