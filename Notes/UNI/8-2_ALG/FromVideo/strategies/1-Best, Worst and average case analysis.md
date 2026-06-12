@@ -84,7 +84,7 @@ Here we have a binary search tree
 if we search for 15 we start at root (20) then we go to the smallere branch (10) because its not 15, we go to a larger leaf (15) and now we found 15.
 
 this took 3 steps.
-The height of a ** Tree ** is $\log_2(n)$ so the time for 15 is $\log_2(n)$
+The height of a **height balanced binary search tree** is $\log_2(n)$ so the time for 15 is $\log_2(n)$
 ## Understand best case
 
 the best case is when we search in the root element.
@@ -93,8 +93,19 @@ $$B(n)=1$$
 
 ## understand worst case
 The worst case would be when we search for an element that is a leaf.
-In this senario it would be depended on the height of the tree ($\log_2(n)$)
+In this scenario it would be depended on the height of the tree ($\log_2(n)$)
 $$W(n)=\log_2(n)$$
 
 ## Another binary search example 
-If we have the same ee
+If we have the same elements we could have a tree that look very different.
+Here the root is now 40 and this tree is a **left screwed binary search tree**!
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 13.27pm.drawing",
+	"width": 486,
+	"aspectRatio": 0.8635288820292054
+}
+```
+The best case is the same as before search for the root
+and the worst case is searching for a leaf. But as mentioned before worst case is dependend on the height of the tree. While an **height balanced binary search tree** is $\log_2(n)$ an **left screwed binary search tree** is $n$
