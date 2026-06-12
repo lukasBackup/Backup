@@ -55,15 +55,30 @@ $$
     B(n)=\Theta(1)
 \end{array}
 $$
-a function is one constant and belongs to an constant class. 
+a function is one constant and belongs to an constant class.  Therefore it can be used only on Big Theta
 $$
 \begin{array}{l}
     W(n)=n \\
-    W(n)=O(1) \\
-    W(n)=\Omega(1) \\
-    W(n)=\Theta(1)
+    W(n)=O(n) \\
+    W(n)=\Omega(n) \\
+    W(n)=\Theta(n)
 \end{array}
 $$
-This belongs to a class that is linear, THerefore it can be used on 
+
+This belongs to a class that is linear, Therefore it can be used on every notation
+
+Even average case belongs to a linear class as well as best case
 
 # Binary search tree example
+
+Here we have a binary search tree
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 13.18pm.drawing",
+	"width": 476,
+	"aspectRatio": 1.2664346943539466
+}
+```
+if we search for 15 we start at root (20) then we go to the smallere branch (10) because its not 15. 
