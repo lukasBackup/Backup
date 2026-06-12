@@ -32,6 +32,18 @@ we primarily prefer only 2 options
 	- We does the same thing just on $(1,5)$ both numbers belong to same set, then there is a cycle in the graph
 
 # Detecting a cycle
+We have this example, in this example we have numbered the lines!
+
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 14.32pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+
 
 # Graphical Representation
 # Array Representation
