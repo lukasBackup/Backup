@@ -78,7 +78,24 @@ $$
 \end{array}
 $$
 Then now all is removed but we are not done because the next edge we need to look at is line 5 $(2,4)$
-Because the $
+Because the set $u$ is already removed every element we look into each $s$ set
+$$
+\begin{array}{l}
+    s_1=\{1,2\} \\
+    s_2=\{3,4\} \\
+    s_3=\{5,6\} \\
+    s_4=\{7,8\} \\ \\
+    
+    \text{find} \ \ (2,4) \\
+    \text{preform union} \ \ s_5=\{1,2,3,4\} \\
+    \not{ s_1=\{1,2\}} \\
+    s_2=\{3,4\} \\ \\
+    
+    
+    \text{find} \ \ (2,4) \\
+    \text{preform union} \ \ s_5=\{1,2,3,4\} \\
+\end{array}
+$$
 
 # Graphical Representation
 # Array Representation
