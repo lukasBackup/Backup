@@ -99,10 +99,40 @@ $$
     \text{find} \ \ (1,3) \\
     \text{They are both in:} \ \ s_6=\{1,2,3,4,5,6\} \\
     \text{There is a cycle:} \quad s_6=\{1,2,3,4,5,6\} \\
-    \text{Therefore we do not include!}
+    \text{Therefore we do not include!} \\ \\
+     
+    \text{find} \ \ (6,8) \\
+    \text{preform union} \ \ s_7=\{1,2,3,4,5,6,7,8\} \\
+    \cancel{s_6=\{1,2,3,4,5,6\}}\\
+    \cancel{s_4=\{7,8\}} \\ \\
+     
+    \text{find} \ \ (5,7) \\
+    \text{They are both in:} \ \ s_7=\{1,2,3,4,5,6,7,8\} \\
+    \text{There is a cycle:} \quad s_7=\{1,2,3,4,5,6,7,8\} \\
+    \text{Therefore we do not include!} \\ \\
 \end{array}
 $$
 
 # Graphical Representation
+We have the same illustation as before
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 14.32pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+Now we write some nodes under each element
+
+```handdrawn-ink
+{
+	"versionAtEmbed": "0.3.4",
+	"filepath": "Ink/Drawing/2026.6.12 - 15.12pm.drawing",
+	"width": 500,
+	"aspectRatio": 1
+}
+```
+
 # Array Representation
 # Weighted Union and collapsing find
