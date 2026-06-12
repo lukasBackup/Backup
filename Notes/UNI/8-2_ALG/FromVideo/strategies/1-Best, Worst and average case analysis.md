@@ -12,8 +12,27 @@ In this example its $6$ comparisons
 
 Lets say we wants to check for the key element $20$ It checks all elements and find out $20$ is not present
 
-## Understand worst case
+## Understand best case
+when we search for the key element that is present at the 1. index we have the best case.
 
+If we search for $8$ in this example this would be the 1. index
+
+> [!definetion] Best case for linear search
+> Searching for key element present at first index!
+
+What will the time then take?
+if we search for 8 it would take constant time!
+$$B(n)=O(1)$$
+## Understand worst case
+When the algorithm would take maximum time. search for a key at last index.
+
+> [!definetion] Worst case for linear search
+> Searching for a key at the last index!
+
+worst case time would be the amount of elements $n$
+
+therefore worstcase time would be
+$$$
 
 
 # Binary search tree example
