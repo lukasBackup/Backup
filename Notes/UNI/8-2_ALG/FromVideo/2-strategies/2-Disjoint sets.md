@@ -266,4 +266,12 @@ Because 1 has more nodes it becomes parent. (whos rank is greater?)
 Find $(1,3)$
 parent is same therefore belong to same set (cycle)
 
-# Weighted Union and collapsing find
+**We take range and weight in these examples. This is called weighted union**
+This is just 2 constant steps all time 
+1. Find
+2. Union
+It can take a long time.
+# Collapsing find
+We can directly find the parent and give the same parent to the ejasont node. 
+This is faster! 
+at first we 
