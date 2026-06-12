@@ -31,7 +31,7 @@ When the algorithm would take maximum time. search for a key at last index.
 
 worst case time would be the amount of elements $n$
 
-therefore worstcase time would be
+therefore worst case time would be
 $$
 w(n)=O(n)
 $$
@@ -42,7 +42,28 @@ $$
 
 Mostly for average will be the same as for worst case and will not be possible always
 
-$\text{AverageTime}= \frac{1+2+3+\cdots+n}n=n$
-
+$$\text{AverageTime}= \frac{1+2+3+\cdots+n}n=\frac{n(n+1)}n=\frac{n+1}n$$
+$$
+A(n)=\frac{n+1}n
+$$
+## Asymptotic notation
+$$
+\begin{array}{l}
+    B(n)=1 \\
+    B(n)=O(1) \\
+    B(n)=\Omega(1) \\
+    B(n)=\Theta(1)
+\end{array}
+$$
+a function is one constant and belongs to an constant class. 
+$$
+\begin{array}{l}
+    W(n)=n \\
+    W(n)=O(1) \\
+    W(n)=\Omega(1) \\
+    W(n)=\Theta(1)
+\end{array}
+$$
+This belongs to a class that is linear, THerefore it can be used on 
 
 # Binary search tree example
