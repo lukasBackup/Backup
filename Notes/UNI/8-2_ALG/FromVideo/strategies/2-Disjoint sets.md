@@ -23,15 +23,16 @@ disjoint just means that 2 sets does not have anything in common
 $$
 s_1\cap s_2=\varnothing
 $$
-we primarily perfer only 2 options
+we primarily prefer only 2 options
 1. Find
 	- Find the set an element belong to
 2. Union
 	- try to connect by adding an edge (preforming an union operation)
 	- lets say we connect $(4,8)$ we will now get an set = $s_1\cup s_2=\{1,2,3,4,5,6,7,8\}$
-	- We does the same thing j
+	- We does the same thing just on $(1,5)$ both numbers belong to same set, then there is a cycle in the graph
 
 # Detecting a cycle
+
 # Graphical Representation
 # Array Representation
 # Weighted Union and collapsing find
