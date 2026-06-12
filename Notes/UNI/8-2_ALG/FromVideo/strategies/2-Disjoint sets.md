@@ -88,12 +88,18 @@ $$
     
     \text{find} \ \ (2,4) \\
     \text{preform union} \ \ s_5=\{1,2,3,4\} \\
-    \not{ s_1=\{1,2\}} \\
-    s_2=\{3,4\} \\ \\
+    \cancel{s_1=\{1,2\}} \\
+    \cancel{s_2=\{3,4\}} \\ \\
     
+    \text{find} \ \ (2,5) \\
+    \text{preform union} \ \ s_6=\{1,2,3,4,5,6\} \\
+    \cancel{s_3=\{5,6\}} \\
+    \cancel{s_5=\{1,2,3,4\}} \\ \\
     
-    \text{find} \ \ (2,4) \\
-    \text{preform union} \ \ s_5=\{1,2,3,4\} \\
+    \text{find} \ \ (1,3) \\
+    \text{They are both in:} \ \ s_6=\{1,2,3,4,5,6\} \\
+    \text{There is a cycle:} \quad s_6=\{1,2,3,4,5,6\} \\
+    \text{Therefore we do not include!}
 \end{array}
 $$
 
