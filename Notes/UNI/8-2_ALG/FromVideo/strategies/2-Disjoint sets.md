@@ -129,9 +129,36 @@ Now we write some nodes under each element
 {
 	"versionAtEmbed": "0.3.4",
 	"filepath": "Ink/Drawing/2026.6.12 - 15.12pm.drawing",
-	"width": 500,
-	"aspectRatio": 1
+	"width": 738,
+	"aspectRatio": 4.369305064160682
 }
+```
+if i include $(1,2)$ $s_1=\{1,2\}$ we will not do it like this we will draw it instead
+
+To illustate the first 4 edges:
+$s_1=\{1,2\}$
+```text
+1
+↑
+2
+```
+$s_2=\{3,4\}$
+```text
+3
+↑
+4
+```
+$s_3=\{5,6\}$
+```text
+5
+↑
+6
+```
+$s_4=\{7,8\}$
+```text
+7
+↑
+8
 ```
 
 # Array Representation
