@@ -108,4 +108,6 @@ Here the root is now 40 and this tree is a **left screwed binary search tree**!
 }
 ```
 The best case is the same as before search for the root
-and the worst case is searching for a leaf. But as mentioned before worst case is dependend on the height of the tree. While an **height balanced binary search tree** is $\log_2(n)$ an **left screwed binary search tree** is $n$
+and the worst case is searching for a leaf. But as mentioned before worst case is dependend on the height of the tree. While an **height balanced binary search tree** is $\log_2(n)$ an **left screwed binary search tree** is $n$ because its linear 
+
+So we learned that the min worst time is $\log_2(n)$ and max worst case time $n$
