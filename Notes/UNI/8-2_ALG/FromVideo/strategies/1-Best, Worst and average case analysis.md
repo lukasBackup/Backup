@@ -32,7 +32,17 @@ When the algorithm would take maximum time. search for a key at last index.
 worst case time would be the amount of elements $n$
 
 therefore worstcase time would be
-$$$
+$$
+w(n)=O(n)
+$$
+## Understand Average case
+
+> [!definetion] Average case
+> All possible case time decided by number of cases
+
+Mostly for average will be the same as for worst case and will not be possible always
+
+$\text{AverageTime}= \frac{1+2+3+\cdots+n}n=n$
 
 
 # Binary search tree example
