@@ -81,4 +81,20 @@ Here we have a binary search tree
 	"aspectRatio": 1.2664346943539466
 }
 ```
-if we search for 15 we start at root (20) then we go to the smallere branch (10) because its not 15. 
+if we search for 15 we start at root (20) then we go to the smallere branch (10) because its not 15, we go to a larger leaf (15) and now we found 15.
+
+this took 3 steps.
+The height of a ** Tree ** is $\log_2(n)$ so the time for 15 is $\log_2(n)$
+## Understand best case
+
+the best case is when we search in the root element.
+best case time is:
+$$B(n)=1$$
+
+## understand worst case
+The worst case would be when we search for an element that is a leaf.
+In this senario it would be depended on the height of the tree ($\log_2(n)$)
+$$W(n)=\log_2(n)$$
+
+## Another binary search example 
+If we have the same ee
