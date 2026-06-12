@@ -137,40 +137,50 @@ if i include $(1,2)$ $s_1=\{1,2\}$ we will not do it like this we will draw it i
 
 To illustate the first 4 edges:
 $s_1=\{1,2\}$
-```text
+```s1
 1
 ↑
 2
 ```
 $s_2=\{3,4\}$
-```text
+```s2
 3
 ↑
 4
 ```
 $s_3=\{5,6\}$
-```text
+```s3
 5
 ↑
 6
 ```
 $s_4=\{7,8\}$
-```text
+```s4
 7
 ↑
 8
 ```
-When we look at the next edges we kust look at these sets.
+When we look at the next edges we just look at these sets.
 lets say we want to find $(2,4)$
 Then we way *"who is a parent of 2 that is 1"* and *"who is a parent of 4 that is 3"*
 Then how would we preform an union on these 2 sets $s_1, s_2$?
-```text
+```s5
   1 
  ↗ ↖
 2   3
       ↖
        4
 ```
-now lets do it on the 
+now lets do it on the 6. edge. That would mean find $(2,5)$ and union on new set $s_5$ seen above, and $s_3$ 
+```s6
+  1 
+ ↗ ↖ ↖
+2   3  5
+      ↖  ↖
+       4  6
+```
+You can now see that 1 become the parent of 5. It does that because the set $s_5$ has more elements.
+
+When looking at the 7. edge ()
 # Array Representation
 # Weighted Union and collapsing find
