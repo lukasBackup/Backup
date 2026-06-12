@@ -227,7 +227,7 @@ Find $(3,4)$
 ```
 Therefore the table becomes:
 
-| Parent | -2  | -1  | -2  | 3   | -1  | -1  | -1  | -1  |
+| Parent | -2  | 1   | -2  | 3   | -1  | -1  | -1  | -1  |
 | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
 |        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
 Find $(5,6)$
@@ -237,7 +237,7 @@ Find $(5,6)$
 6
 ```
 
-| Parent | -2  | -1  | -2  | 3   | -2  | 5   | -1  | -1  |
+| Parent | -2  | 1   | -2  | 3   | -2  | 5   | -1  | -1  |
 | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
 |        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
 Find $(7,8)$
@@ -247,10 +247,23 @@ Find $(7,8)$
 7
 ```
 
-| Parent | -2  | -1  | -2  | 3   | -2  | 5   | -2  | 7   |
+| Parent | -2  | 1   | -2  | 3   | -2  | 5   | -2  | 7   |
 | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
 |        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
-|        |     |     |     |     |     |     |     |     |
 Find $(2,4)$
+They have different parent therefore we preform union
+
+| Parent | -4  | 1   | 1   | 3   | -2  | 5   | -2  | 7   |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(2,5)$
+They have different parent therefore we preform union.
+Because 1 has more nodes it becomes parent. (whos rank is greater?)
+
+| Parent | -6  | 1   | 1   | 3   | 1   | 5   | -2  | 7   |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(1,3)$
+parent is same therefore belong to same set (cycle)
 
 # Weighted Union and collapsing find
