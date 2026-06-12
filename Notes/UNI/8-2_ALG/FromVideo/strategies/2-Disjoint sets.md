@@ -207,6 +207,50 @@ we will just use an array instead
 | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
 |        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
 Find $(1,2)$ to find its constant time.
-in this senario - shows its an parent the number tells how many nodes there are.
+in this senario - shows its an parent the number tells how many nodes there are and a positive number means who the parent are.
 meaning if we do 
+```s1
+1
+↑
+2
+```
+The table become
+
+| Parent | -2  | 1   | -1  | -1  | -1  | -1  | -1  | -1  |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(3,4)$ 
+```s2
+3
+↑
+4
+```
+Therefore the table becomes:
+
+| Parent | -2  | -1  | -2  | 3   | -1  | -1  | -1  | -1  |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(5,6)$
+```s3
+5
+↑
+6
+```
+
+| Parent | -2  | -1  | -2  | 3   | -2  | 5   | -1  | -1  |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+Find $(7,8)$
+```s4
+8
+↑
+7
+```
+
+| Parent | -2  | -1  | -2  | 3   | -2  | 5   | -2  | 7   |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+|        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+|        |     |     |     |     |     |     |     |     |
+Find $(2,4)$
+
 # Weighted Union and collapsing find
