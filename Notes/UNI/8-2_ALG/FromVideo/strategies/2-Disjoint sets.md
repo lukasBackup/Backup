@@ -160,6 +160,17 @@ $s_4=\{7,8\}$
 ↑
 8
 ```
-
+When we look at the next edges we kust look at these sets.
+lets say we want to find $(2,4)$
+Then we way *"who is a parent of 2 that is 1"* and *"who is a parent of 4 that is 3"*
+Then how would we preform an union on these 2 sets $s_1, s_2$?
+```text
+  1 
+ ↗ ↖
+2   3
+      ↖
+       4
+```
+now lets do it on the 
 # Array Representation
 # Weighted Union and collapsing find
