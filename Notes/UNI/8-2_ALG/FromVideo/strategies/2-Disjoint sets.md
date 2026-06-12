@@ -43,7 +43,11 @@ We have this example, in this example we have numbered the lines!
 	"aspectRatio": 1
 }
 ```
+We have included all the edges of this graph
+$$
 
+$$
+What we will do is go through all the a
 
 # Graphical Representation
 # Array Representation
