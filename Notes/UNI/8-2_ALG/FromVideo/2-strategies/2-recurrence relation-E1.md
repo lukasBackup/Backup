@@ -65,7 +65,7 @@ T(n)= \begin{cases}
         T(n-1)+1 & n>0
       \end{cases}
 $$
-Lets then solve this using [[2.1-Substitution method]]
+Lets then solve this using [[2.4-Substitution method]]
 $$T(n)=T(n-1)+1$$
 We can know the answer if we know what $T(n-1)$ is equal to
 $$T(n-1)=??$$
