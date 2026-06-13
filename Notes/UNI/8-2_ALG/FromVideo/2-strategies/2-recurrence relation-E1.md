@@ -76,4 +76,12 @@ This can be writen like this in math:
 $\because T(n)=T(n-1)+1$
 $\therefore T(n-1)=T(n-2)+1$ 
 
-We wil 
+We will then substitute $T(n-1)$
+$$T(n)=\left[T\left(n-2\right)+1\right]+1$$
+This means we take this part: $T(n-2)+1$ and substitute it here: $T(n)=\boxed{T(n-1)}+1$
+
+This then become
+$$T(n)=T(n-2)+2$$
+
+If we substitute again
+$T(n)=T(n-2)+2$
