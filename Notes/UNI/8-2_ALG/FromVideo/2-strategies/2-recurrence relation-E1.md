@@ -44,9 +44,9 @@ $$O(n)$$
 $T(n)$
 
 ```c
-T(n) --void test(int n) {
-if (n > 0) {
-1 ----printf("%d", n);
+T(n)--void test(int n) {
+        if (n > 0) {
+1 --------printf("%d", n);
 t(n-1)----test(n-1);
   }
 }
