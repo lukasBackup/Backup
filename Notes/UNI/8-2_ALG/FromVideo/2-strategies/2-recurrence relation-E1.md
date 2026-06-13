@@ -65,4 +65,5 @@ T(n)= \begin{cases}
         T(n-1)+1 & n>0
       \end{cases}
 $$
-Lets then solve this using [[Substidution method]]
+Lets then solve this using [[2.1-Substitution method]]
+$$T(n)$$
