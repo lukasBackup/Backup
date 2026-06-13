@@ -38,10 +38,10 @@ and print is executed n times
 
 Therefore the time function would be:
 $$f(n)=n+1$$
-and this is order of n
+and this is order of $n$
 $$O(n)$$
 # how to prepare an recurrence relation
-$T(n)$
+We use $T(n)$ when we talking about recurrence
 
 ```c
 T(n)--void test(int n) {
@@ -51,3 +51,14 @@ t(n-1)----test(n-1);
   }
 }
 ```
+
+if we combine what we have taken from the time analysis of the function we get
+$$T(n)=T(n-1)+1$$
+you can also write an constant. But you can just use 1.
+
+# Recurrece relation
+Lets take what if have just prepared.
+
+$$
+T(n)= \begin{cases} \end{cases}
+$$
