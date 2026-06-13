@@ -13,7 +13,7 @@
 [[11-Comparison of functions]]
 [[12-comparison of function examples]]
 # Chapter 2 Strategies
-[[1-Best, Worst and average case analysis]]
+[[13-Best, Worst and average case analysis]]
 
 
 # Chapter 3
