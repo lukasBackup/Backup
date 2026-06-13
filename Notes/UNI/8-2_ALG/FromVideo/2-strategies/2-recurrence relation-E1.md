@@ -106,4 +106,5 @@ which become:
 $$T(n)=T(0)+n$$
 and we know that $T(0)=1$
 therefore we get
-$$\boxe{T(n)=1+n}$$
+$$\boxed{T(n)=1+n}$$
+This is then $O(n) \ \ \text{or} \ \ \Theta(n)$

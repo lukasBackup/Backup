@@ -1,6 +1,6 @@
 The Master Theorem is used to solve recurrences of the form:
 
-$T(n) = a T(n/b) + f(n)$
+$$\boxed{T(n) = a T(n/b) + f(n)}$$
 
 where:
 - $a$: number of subproblems
