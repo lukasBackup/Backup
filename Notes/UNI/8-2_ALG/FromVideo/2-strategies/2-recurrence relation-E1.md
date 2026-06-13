@@ -83,5 +83,14 @@ This means we take this part: $T(n-2)+1$ and substitute it here: $T(n)=\boxed{T(
 This then become
 $$T(n)=T(n-2)+2$$
 
-If we substitute again
-$T(n)=T(n-2)+2$
+If we substitute again it become
+$$T(n)=\left[T\left(n-3\right)+1\right]+2$$
+
+To solve this one again
+$$T(n)=T(n-3)+3$$
+We could then continue but we have now just proven its an recurance so we just say:
+
+This can go on for ever $k$ times
+
+$$T(n)=T(n-3)+3$$
+$$\vdots \quad k$$
