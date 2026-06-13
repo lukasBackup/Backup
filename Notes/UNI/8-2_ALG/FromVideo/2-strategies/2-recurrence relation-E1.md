@@ -27,3 +27,27 @@ test(3)
                  ↑
                  X
 ```
+
+It prints value then callback 3 times
+but it calls itself 4 times
+In each print call it is taken 1 unit of time
+
+it will have 3+1 calls
+it will make n+1 calls 
+and print is executed n times
+
+Therefore the time function would be:
+$$f(n)=n+1$$
+and this is order of n
+$$O(n)$$
+# how to prepare an recurrence relation
+$T(n)$
+
+```c
+T(n) --void test(int n) {
+if (n > 0) {
+1 ----printf("%d", n);
+t(n-1)----test(n-1);
+  }
+}
+```
