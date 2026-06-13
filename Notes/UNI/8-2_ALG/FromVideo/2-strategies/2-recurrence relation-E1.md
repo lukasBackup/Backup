@@ -88,9 +88,22 @@ $$T(n)=\left[T\left(n-3\right)+1\right]+2$$
 
 To solve this one again
 $$T(n)=T(n-3)+3$$
-We could then continue but we have now just proven its an recurance so we just say:
+We could then continue but we do this instead:
 
 This can go on for ever $k$ times
 
 $$T(n)=T(n-3)+3$$
 $$\vdots \quad k$$
+$$T(n)=T(n-k)+k$$
+Now the goal is that we keep substituting until we come to $0$
+Therefore we say:
+**we assume that $n-k = 0$**
+
+$$\therefore n=k$$
+therefore our formular become
+$$T(n)=T(n-n)+n$$
+which become:
+$$T(n)=T(0)+n$$
+and we know that $T(0)=1$
+therefore we get
+$$\boxe{T(n)=1+n}$$
