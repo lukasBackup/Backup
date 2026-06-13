@@ -56,9 +56,13 @@ if we combine what we have taken from the time analysis of the function we get
 $$T(n)=T(n-1)+1$$
 you can also write an constant. But you can just use 1.
 
-# Recurrece relation
+# Recurrence relation
 Lets take what if have just prepared.
-
+We write the function and say it only is when n > 0 because this is seen in the code `if (n > 0)` We then say **"what happens when n is 0?"** to be ready for this we write an constant to help. In this example we use 1 but this could be any constant except 0 of course. 
 $$
-T(n)= \begin{cases} \end{cases}
+T(n)= \begin{cases}
+        1 & n = 0  \\
+        T(n-1)+1 & n>0
+      \end{cases}
 $$
+Lets then solve this using **Substidution method!** 
