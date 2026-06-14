@@ -71,9 +71,20 @@ This senario the funciton would be needed to be modified but lets just do it fro
 	   fib(3)            +            fib(4)
 	 ↗        ↖                     ↗        ↖
  fib(1)  +  fib(2)           fib(2)     +     fib(3)
-            ↗     ↖         ↗     ↖            ↗     ↖
+   1        ↗     ↖         ↗     ↖            ↗     ↖
         fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
                                                       ↗   ↖
                                                  fib(0) + fib(1)
 ```
+First we start from $\text{fib}(5)$ check if it has been seen it has not then
+run $\text{fib}(3)$ check if it has been seen then
+run $\text{fib}(1)$ ohh that gives 1. 
+
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| -1  | 1   | -1  | -1  | -1  | -1  |
+
+Then
+run $\text{fib}(2)$ check if it has been seen it has not then
+run $\text{fib}(0)$ check if it has been seen
 # Tabulition (Buttion Up)
