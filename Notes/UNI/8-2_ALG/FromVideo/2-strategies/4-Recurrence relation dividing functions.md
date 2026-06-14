@@ -1,9 +1,28 @@
-Function
+$T(n)=T\left( \frac{n}{2} \right)+1$
 
-The algorithm
+```c
+Test(int n) 
+{
+  if(n > 1)
+  {
+    printf("%d",n);
+    Test(n/2);
+  }
+}
+```
 
+Then we analyse the algorithm
 
-The algorithm analyse
+```c
+T(n)----Test(int n) 
+        {
+          if(n > 1)
+          {
+1-----------printf("%d",n);
+T(n/2)------Test(n/2);
+  }
+}
+```
 
 
 $$T(n)=T(n/2)+1$$
