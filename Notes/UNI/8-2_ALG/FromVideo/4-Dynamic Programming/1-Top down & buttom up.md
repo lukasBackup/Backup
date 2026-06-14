@@ -19,7 +19,7 @@ int fib(int n)
 }
 ```
 
-
+The function would look something like this
 $$
 fib(n)= \begin{cases}
         0 & \textbf{if} \ \ n=0  \\
@@ -34,6 +34,14 @@ $$
 | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   |
 Fib is found by taken the numbers from before and combine them
 
+Lets trace the function
+```
+		              fib(5)
+	   fib(3)                         fib(4)
+ fib(1)  +  fib(2)           fib(2)            fib(3)
+        fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
+                                                 fib(0) + fib(1)
+```
 # Memorization (Top Down)
 
 # Tabulition (Buttion Up)
