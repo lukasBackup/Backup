@@ -1,9 +1,9 @@
-Funciton
+Function
 
 The algorithm
 
 
-The algorithm analys
+The algorithm analyse
 
 
 $$T(n)=T(n/2)+1$$
@@ -68,5 +68,11 @@ We then open the brackets and get an 3. equation
 $$T(n)=T(n/2^3)+3$$
 This will go on for k times until it becomes 1. This is our 4. equation
 $$T(n)=T(n/2^k)+k$$
-Now we assume that $T(1)=1$
-$\because k=n$
+Now we assume that $\frac{n}{2^k}=1$
+$\therefore n=2^k$     $k=\log_2(n)$
+
+$$T(n)=T(1)+\log(n)$$
+Simplified
+$$T(n)=1+\log(n)$$
+therefore its in the class of 
+$$O(\log_2(n))$$
