@@ -124,40 +124,89 @@ $$\text{fib}(n)=n+1$$ meaning it an $\Theta(n)$
 **This is called top down because it goes from the top to the bottom and then op again.**
 
 # Tabulation (Bottom Up)
+
 ```c
 int fib(int n)
 {
-  if (n<=1) return n;
-  
-  F[0]=0; F[1]=1;
-  
-  for(int i = 2; i <= n; i++)
-  {
-    F[i]=F[i-2]+F[i-1];
-  }
-  return F[n];
+    if (n <= 1) return n;
+
+    F[0] = 0;
+    F[1] = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+        F[i] = F[i - 2] + F[i - 1];
+    }
+
+    return F[n];
 }
 ```
 
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 0   | 1   | 2   | 3   | 4   |
+Let's say we want to find $\text{fib}(5)$.
 
-Lets say we need to find $\text{fib}(5)$
-It starts by just filling the first index of the array with 0 and the second with 1.
+We start by filling the first two positions with the known base cases:
 
-| 0   | 1   |     |     |     |
-| --- | --- | --- | --- | --- |
-| 0   | 1   | 2   | 3   | 4   |
-Then we go to the 2. index $i$ is $2$
-then $i$ gets incremented and we just add the next part
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 0 | 1 |   |   |   |   |
 
-So $i = 2$
-$2-2+2-1=1$
+Now the loop begins.
 
-| 0   | 1   | 1   |     |     |
-| --- | --- | --- | --- | --- |
-| 0   | 1   | 2   | 3   | 4   |
-next $i = 3$
-$3-2+3-1=3$
+## Step 1: $i = 2$
+
+We compute:
+
+$$
+F[2] = F[0] + F[1] = 0 + 1 = 1
+$$
+
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 0 | 1 | 1 |   |   |   |
+
+## Step 2: $i = 3$
+
+We compute:
+
+$$
+F[3] = F[1] + F[2] = 1 + 1 = 2
+$$
+
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 0 | 1 | 1 | 2 |   |   |
+
+## Step 3: $i = 4$
+
+We compute:
+
+$$
+F[4] = F[2] + F[3] = 1 + 2 = 3
+$$
+
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 0 | 1 | 1 | 2 | 3 |   |
+
+## Step 4: $i = 5$
+
+We compute:
+
+$$
+F[5] = F[3] + F[4] = 2 + 3 = 5
+$$
+
+| 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 0 | 1 | 1 | 2 | 3 | 5 |
+
+The loop ends and returns:
+
+$$
+\text{fib}(5) = 5
+$$
+
