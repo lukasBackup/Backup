@@ -14,11 +14,29 @@ T(n)= \begin{cases}
       \end{cases}
 $$
 
-# Using tree method
+# Using thee method
 this time it should stop at 1
 
+```visulizing
+  T(n)
+  ↙   ↘
+  1   T(n/2)
+      ↙   ↘
+      1   T(n/2^2)
+            ↙   ↘
+           1     T(n/2^3)  
+```
+
+The each take 1 step
 The steps is equal to $k$
 $$\because \frac{n}{2^k}=1$$
 $$n= 2^k$$
 $$k=\log_2(n)$$
-therefore the answer
+
+because $2^5=32$
+$5=\log_2(32)$
+$a^b=c$
+$b=\log_a^c$
+
+
+therefore the answer is $O(\log_2(n))$
