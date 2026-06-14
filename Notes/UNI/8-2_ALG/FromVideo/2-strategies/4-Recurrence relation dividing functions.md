@@ -24,7 +24,11 @@ this time it should stop at 1
       ↙   ↘
       1   T(n/2^2)
             ↙   ↘
-           1     T(n/2^3)  
+           1     T(n/2^3)
+                    .
+                    .
+                    .
+                    T(n/2^k) n/2^k=1  
 ```
 
 The each take 1 step
@@ -40,3 +44,14 @@ $b=\log_a^c$
 
 
 therefore the answer is $O(\log_2(n))$
+
+
+
+# Using Back substitution / induction method
+$$
+T(n)= \begin{cases}
+        1 & n = 1  \\
+        T(n/2)+1 & n>1
+      \end{cases}
+$$
+$$T(n)=$$
