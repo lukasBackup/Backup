@@ -62,5 +62,18 @@ We can do this by first building an array and fill it with $-1$ because nothing 
 | 0   | 1   | 2   | 3   | 4   | 5   |
 | --- | --- | --- | --- | --- | --- |
 | -1  | -1  | -1  | -1  | -1  | -1  |
-This senario the fun
+This senario the funciton would be needed to be modified but lets just do it from the tree
+```
+		              fib(5)
+		         ↗               ↖
+		       ↗                   ↖
+		     ↗                       ↖
+	   fib(3)            +            fib(4)
+	 ↗        ↖                     ↗        ↖
+ fib(1)  +  fib(2)           fib(2)     +     fib(3)
+            ↗     ↖         ↗     ↖            ↗     ↖
+        fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
+                                                      ↗   ↖
+                                                 fib(0) + fib(1)
+```
 # Tabulition (Buttion Up)
