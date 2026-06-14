@@ -72,7 +72,7 @@ $$T(n-1)=??$$
 But we do not know it yet but we know that $T(n)$ is equal to $T(n-1)+1$ Therefore 
 $$T(n-1)=T(n-2)+1$$
 Since $T(n)=T(n-1)+1$ therefore $T(n-1)=T(n-2)+1$ 
-This can be writen like this in math:
+This can be written like this in math:
 $\because T(n)=T(n-1)+1$
 $\therefore T(n-1)=T(n-2)+1$ 
 
