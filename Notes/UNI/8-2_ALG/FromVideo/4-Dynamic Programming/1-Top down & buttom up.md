@@ -37,11 +37,20 @@ Fib is found by taken the numbers from before and combine them
 Lets trace the function
 ```
 		              fib(5)
-	   fib(3)                         fib(4)
- fib(1)  +  fib(2)           fib(2)            fib(3)
+		         ↗               ↖
+		       ↗                   ↖
+		     ↗                       ↖
+	   fib(3)            +            fib(4)
+	 ↗        ↖                     ↗        ↖
+ fib(1)  +  fib(2)           fib(2)     +     fib(3)
+            ↗     ↖         ↗     ↖            ↗     ↖
         fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
+                                                      ↗   ↖
                                                  fib(0) + fib(1)
 ```
+Then lets find the time complexity for this function
+when looking at the code the first fib sequence is $T(n-2)$ and the second is $T(n-1)$ but lets assume that they are both $T(n-1)$ for easiere understanding
+
 # Memorization (Top Down)
 
 # Tabulition (Buttion Up)
