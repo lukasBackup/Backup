@@ -49,8 +49,18 @@ Lets trace the function
                                                  fib(0) + fib(1)
 ```
 Then lets find the time complexity for this function
-when looking at the code the first fib sequence is $T(n-2)$ and the second is $T(n-1)$ but lets assume that they are both $T(n-1)$ for easiere understanding
+when looking at the code the first fib sequence is $T(n-2)$ and the second is $T(n-1)$ but lets assume that they are both $T(n-1)$ for solving this the right way. 
+$$T(n)=2T(n-1)+1$$
+this will then become as we already know will be $O(2^n)$
 
 # Memorization (Top Down)
+The issue is that the same function is getting called multiple times
+So the idea is that when it has been called once it does not get called again
 
+We can do this by first building an array and fill it with $-1$ because nothing is known.
+
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| -1  | -1  | -1  | -1  | -1  | -1  |
+This senario the fun
 # Tabulition (Buttion Up)
