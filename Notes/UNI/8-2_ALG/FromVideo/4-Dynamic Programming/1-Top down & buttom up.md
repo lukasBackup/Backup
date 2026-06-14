@@ -62,7 +62,7 @@ We can do this by first building an array and fill it with $-1$ because nothing 
 | 0   | 1   | 2   | 3   | 4   | 5   |
 | --- | --- | --- | --- | --- | --- |
 | -1  | -1  | -1  | -1  | -1  | -1  |
-This senario the function would be needed to be modified but lets just do it from the tree
+This scenario the function would be needed to be modified but lets just do it from the tree
 ```
 		              fib(5)
 		         ↗               ↖
@@ -117,6 +117,23 @@ At last we come to $\text{fib}(5)$ which is $\text{fib}(3) + \text{fib}(4)$ whic
 | --- | --- | --- | --- | --- | --- |
 | 0   | 1   | 1   | 2   | 3   | 5   |
 
-This is called top down because it goes from the top to the buttom and then op again.
+Then lets count the number of calls
+it gets called 6 times so 
+$$\text{fib}(n)=n+1$$ meaning it an $\Theta(n)$ 
 
-# Tabulition (Buttion Up)
+**This is called top down because it goes from the top to the bottom and then op again.**
+
+# Tabulation (Bottom Up)
+```c
+int fib(int n)
+{
+  if (n<=1) return n;
+  
+  F[0]=0; F[1]=1;
+  
+  for()
+  {
+  
+  }
+}
+```
