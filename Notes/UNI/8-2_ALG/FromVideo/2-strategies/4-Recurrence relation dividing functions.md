@@ -64,4 +64,9 @@ if we open the brackets we get the 2. equation
 $$T(n)=T(n/2^2)+2$$
 Then we substitute again
 $$T(n)=[T(n/2^3)+1]+2$$
-We then open the brackets and get an 3. 
+We then open the brackets and get an 3. equation
+$$T(n)=T(n/2^3)+3$$
+This will go on for k times until it becomes 1. This is our 4. equation
+$$T(n)=T(n/2^k)+k$$
+Now we assume that $T(1)=1$
+$\because k=n$
