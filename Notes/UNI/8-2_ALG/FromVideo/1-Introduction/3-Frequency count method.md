@@ -27,5 +27,5 @@ Space complexity would then be:
 | j   | 1     |
 This means space function would be:
 $$s(n)=3n^2+3$$
-meaning space would include the class $n^2$
+meaning space would be part of the class $n^2$
 $$O(n^2)$$
