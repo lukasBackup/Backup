@@ -62,7 +62,7 @@ We can do this by first building an array and fill it with $-1$ because nothing 
 | 0   | 1   | 2   | 3   | 4   | 5   |
 | --- | --- | --- | --- | --- | --- |
 | -1  | -1  | -1  | -1  | -1  | -1  |
-This senario the funciton would be needed to be modified but lets just do it from the tree
+This senario the function would be needed to be modified but lets just do it from the tree
 ```
 		              fib(5)
 		         ↗               ↖
@@ -71,9 +71,11 @@ This senario the funciton would be needed to be modified but lets just do it fro
 	   fib(3)            +            fib(4)
 	 ↗        ↖                     ↗        ↖
  fib(1)  +  fib(2)           fib(2)     +     fib(3)
-   1        ↗     ↖         ↗     ↖            ↗     ↖
+   1        ↗     ↖         ↗   X  ↖          ↗  X   ↖
         fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
-           0       X                            fib(0) + fib(1)
+           0       X       X         X       X       ↗  X   ↖
+                                                 fib(0) + fib(1)
+                                                   X       X
 ```
 First we start from $\text{fib}(5)$ check if it has been seen it has not then
 run $\text{fib}(3)$ check if it has been seen then
@@ -101,8 +103,20 @@ Next lets look at $\text{fib}(3)$ we now know $\text{fib}(2)$ and $\text{fib}(1)
 | 0   | 1   | 2   | 3   | 4   | 5   |
 | --- | --- | --- | --- | --- | --- |
 | 0   | 1   | 1   | 2   | -1  | -1  |
-Then it checks $\text{fib}(4)$ we do not know it so we move on
+Then it checks $\text{fib}(4)$ we do not know it so we run it
+then we finds $\text{fib}(2)$ that we already know therefore we do not run
+Then we check $\text{fib}(3)$ we already know that therefore we do not run
+That means that $\text{fib}(4)$ must be $\text{fib}(3) + \text{fib}(2)$ from the array meaning it becomes $2+1=3$
 
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| 0   | 1   | 1   | 2   | 3   | -1  |
+At last we come to $\text{fib}(5)$ which is $\text{fib}(3) + \text{fib}(4)$ which is $2+4=5$ therefore $\text{fib}(5)=5$
 
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| 0   | 1   | 1   | 2   | 3   | 5   |
+
+This is called top down because it goes from the top to the buttom and then op again.
 
 # Tabulition (Buttion Up)
