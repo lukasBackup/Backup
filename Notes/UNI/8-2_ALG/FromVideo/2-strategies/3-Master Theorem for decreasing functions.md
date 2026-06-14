@@ -8,3 +8,7 @@ $f(O(n^k))$ where $k \geq 0$
 Whatever $f(n)$ is is multiplied by $n$
 
 If a is greater than 1
+Then $n^k\times a^{n/b}$
+
+then if a is less than 1 its the same as 
+$n^k$ the same as $f(n)$
