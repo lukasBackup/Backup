@@ -73,8 +73,7 @@ This senario the funciton would be needed to be modified but lets just do it fro
  fib(1)  +  fib(2)           fib(2)     +     fib(3)
    1        ↗     ↖         ↗     ↖            ↗     ↖
         fib(0) + fib(1)  fib(0) + fib(1)  fib(1)  +  fib(2)
-                                                      ↗   ↖
-                                                 fib(0) + fib(1)
+           0       X                            fib(0) + fib(1)
 ```
 First we start from $\text{fib}(5)$ check if it has been seen it has not then
 run $\text{fib}(3)$ check if it has been seen then
@@ -86,5 +85,24 @@ run $\text{fib}(1)$ ohh that gives 1.
 
 Then
 run $\text{fib}(2)$ check if it has been seen it has not then
-run $\text{fib}(0)$ check if it has been seen
+run $\text{fib}(0)$ ohh it gives 0.
+
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| 0   | 1   | -1  | -1  | -1  | -1  |
+Then go to $\text{fib}(1)$ it has been seen dont run it
+Then we know the answer for $\text{fib}(2)$ because $\text{fib}(1)$ + $\text{fib}(0)$ is $1+0$ therefore $\text{fib}(2)$ is $1$
+
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| 0   | 1   | 1   | -1  | -1  | -1  |
+Next lets look at $\text{fib}(3)$ we now know $\text{fib}(2)$ and $\text{fib}(1)$ $1+1$ so $\text{fib}(3)$ is 2
+
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| --- | --- | --- | --- | --- | --- |
+| 0   | 1   | 1   | 2   | -1  | -1  |
+Then it checks $\text{fib}(4)$ we do not know it so we move on
+
+
+
 # Tabulition (Buttion Up)
