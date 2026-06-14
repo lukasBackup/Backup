@@ -54,4 +54,14 @@ T(n)= \begin{cases}
         T(n/2)+1 & n>1
       \end{cases}
 $$
-$$T(n)=$$
+$$T(n)=T(n/2)+1$$
+$\because T(n)=(n/2)+1$
+$\therefore T(\frac{n}{2^2})+1$
+
+If we substitute
+$$T(n)=[T(n/2^2)+1]+1$$
+if we open the brackets we get the 2. equation
+$$T(n)=T(n/2^2)+2$$
+Then we substitute again
+$$T(n)=[T(n/2^3)+1]+2$$
+We then open the brackets and get an 3. 
