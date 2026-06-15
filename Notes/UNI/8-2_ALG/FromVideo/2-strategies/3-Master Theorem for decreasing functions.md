@@ -12,3 +12,6 @@ Then $n^k\times a^{n/b}$
 
 then if a is less than 1 its the same as 
 $n^k$ the same as $f(n)$
+
+
+![[Pasted image 20260615083106.png]]
