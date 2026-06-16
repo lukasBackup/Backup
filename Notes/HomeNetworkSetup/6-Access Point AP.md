@@ -7,7 +7,7 @@ Grunden til det skyldes
 1. den er for ny
 
 2. det er et ikke driver baseret Wi-Fi kort: CNVi: WI-FI intel network controller.
-```
+```Topology for opnsens -> AP
                       ┌─────────────────────────┐
                       │      OPNsense           │
                       │ LAN: 192.168.1.1/24      │
@@ -32,10 +32,10 @@ Grunden til det skyldes
                        └────────┬────────┘
                                 │ Wi-Fi
                   ┌─────────────▼─────────────┐
-                   │Wi-Fi Clients (192.168.1.x)│
-
-           └───────────────────────────┘
+                  │Wi-Fi Clients (192.168.1.x)│
+                  └───────────────────────────┘
 ```
+
 
 Planen lyder således. En Ubuntu-server skal laves om til et Access-point. Denne AP skal have en Linux brigde til OPNsense LAN port, således den kan få tildelt ip adresser på samme præmisser som computerne over LAN. Altså de skal i rangen 192.168.1.100 - .200 med en gateway der hedder 192.168.1.1.
 
