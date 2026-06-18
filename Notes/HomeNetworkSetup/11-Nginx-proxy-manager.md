@@ -56,4 +56,6 @@ go to system -> settings -> adminstation
 here we find Alternetive hostnames
 then insert the hostname you have made on NPM
 in my case its: router.home.lan
-remeber to save
+remember to save
+
+ps. in NPM set the port as 443 (HTTPS)
