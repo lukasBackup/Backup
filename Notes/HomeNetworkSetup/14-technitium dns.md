@@ -1,3 +1,4 @@
+point opnsense to the dns
 
 
 

@@ -7,13 +7,15 @@ here you write:
 then write
   mkcert install
 then you make the certificate:
-  `mkcert "*.home.lan"`
+  `mkcert "*.home.lan*.home.lan"`
 
 Add these to the npm
 go to ip-of-npm:81
-here you l
+here you login.
+then you go to certificates.
+add key, then normal pem.
 
-
+# Add hosts
 go to proxy hosts
 make proxy host
 
@@ -26,3 +28,9 @@ Write
     Block Common Exploits
     Websockets Support
 Add SSL certificate
+  go to SSL
+  instead of none choose `*.home.lan`
+  then press:
+    Force ssl
+    HTTP/2 Support
+     HSTS Enabled
