@@ -48,3 +48,12 @@ click on manage certificates
 here import the rootCA.pem
 then press allow 
 and now we do not get the stupid "are you sure" message.
+
+# adding router
+When adding router its different. opnsense protects against dns attacks. therefore we need to make an alternetive hostname
+
+go to system -> settings -> adminstation
+here we find Alternetive hostnames
+then insert the hostname you have made on NPM
+in my case its: router.home.lan
+remeber to save
