@@ -34,3 +34,17 @@ Add SSL certificate
     Force ssl
     HTTP/2 Support
      HSTS Enabled
+
+
+# Firefox trust
+to make sure firefox trusts the certificate we need a few things.
+first go to the npm machine then run
+ mkcert -CAROOT
+change directory to where the root certificates are located.
+then find: rootCA.pem
+then on firefox go to settings.
+search for certificates.
+click on manage certificates
+here import the rootCA.pem
+then press allow 
+and now we do not get the stupid "are you sure" message.
