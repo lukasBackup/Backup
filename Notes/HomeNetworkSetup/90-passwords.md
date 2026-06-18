@@ -1,7 +1,12 @@
 
-| Device   | Username | Password |
-| -------- | -------- | -------- |
-| Switch   | lukas    | Gcb42bmj |
-| AP       | lukas    | Gcb42bmj |
-| Proxmox  | root     | Gcb42bmj |
-| Opnsense | root     | Gcb42bmj |
+| Device      | Username              | Password     |
+| ----------- | --------------------- | ------------ |
+| Switch      | lukas                 | Gcb42bmj     |
+| AP          | lukas                 | Gcb42bmj     |
+| Proxmox     | root                  | Gcb42bmj     |
+| Opnsense    | root                  | Gcb42bmj     |
+| Adguard     | lukas                 | Gcb42bmj     |
+| NPM         | lukaslaebel@gmail.com | Gcb42bmj     |
+| Technitium  | admin                 | Gcb42bmj     |
+| vaultwarden | lukaslaebel@gmail.com | ??Gcb42bmj!! |
+|             |                       |              |
