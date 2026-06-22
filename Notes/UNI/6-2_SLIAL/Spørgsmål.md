@@ -19,7 +19,7 @@
 ```typst 
 #import "@preview/cetz:0.3.0": canvas, draw
 
-#canvas(length: 1cm, {
+#canvas(length: 5cm, {
   // Axes
   draw.line((0,0), (5,0), mark: (end: ">"))
   draw.line((0,0), (0,4), mark: (end: ">"))
