@@ -14,7 +14,7 @@
 | What does linearly independent mean?                                                            | That you cannot construct any of the vectors in the matrix/set as a linear combination of the other vectors                                                                                                                                                                      |
 | What is a conditional probability?                                                              | The probability of an event based on another event happening. Is shown as: $p(A\vert B)$, which is read “Probability of $A$ given $B$”. $$p(A\vert B)=\frac{p(A\cap B)}{p(B)}$$                                                                                                  |
 
-
+ 
 
 ```typst 
 #import "@preview/cetz:0.3.0": canvas, draw
