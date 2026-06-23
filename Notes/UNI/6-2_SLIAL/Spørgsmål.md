@@ -13,6 +13,7 @@
 | What is a stationairy distribution in a general sense?                                          | An eigenvector with an eigenvalue of 1. <br><br>- A stationairy distribution is defined as: $P\pi=\pi$ <br>    <br><br>- An eigenvector with eigenvalue 1 is defined as: $Ax=x$                                                                                                  |
 | What does linearly independent mean?                                                            | That you cannot construct any of the vectors in the matrix/set as a linear combination of the other vectors                                                                                                                                                                      |
 | What is a conditional probability?                                                              | The probability of an event based on another event happening. Is shown as: $p(A\vert B)$, which is read “Probability of $A$ given $B$”. $$p(A\vert B)=\frac{p(A\cap B)}{p(B)}$$                                                                                                  |
+|                                                                                                 |                                                                                                                                                                                                                                                                                  |
 
  
 
