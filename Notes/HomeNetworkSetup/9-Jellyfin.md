@@ -23,3 +23,6 @@ Later: https://trash-guides.info/Radarr/
 
 ## Prowlarr
 192.168.1.172:9696
+
+## Jellyfin
+192.168.1.172:8096
