@@ -15,3 +15,4 @@
 | qbittorrent     | admin                    | L35tUEzfk -> Gcb42bmj\_?\_? |
 | Radarr          | jello                    | Gcb42bmj                    |
 | Sonarr          | jello                    | Gcb42bmj                    |
+| Prowlarr        | jello                    | Gcb42bmj                    |
