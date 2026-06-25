@@ -11,3 +11,4 @@
 | vaultwarden | lukaslaebel@gmail.com    | ??Gcb42bmj!!     |
 | stalwart    | admin@lukasleander.dk    | FVSHqXZu8XTTGTMC |
 | Alpine      | ssh backup@192.168.1.171 | Default SSH key  |
+| qbittorrent | admin                    |                  |
