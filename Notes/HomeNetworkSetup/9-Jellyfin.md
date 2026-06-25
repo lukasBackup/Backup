@@ -17,3 +17,7 @@ https://yams.media/install/
 192.168.1.172:7878
 
 Later: https://trash-guides.info/Radarr/
+
+## Sonarr
+192.168.1.172:8989
+
