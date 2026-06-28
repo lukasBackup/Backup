@@ -19,3 +19,4 @@
 | Opensubtitles.com | jello_man                | Gcb42bmj                         |
 | jellyfin          | lukas                    | Gcb42bmj                         |
 | Indexer: NZBGeek  | jello_Lukas              | cxqq0e7WxvEiSNrMyRitAny3kfqYeaut |
+| Indexer: milkie   | jelloMan                 | Gcb42bmj                         |
