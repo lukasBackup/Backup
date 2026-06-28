@@ -21,3 +21,4 @@
 | Indexer: NZBGeek    | jello_Lukas              | cxqq0e7WxvEiSNrMyRitAny3kfqYeaut |
 | Indexer: milkie     | jelloMan                 | Gcb42bmj                         |
 | Indexer: 3dtorrents | JelloMan                 | Gcb42bmj                         |
+| Indexer: Speedapp   | jelloBoys                | Gcb42bmj                         |
