@@ -2,6 +2,9 @@ https://yams.media/install/
 
 https://docs.docker.com/engine/install/debian/#install-using-the-repository
 
+Inst
+sudo growpart /dev/sda 1  
+sudo resize2fs /dev/sda1
 # Install
 ## Get ISO
 ## Install docker
