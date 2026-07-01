@@ -2,7 +2,8 @@ https://yams.media/install/
 
 https://docs.docker.com/engine/install/debian/#install-using-the-repository
 
-Inst
+Install growpart
+sudo apt install cloud-guest-utils
 sudo growpart /dev/sda 1  
 sudo resize2fs /dev/sda1
 # Install
