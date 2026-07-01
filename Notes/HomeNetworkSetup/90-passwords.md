@@ -12,7 +12,7 @@
 | stalwart            | admin@lukasleander.dk    | FVSHqXZu8XTTGTMC                 |
 | Alpine              | ssh backup@192.168.1.171 | Default SSH key                  |
 | yams (terminal)     | jello                    | Gcb42bmj                         |
-| qbittorrent         | admin                    | L35tUEzfk -> Gcb42bmj\_?\_?      |
+| qbittorrent         | admin                    | Xbd7vsgqt -> Gcb42bmj\_?\_?      |
 | Radarr              | jello                    | Gcb42bmj                         |
 | Sonarr              | jello                    | Gcb42bmj                         |
 | Prowlarr            | jello                    | Gcb42bmj                         |
