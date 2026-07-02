@@ -286,3 +286,16 @@ docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.cust
 
 docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d sonarr
 ```
+
+### PROWLARR error
+```bash
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml stop prowlarr
+
+docker rm -f prowlarr
+
+docker image rm lscr.io/linuxserver/prowlarr:latest
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml pull prowlarr
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d prowlarr
+```
