@@ -1,5 +1,8 @@
 Kære "someone"
 ****
+
+
+
 Hej med jer, vi er en frivillig studenterforening på Institut for Datalogi, vi arbejder på at styrke relationerne mellem de studerende og spændende IT-virksomheder. Det er i denne forbindelse at vi gerne vil tilbyde jer at deltage i vores IT-jobmesse:
 
 F-Messe 2026 - Aalborg – en messe for erhvervslivet, studerende og ansatte med interesse for IT og teknologi, afholdt i hjertet af Aalborg Universitets Institut for Datalogi.
