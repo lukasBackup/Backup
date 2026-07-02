@@ -25,21 +25,17 @@ Disse studerende arbejder målretter og med interresser for alt fra:
 - Netværk
 - Embedded system
 - Digitale systemer
-Og meget mere.
+**Og meget mere.**
 
 ----
-## Praktisk information
-- **Dato:** Onsdag i uge 44 – 28. oktober 2026  
-- **Tid:** 10.00 – 14.00  
-- **Sted:** Kantinen på Cassiopeia, Institut for Datalogi, Aalborg Universitet
-- **Fordele:** 
-	- I får 2 minutters fremlæggelse om jer selv i vores auditorium
-	- I får central standplacering
-	- Mulighed for at med studerende som søger alt fra:
-		- praktik
-		- studiejob
-		- projektsamarbejder
-		- karriereveje
+
+## Hvorfor deltage?
+
+Ved at deltage i F-Messen får I både høj synlighed og direkte adgang til relevante talenter. 
+I får 2 minutters præsentationstid i vores auditorium, en central standplacering i messeområdet og mulighed for at møde studerende, der aktivt søger praktik, studiejob, projektsamarbejder og langsigtede karriereveje.
+
+Samtidig møder I studerende, der allerede arbejder med teknologier og metoder, som mange virksomheder efterspørger i dag – herunder softwareudvikling, cybersikkerhed, AI/machine learning, data, UX/UI og digitale platforme. Det giver jer en stærk mulighed for at skabe relationer tidligt, spotte kommende talenter og positionere jer i et miljø præget af energi, faglighed og fremdrift.
+
 ## Kort om os
 F-Messen arrangeres af F-Klubben. Nogle kender os allerede, men her er kort, hvad vi står for, hvad vi har opnået, og hvad vi arbejder for.
 
@@ -59,16 +55,47 @@ F-messen blev skabt sidste år med står success.
 - 
 
 
-
-
 [INDSÆT BILLEDE 2 HER]
 
-## Målgruppebeskrivelse
+## Studerende, I møder
 
-I Aalborg møder I studerende fra blandt andet **Software, Datalogi, Informationsteknologi, Digitalisering og applikationsudvikling, Interaktionsdesign, Datavidenskab og Sundhedsteknologi**, samt profiler fra **Medialogi** og **Design og Anvendelse af Kunstig Intelligens**. Det betyder, at I både kan møde stærke udviklingsprofiler og studerende med fokus på brugeroplevelse, datadrevne løsninger og tværfaglig innovation.
+### Aalborg – målgrupper
+- Software
+- Datalogi
+- Informationsteknologi
+- Digitalisering og applikationsudvikling
+- Interaktionsdesign
+- Datavidenskab
+- Sundhedsteknologi
+- Medialogi
+- Design og Anvendelse af Kunstig Intelligens
 
-I København repræsenterer målgruppen både bachelor- og kandidatniveau. På bachelor møder I studerende fra **Software, Medialogi og Cyber- og computerteknologi**. På kandidatniveau finder I profiler inden for **Software, Cyber Security, Computer Engineering, Lighting Design, Medialogy, Service Systems Design og Technoantropologi**. Tilsammen skaber det en talentmasse, der spænder fra klassisk softwareudvikling til sikkerhed, systemdesign og menneske-teknologi-forståelse.
+### København – målgrupper
 
+**Bachelor**
+- Software
+- Medialogi
+- Cyber- og computerteknologi
+
+**Kandidat**
+- Software
+- Cyber Security
+- Computer Engineering
+- Lighting Design
+- Medialogy
+- Service Systems Design
+- Technoantropologi
+
+## Praktisk information
+- **Dato:** Onsdag i uge 44 – 28. oktober 2026  
+- **Tid:** 10.00 – 14.00  
+- **Sted:** Kantinen på Cassiopeia, Institut for Datalogi, Aalborg Universitet
+### Mere specifikt
+- Pris for deltagelse: 4.000 kr. ekskl. moms  
+- Standen inkluderer: 2 højborde, strøm og plads til roll-up  
+- Antal pladser: Begrænset – først til mølle  
+- Bindende tilmeldingsfrist: 7. oktober 2026 (medmindre andet aftales)  
+- Tilmelding: Svar på denne mail
 ## Program for dagen (foreløbigt)
 
 | Tidspunkt | Aktivitet |
@@ -82,17 +109,7 @@ I København repræsenterer målgruppen både bachelor- og kandidatniveau. På b
 
 Standopsætning kan ske fra kl. 09:00, og vi står klar til at hjælpe jer godt på plads.
 
-## Praktisk info
-
-- Pris for deltagelse: 4.000 kr. ekskl. moms  
-- Standen inkluderer: 2 højborde, strøm og plads til roll-up  
-- Antal pladser: Begrænset – først til mølle  
-- Bindende tilmeldingsfrist: 7. oktober 2026 (medmindre andet aftales)  
-- Tilmelding: Svar på denne mail
-
-## Hvorfor deltage?
-
-Ved at deltage får I synlighed over for studerende, der allerede arbejder med de teknologier og metoder, mange virksomheder efterspørger i dag – fra softwareudvikling og cybersikkerhed til AI, data, UX og digitale platforme. I får mulighed for at skabe relationer tidligt, spotte kommende talenter og positionere jer stærkt i et miljø præget af energi, faglighed og fremdrift.
+---
 
 Har I spørgsmål, er I meget velkomne til at svare på denne mail eller skrive til **info@fklub.dk**.
 
