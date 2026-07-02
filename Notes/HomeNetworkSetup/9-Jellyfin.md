@@ -152,6 +152,23 @@ Then make the location of all the films, books, music, shows and so on
 sudo mkdir -p /srv/media
 sudo chown -R $USER:$USER /srv/media
 ```
+Pull everything down from gitlab
+
+```bash
+git clone --depth=1 https://gitlab.com/rogs/yams.git /tmp/yams
+```
+Then go to the `tmp/yams`  location(This will be deleted when reboot or service turn off)
+```bash
+cd /tmp/yams
+```
+then run install!
+```bash
+bash install.sh
+```
+### About the promts
+You will get asked a lot of things but we use a lot of the default so just read what it says.
+here is a checklist
+user jello
 # Config
 
 ## qbittorrent
