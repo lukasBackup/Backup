@@ -36,13 +36,11 @@ Og meget mere.
 	- I får 2 minutters fremlæggelse om jer selv i vores auditorium
 	- 
 ## Kort om os
-F-messen bliver holdt af selveste F-klubben.
-Nogle kender måske til os men her er lidt om hvad vi **står indenfor**, hvad vi **har opnået**, samt hvad vores **mål** er
+F-Messen arrangeres af F-Klubben. Nogle kender os allerede, men her er kort, hvad vi står for, hvad vi har opnået, og hvad vi arbejder for.
 
-I maj 2026 fejrede F-klubben 50-års jubilæum, hvilket vi er meget stolte af. F-klubben har været voksene gennem alle de 50 år og 
+F-Klubben er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi ved Aalborg Universitet. I maj 2026 fejrede vi vores 50-års jubilæum – en milepæl, vi er meget stolte af. Gennem fem årtier er foreningen vokset markant, og mange tidligere medlemmer bakker fortsat op om vores arbejde, også efter endt studietid.
 
-
-**F-Klubben** er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi. I maj 2026 fejrede vi 50-års jubilæum, og gennem fem årtier har vi skabt stærke rammer for både fagligt og socialt fællesskab. Med F-Messen bygger vi videre på den tradition ved at forbinde virksomheder med studerende på en nærværende og professionel måde.
+Vores mål er at styrke studiemiljøet og skabe stærke forbindelser mellem studerende og erhvervsliv. Med F-Messen bygger vi videre på den tradition i en ramme præget af nærvær, faglighed og gensidig værdi.
 
 ## F-messen 2025
 
