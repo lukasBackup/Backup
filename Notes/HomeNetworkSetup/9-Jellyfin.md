@@ -1,6 +1,6 @@
 https://yams.media/install/
 
-https://docs.docker.com/engine/install/debian/#install-using-the-repository
+
 
 Install growpart
 sudo apt install cloud-guest-utils
@@ -8,7 +8,14 @@ sudo growpart /dev/sda 1
 sudo resize2fs /dev/sda1
 # Install
 ## Get ISO
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/debian-13-vm.sh)"
+Use ad
+## Make user
+### Setup SSH
+
 ## Install docker
+https://docs.docker.com/engine/install/debian/#install-using-the-repository
+
 
 # Config
 
