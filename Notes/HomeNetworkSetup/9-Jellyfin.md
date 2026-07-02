@@ -1,11 +1,8 @@
-https://yams.media/install/
 
 
 
-Install growpart
-sudo apt install cloud-guest-utils
-sudo growpart /dev/sda 1  
-sudo resize2fs /dev/sda1
+
+
 # Install
 ## Build VM
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/debian-13-vm.sh)"
@@ -111,6 +108,23 @@ Now test that docker works
 ```bash
 sudo docker run hello-world
 ```
+But user does not have permission to use it by itself so lets fix that!
+```bash
+sudo usermod -aG docker jello
+```
+The permissions does not work at first but just exit login again so it will work
+```bash
+exit # Use this or
+logout # use this
+```
+
+## Yams Install
+https://yams.media/install/
+### Get an VPN
+Go to https://account.protonvpn.com and make an account it can be free or payed. I will use payed because i want portforwarding
+
+### grow disksize
+because sometimes in proxmox this can fuck up and the disk size does not 
 # Config
 
 ## qbittorrent
