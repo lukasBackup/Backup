@@ -16,17 +16,26 @@ Alle sammen med interesse for IT, teknologi og fremtidens løsninger, **ligesom 
 F-Messen vil give jer mulighed for at møde engagerede studerende i deres daglige miljø.
 Disse studerende arbejder målretter og med interresser for alt fra:
 - software engineering
-- 
+- programmering
+- cloud computing
+- AI / Machine learning
+- Data science
+- Cyber security
+- UX / UI
+- Netværk
+- Embedded system
+- Digitale systemer
+Og meget mere.
 
-
-F-Messen giver jer mulighed for at møde engagerede studerende i deres daglige miljø – studerende, der arbejder med alt fra **software engineering, programming og cloud computing** til **AI/machine learning, data science, cybersecurity, UX/UI, netværk, embedded systems og digitale systemer**.
-
-## Arrangementet i korte træk
-
+----
+## Praktisk information
 - **Dato:** Onsdag i uge 44 – 28. oktober 2026  
 - **Tid:** 10.00 – 14.00  
 - **Sted:** Kantinen på Cassiopeia, Institut for Datalogi, Aalborg Universitet
-
+****
+- **Fordele:** 
+	- I får 2 minutters fremlæggelse om jer selv i vores auditorium
+	- 
 ## Hvem er vi?
 
 **F-Klubben** er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi. I maj 2026 fejrede vi 50-års jubilæum, og gennem fem årtier har vi skabt stærke rammer for både fagligt og socialt fællesskab. Med F-Messen bygger vi videre på den tradition ved at forbinde virksomheder med studerende på en nærværende og professionel måde.
