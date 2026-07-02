@@ -187,7 +187,8 @@ here is a checklist
 ✘ service... Error response from daemon: failed to stat parent: stat /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/83/fs: no such file or directory 0.
 ```
 Sometimes if the system crashes under install this can happen if you try to install again
-
+This fix it by removing the `/opt/yams`
+and then make it agin
 
 # Config
 
