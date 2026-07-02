@@ -34,20 +34,31 @@ Og meget mere.
 - **Sted:** Kantinen på Cassiopeia, Institut for Datalogi, Aalborg Universitet
 - **Fordele:** 
 	- I får 2 minutters fremlæggelse om jer selv i vores auditorium
-	- 
+	- I får central standplacering
+	- Mulighed for at med studerende som søger alt fra:
+		- praktik
+		- studiejob
+		- projektsamarbejder
+		- karriereveje
 ## Kort om os
 F-Messen arrangeres af F-Klubben. Nogle kender os allerede, men her er kort, hvad vi står for, hvad vi har opnået, og hvad vi arbejder for.
 
-F-Klubben er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi ved Aalborg Universitet. I maj 2026 fejrede vi vores 50-års jubilæum – en milepæl, vi er meget stolte af. Gennem fem årtier er foreningen vokset markant, og mange tidligere medlemmer bakker fortsat op om vores arbejde, også efter endt studietid.
+F-Klubben er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi ved Aalborg Universitet. I maj 2026 fejrede vi vores 50-års jubilæum, en bedrift som vi er meget stolte af. 
+
+Gennem fem årtier er foreningen vokset markant, og mange tidligere medlemmer bakker fortsat op om vores arbejde, også efter endt studietid.
 
 Vores mål er at styrke studiemiljøet og skabe stærke forbindelser mellem studerende og erhvervsliv. Med F-Messen bygger vi videre på den tradition i en ramme præget af nærvær, faglighed og gensidig værdi.
 
 ## F-messen 2025
+Se stemningen her: https://fklub.dk/messetrailer
+
+F-messen blev skabt sidste år med står success.
+
 
 F-Messen er vores målrettede efterårsevent, hvor fokus er dialog, relationer og kvalitet i mødet mellem mennesker.  
 I får en central standplacering, 2 minutters scenetid i auditoriet og direkte adgang til studerende, der er nysgerrige på praktik, studiejob, projektsamarbejder og karriereveje.
 
-Se stemningen her: https://fklub.dk/messetrailer
+
 
 [INDSÆT BILLEDE 2 HER]
 
