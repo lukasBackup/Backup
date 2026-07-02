@@ -302,3 +302,16 @@ docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.cust
 
 docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d prowlarr
 ```
+
+### BAZARR error
+```bash
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml stop bazarr
+
+docker rm -f bazarr
+
+docker image rm lscr.io/linuxserver/bazarr:latest
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml pull bazarr
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d bazarr
+```
