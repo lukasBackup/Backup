@@ -124,7 +124,34 @@ https://yams.media/install/
 Go to https://account.protonvpn.com and make an account it can be free or payed. I will use payed because i want portforwarding
 
 ### grow disksize
-because sometimes in proxmox this can fuck up and the disk size does not 
+because sometimes in proxmox this can fuck up and the disk size does not get reconized completely we just need to do this simple step to get the disk size we want on the boot drive.
+we can do this later as well
+
+Install growpart
+```bash
+sudo apt install cloud-guest-utils
+# set the disk size on sda drive
+sudo growpart /dev/sda 1  
+# resize the main sda drive
+sudo resize2fs /dev/sda1
+```
+### setup
+install git
+```bash
+sudo apt update
+sudo apt install git
+```
+make the folders needed:
+First make the main location of the service (yams)
+```bash
+sudo mkdir -p /opt/yams
+sudo chown -R $USER:$USER /opt/yams
+```
+Then make the location of all the films, books, music, shows and so on
+```bash
+sudo mkdir -p /srv/media
+sudo chown -R $USER:$USER /srv/media
+```
 # Config
 
 ## qbittorrent
