@@ -188,7 +188,12 @@ here is a checklist
 ```
 Sometimes if the system crashes under install this can happen if you try to install again
 This fix it by removing the `/opt/yams`
-and then make it agin
+and then make it again with ownership to the user again!
+
+#### NOT ENOUGH SPACE
+if you forgot to resize the disk you could get an issue where it says that yams cannot install because size is to small
+just go to [[#grow disksize]] and do that step
+
 
 # Config
 
