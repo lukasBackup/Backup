@@ -168,7 +168,20 @@ bash install.sh
 ### About the promts
 You will get asked a lot of things but we use a lot of the default so just read what it says.
 here is a checklist
-user jello
+
+| promt          | answer                                                         |
+| -------------- | -------------------------------------------------------------- |
+| user           | jello                                                          |
+| location       | /opt/yams                                                      |
+| media location | /srv/media                                                     |
+| service        | Jellyfin                                                       |
+| VPN            | yes                                                            |
+| VPN service    | Protonvpn                                                      |
+| VPN username   | [find it here](https://account.protonvpn.com/account-password) |
+| portforward    | yes if not free proton!                                        |
+| VPN password   | [find it here](https://account.protonvpn.com/account-password) |
+|                |                                                                |
+
 # Config
 
 ## qbittorrent
