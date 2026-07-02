@@ -204,7 +204,31 @@ First lets check the vpn connection
 ```bash
 yams check-vpn
 ```
+when to get your temp password do this:
+```bash
+docker logs qbittorrent
+```
+### ERROR CORRUPT qbittorrent
+if you get something like this:
+```bash
+s6-rc-compile: fatal: invalid /etc/s6-overlay/s6-rc.d/init-crontabs-config/type: must be oneshot, longrun, or bundle
+```
+when you run 
+```bash
+docker logs qbittorrent
+```
+Then reinstall
+```bash
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml stop qbittorrent
 
+docker rm -f qbittorrent
+
+docker image rm lscr.io/linuxserver/qbittorrent:4.6.3
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml pull qbittorrent
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d qbittorrent
+```
 
 
 ## SABnzbd (Maybe Later)
