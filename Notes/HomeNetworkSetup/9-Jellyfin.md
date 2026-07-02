@@ -181,6 +181,13 @@ here is a checklist
 | portforward    | yes if not free proton!                                        |
 | VPN password   | [find it here](https://account.protonvpn.com/account-password) |
 |                |                                                                |
+### ERRORS UNDER INSTALL
+#### DOCKER ERROR
+```
+✘ service... Error response from daemon: failed to stat parent: stat /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/83/fs: no such file or directory 0.
+```
+Sometimes if the system crashes under install this can happen if you try to install again
+
 
 # Config
 
