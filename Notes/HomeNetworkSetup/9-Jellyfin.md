@@ -70,8 +70,47 @@ ssh jello@192.168.1.???
 This will make it easiere to just copy commands that is mostly important when we install docker!
 ## Install docker
 https://docs.docker.com/engine/install/debian/#install-using-the-repository
-you need to look for this configur
+you need to look for this configuration:
+```bash
+sudo apt update
+sudo apt install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
 
+# Add the repository to Apt sources:
+sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/debian
+Suites: $(. /etc/os-release && echo "$VERSION_CODENAME")
+Components: stable
+Architectures: $(dpkg --print-architecture)
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+
+sudo apt update
+```
+An issue happens sometimes. Then we just replace this with `trixie`
+```bash
+$(. /etc/os-release && echo "$VERSION_CODENAME")
+```
+Now lest install all the packages
+```bash
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+Now just check if everything is running!
+```bash
+sudo systemctl status docker
+```
+if it is not running then start docker
+```bash
+sudo systemctl start docker
+```
+
+Now test that docker works
+```bash
+sudo docker run hello-world
+```
 # Config
 
 ## qbittorrent
