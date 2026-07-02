@@ -39,7 +39,7 @@ Og meget mere.
 F-messen bliver holdt af selveste F-klubben.
 Nogle kender måske til os men her er lidt om hvad vi **står indenfor**, hvad vi **har opnået**, samt hvad vores **mål** er
 
-F-klubben 
+I maj 2026 fejrede F-klubben 50-års jubilæum, hvilket vi er meget stolte af. F-klubben har været voksene gennem alle de 50 år og 
 
 
 **F-Klubben** er en frivillig forening for studerende og ansatte med tilknytning til Institut for Datalogi. I maj 2026 fejrede vi 50-års jubilæum, og gennem fem årtier har vi skabt stærke rammer for både fagligt og socialt fællesskab. Med F-Messen bygger vi videre på den tradition ved at forbinde virksomheder med studerende på en nærværende og professionel måde.
