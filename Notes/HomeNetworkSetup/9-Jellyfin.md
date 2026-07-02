@@ -273,3 +273,16 @@ docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.cust
 
 docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d radarr
 ```
+
+### SONARR error
+```bash
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml stop sonarr
+
+docker rm -f sonarr
+
+docker image rm lscr.io/linuxserver/sonarr:latest
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml pull sonarr
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d sonarr
+```
