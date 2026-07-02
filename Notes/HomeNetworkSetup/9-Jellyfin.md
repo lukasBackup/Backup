@@ -240,6 +240,9 @@ an temporary password similar to this^
 192.168.1.172:8080
 ## Radarr 
 192.168.1.172:7878
+If you cannot login to the UI try to reinstall like the qbittorrent [[#RADARR error|Example Script]]
+
+
 
 Later: https://trash-guides.info/Radarr/
 
@@ -251,3 +254,22 @@ Later: https://trash-guides.info/Radarr/
 
 ## Jellyfin
 192.168.1.172:8096
+
+
+
+
+
+
+## SOURCES
+### RADARR error
+```bash
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml stop radarr
+
+docker rm -f radarr
+
+docker image rm lscr.io/linuxserver/radarr:latest
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml pull radarr
+
+docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d radarr
+```
