@@ -50,10 +50,27 @@ sudo systemctl enable ssh
 
 #### Configure firewall for ssh
 First install UFW tool
+```bash
+sudo apt install ufw
+``` 
+then set it up for ssh
+```bash
+sudo ufw allow ssh # COULD ALSO BE THE PORT! (22)
 
+sudo ufw enable
+```
+Then find the ip address
+```bash
+ip address
+```
+and then on a new pc login using jello
+```ssh
+ssh jello@192.168.1.???
+``` 
+This will make it easiere to just copy commands that is mostly important when we install docker!
 ## Install docker
 https://docs.docker.com/engine/install/debian/#install-using-the-repository
-
+you need to look for this configur
 
 # Config
 
