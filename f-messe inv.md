@@ -54,10 +54,10 @@ Se stemningen her: https://fklub.dk/messetrailer
 
 F-messen blev skabt sidste år med står success.
 - Der kom over 250 deltager
+### studerendes egen oplevelse
+- Samlingen mellem fredagsfranskbrød og messe passede godt sammen
 - 
 
-F-Messen er vores målrettede efterårsevent, hvor fokus er dialog, relationer og kvalitet i mødet mellem mennesker.  
-I får en central standplacering, 2 minutters scenetid i auditoriet og direkte adgang til studerende, der er nysgerrige på praktik, studiejob, projektsamarbejder og karriereveje.
 
 
 
