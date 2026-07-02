@@ -230,6 +230,11 @@ docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.cust
 docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d qbittorrent
 ```
 
+### qbittorrent UI config
+username **admin**
+password **XwfC6kfc6**
+an temporary password similar to this^
+
 
 ## SABnzbd (Maybe Later)
 192.168.1.172:8080
