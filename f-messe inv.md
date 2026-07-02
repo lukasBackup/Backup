@@ -52,7 +52,7 @@ F-messen blev skabt sidste år med står success.
 - Der kom over 250 deltager
 ### studerendes egen oplevelse
 - Samlingen mellem fredagsfranskbrød og messe passede godt sammen
-- 
+- ...
 
 
 [INDSÆT BILLEDE 2 HER]
