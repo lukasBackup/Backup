@@ -7,11 +7,29 @@ sudo apt install cloud-guest-utils
 sudo growpart /dev/sda 1  
 sudo resize2fs /dev/sda1
 # Install
-## Get ISO
+## Build VM
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/debian-13-vm.sh)"
-Use ad
+Use advanged
+
+update and upgrade system
+```bash
+apt update
+apt upgrade
+```
+Update f
 ## Make user
+make an user called jello
+```bash
+adduser jello
+```
+It will ask for a password and information just make an password and press enter with the information steps.
 ### Setup SSH
+https://cyberpanel.net/blog/debian-enable-ssh
+Now setup ssh
+Install openssh-server
+```bash
+sudo apt install openssh-server -y
+```
 
 ## Install docker
 https://docs.docker.com/engine/install/debian/#install-using-the-repository
