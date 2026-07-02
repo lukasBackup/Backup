@@ -6,7 +6,7 @@ Vi er en frivillig studenterforening på institut for datalogi ved Aalborg Unive
 
 Under messen vil der være muligt at møde: 
 - Andre viksomheder
-- Studerende
+- Studerende (1100 på Cassiopeia) 
 - AAU ansatte
 Alle sammen med interesse for IT, teknologi og fremtidens løsninger, **ligesom jer!**
 
@@ -53,7 +53,8 @@ Vores mål er at styrke studiemiljøet og skabe stærke forbindelser mellem stud
 Se stemningen her: https://fklub.dk/messetrailer
 
 F-messen blev skabt sidste år med står success.
-
+- Der kom over 250 deltager
+- 
 
 F-Messen er vores målrettede efterårsevent, hvor fokus er dialog, relationer og kvalitet i mødet mellem mennesker.  
 I får en central standplacering, 2 minutters scenetid i auditoriet og direkte adgang til studerende, der er nysgerrige på praktik, studiejob, projektsamarbejder og karriereveje.
