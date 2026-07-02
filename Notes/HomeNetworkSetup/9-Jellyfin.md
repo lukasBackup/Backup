@@ -7,6 +7,9 @@
 ## Build VM
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/debian-13-vm.sh)"
 Use advanged
+Set machine id 
+Disk size: 750gb
+RAM: 8192mb
 
 update and upgrade system
 ```bash
