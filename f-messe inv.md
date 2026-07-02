@@ -1,7 +1,14 @@
 Kære [Virksomhedsnavn]
 
-Vi vil gerne invitere jer til vores 2026 F-messe.
-Vi er en frivillig studenterforening på institut for datalogi ved Aalborg Universitet
+Vi vil gerne invitere jer til vores F-Messe 2026 - Aalborg.
+Vi er en frivillig studenterforening på institut for datalogi ved Aalborg Universitet, vi arbejder for at skabe stærke forbindelser mellem studerende og erhvervsliv, samt skubbe studerende mod et fantastisk studieliv og en god fremtid.
+
+Under messen vil der være muligt at møde: 
+- Andre viksomheder
+- Studerende
+- AAU ansatte
+Alle sammen med interesse for IT ligesom jer!
+
 
 Vi er en frivillig studenterforening på Institut for Datalogi ved Aalborg Universitet, og vi arbejder for at skabe stærke forbindelser mellem studerende og erhvervsliv. Derfor vil vi gerne invitere jer til at deltage i **F-Messe 2026 – Aalborg**: et levende mødested for virksomheder, studerende og ansatte med fælles interesse for IT, teknologi og fremtidens løsninger.
 
