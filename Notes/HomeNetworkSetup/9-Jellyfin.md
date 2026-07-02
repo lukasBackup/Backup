@@ -196,9 +196,16 @@ just go to [[#grow disksize]] and do that step
 
 
 # Config
-
+https://yams.media/config
 ## qbittorrent
-192.168.1.172:8081
+https://yams.media/config/qbittorrent/
+192.168.1.???:8081
+First lets check the vpn connection
+```bash
+yams check-vpn
+```
+
+
 
 ## SABnzbd (Maybe Later)
 192.168.1.172:8080
