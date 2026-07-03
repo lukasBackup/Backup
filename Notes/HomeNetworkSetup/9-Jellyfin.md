@@ -312,3 +312,11 @@ docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.cust
 
 docker compose -f /opt/yams/docker-compose.yaml -f /opt/yams/docker-compose.custom.yaml up -d bazarr
 ```
+
+
+Clear Existing Cache
+`sudo sync && echo 3 | sudo tee /proc/sys/vm/drop_caches`
+
+Run this command to immediately double the cache eviction pressure:
+`sudo sysctl -w vm.vfs_cache_pressure=200`
+`echo "vm.vfs_cache_pressure=200" | sudo tee -a /etc/sysctl.conf`
