@@ -10,7 +10,7 @@ First go to [oracle.com/cloud/free](https://oracle.com/cloud/free)
     - Storage: 50GB boot volume
     - Network: Create new VCN or use default
     - Public IP: **YES** 
-    - SSH Key: Generate or use your own
+    - SSH Key: use the ssh key we have
 - Click Create
 ## Configure firewall
 Go to VCN then Virtual Cloud Networks
@@ -26,3 +26,15 @@ Destination Port: 443 (for future nginx)
 Now we need get an ip address (138.3.245.0 for me)
 We will use SSH to login to it
 because its an ubuntu machine the username is `ubuntu`
+
+```bash
+ssh ubuntu@ipaddr
+ssh ubuntu@138.3.245.0
+```
+# Opnsense
+We now install the tailscale plugin on [[4-opnsense|opnsense]]
+
+# install headscale
+go to the proxmox server. 
+locate the node (pve) -> shell
+then use proxmox helper script (bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/headscale.sh)") to install the headsc
