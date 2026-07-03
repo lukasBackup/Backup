@@ -37,4 +37,19 @@ We now install the tailscale plugin on [[4-opnsense|opnsense]]
 # install headscale
 go to the proxmox server. 
 locate the node (pve) -> shell
-then use proxmox helper script (bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/headscale.sh)") to install the headsc
+then use proxmox helper script (bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/headscale.sh)") to install the headscale service
+
+then go to the container and update the system
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+
+Then check the if headscale service is running
+```bash
+sudo systemctl status headscale
+# ELSE START IT
+sudo systemctl start headscale
+sudo systemctl enable headscale
+```
+
+
