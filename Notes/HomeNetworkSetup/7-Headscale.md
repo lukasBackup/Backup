@@ -273,19 +273,25 @@ tailscale up --advertise-routes=192.168.1.0/24 --login-server http://138.3.245.0
 ```
 
 The find he route on the routes list
-```bash
+```bash```bash
 sudo headscale routes list
 ```
-
-and enable it
-```bash
 sudo headscale nodes list-routes
 ```
 
-To check all machines use 
+then approve it
 ```bash
-sudo headscale nodes list
+sudo headscale nodes approve-routes --identifier 2 --routes 192.168.1.0/24
 ```
+
+Then when you login on a new machine do
+```bash
+sudo tailscale up --login-server=http://138.3.245.0:8080 --operator=lukas --accept-routes
+```
+
+# Logout
+You can get the applet very easy but just so you know if you need to use the commands do not use logout. It will destroy your section and you need to login from the begin again
+use `tailscale down` instead
 
 # SOURCES
 ## Config.yaml
