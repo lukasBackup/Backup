@@ -108,16 +108,31 @@ sudo systemctl daemon-reload
 sudo systemctl enable headscale-tunnel
 ```
 
+# ssh key headscaleVM
+Generate the key for headscale tunnel service
+```bash 
+sudo -u headscale ssh-keygen -t ed25519 -f /var/lib/headscale/.ssh/id_ed25519 -N 
+```
+
+Then you need to copy the the .pub file content with you.
+```bash 
+sudo cat /var/lib/headscale/.ssh/id_ed25519.pub
+```
+
 # Oracle VPS get ssh
 now lets setup an ssh user on to control the ssh tunnel
 ```bash
 sudo useradd -m -s /bin/false tunnel
 ```
-```
-# Create .ssh directory
+
+now lets make the `.ssh` directory for the user `tunnel`
+```bash
 sudo mkdir -p /home/tunnel/.ssh
 sudo chmod 700 /home/tunnel/.ssh
+```
 
+Now add the generated public ssh key for [[#ssh key headscaleVM|headscale VM]]
+```bash
 # Add your Headscale VM's public SSH key
 # (Or generate a new key pair)
 sudo nano /home/tunnel/.ssh/authorized_keys
