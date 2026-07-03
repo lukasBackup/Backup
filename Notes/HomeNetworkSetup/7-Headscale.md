@@ -169,9 +169,32 @@ sudo chmod 600 /home/tunnel/.ssh/authorized_keys
 sudo chown -R tunnel:tunnel /home/tunnel/.ssh
 ```
 
+## Check ssh parameters
+Now lest make sure that the settings look right. 
+In the file `sshd_config` check these parameters is as described below
+```bash
+sudo nano /etc/ssh/sshd_config --->
+    
+GatewayPorts yes
+AllowTcpForwarding yes
+PermitOpen any
+```
+
+If they look different change them and restart the service.
+```bash
+sudo systemctl restart sshd
+```
 
 
-
+#
+Test if the we can connect to the VPS
+```bash
+curl http://localhost:8080/api/v1/server/health
+```
+We should get an:
+```bash
+Unauthorized
+```
 
 
 
