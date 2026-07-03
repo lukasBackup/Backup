@@ -13,6 +13,26 @@ First go to [oracle.com/cloud/free](https://oracle.com/cloud/free)
     - SSH Key: use the ssh key we have
 - Click Create
 ## Configure firewall
+1. Go to **Networking → Virtual Cloud Networks**
+2. Click your VCN name
+3. Click **Security Lists**
+4. Click the security list name
+5. Scroll to **Ingress Rules**
+
+**You should see:**
+- Protocol: TCP
+- Source: 0.0.0.0/0
+- Destination Port: 8080
+
+**If it's not there, add it:**
+- Click **Add Ingress Rules**
+- Protocol: TCP
+- Source CIDR: 0.0.0.0/0
+- Destination Port: 8080
+- Description: Headscale
+
+
+
 Go to VCN then Virtual Cloud Networks
 Select the VCN for the machine you just build
 then go to security lists and add an ingress rule
@@ -185,22 +205,35 @@ If they look different change them and restart the service.
 sudo systemctl restart sshd
 ```
 
+# Setup firewall directly on VPS
+First check the iptabel
+it will reject port `8080`so we need to fix that
+```bash
+sudo iptables -L -n
+```
 
-#
+Add an accept rule for port `8080`
+```bash
+sudo iptables -I INPUT 5 -p tcp --dport 8080 -j ACCEPT
+```
+
+
+# Test headscale connection
 Test if the we can connect to the VPS
 ```bash
-curl http://localhost:8080/api/v1/server/health
+curl http://138.3.245.0:8080/api/v1/server/health
 ```
 We should get an:
 ```bash
 Unauthorized
 ```
 
+Try do the same thing on yout laptop
+```
+curl http://138.3.245.0:8080/api/v1/server/health
+```
 
-
-
-
-
+You should get the same thing
 
 
 
