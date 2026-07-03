@@ -124,6 +124,27 @@ We need to add the the VPS as an known ssh host
 sudo -u headscale ssh-keyscan -t ed25519 138.3.245.0 >> /var/lib/headscale/.ssh/known_hosts
 ```
 
+## Permissions
+Make sure that the headscale user has full access to that folder
+```bash
+sudo chmod 600 /var/lib/headscale/.ssh/id_ed25519
+sudo chown headscale:headscale /var/lib/headscale/.ssh/id_ed25519
+sudo chown -R headscale:headscale /var/lib/headscale/.ssh
+```
+
+Make sure that the headscale user can access the home directory
+```bash
+sudo chmod 700 /var/lib/headscale
+sudo chown headscale:headscale /var/lib/headscale
+```
+
+Now restart all the services 
+```bash
+sudo systemctl daemon-reload
+sudo systemctl restart headscale-tunnel
+sudo systemctl status headscale-tunnel
+```
+
 # Oracle VPS get ssh
 now lets setup an ssh user on to control the ssh tunnel
 ```bash
