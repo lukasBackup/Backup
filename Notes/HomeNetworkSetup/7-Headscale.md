@@ -114,9 +114,14 @@ Generate the key for headscale tunnel service
 sudo -u headscale ssh-keygen -t ed25519 -f /var/lib/headscale/.ssh/id_ed25519 -N 
 ```
 
-Then you need to copy the the .pub file content with you.
+Then you need to copy the the .pub file content with you. We need this later!
 ```bash 
 sudo cat /var/lib/headscale/.ssh/id_ed25519.pub
+```
+
+We need to add the the VPS as an known ssh host
+```bash
+sudo -u headscale ssh-keyscan -t ed25519 138.3.245.0 >> /var/lib/headscale/.ssh/known_hosts
 ```
 
 # Oracle VPS get ssh
@@ -132,11 +137,13 @@ sudo chmod 700 /home/tunnel/.ssh
 ```
 
 Now add the generated public ssh key for [[#ssh key headscaleVM|headscale VM]]
+We paste the generated key into the `authorized_keys` file
 ```bash
-# Add your Headscale VM's public SSH key
-# (Or generate a new key pair)
 sudo nano /home/tunnel/.ssh/authorized_keys
-# Paste the public key from your Headscale VM
+```
+
+Then make the tunnel user full access to the file with both write and read access
+```bash
 sudo chmod 600 /home/tunnel/.ssh/authorized_keys
 sudo chown -R tunnel:tunnel /home/tunnel/.ssh
 ```
