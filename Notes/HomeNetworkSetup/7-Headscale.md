@@ -293,6 +293,8 @@ sudo tailscale up --login-server=http://138.3.245.0:8080 --operator=lukas --acce
 You can get the applet very easy but just so you know if you need to use the commands do not use logout. It will destroy your section and you need to login from the begin again
 use `tailscale down` instead
 
+# Setup applet
+
 # SOURCES
 ## Config.yaml
 ```yaml
