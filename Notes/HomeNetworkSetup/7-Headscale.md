@@ -83,8 +83,8 @@ Create a script to maintain the tunnel
 sudo nano /etc/systemd/system/headscale-tunnel.service
 ```
 
-in here paste this:
-```
+in here paste this, (replace the 138.3.245.0 with your vps server):
+```ini
 [Unit]
 Description=SSH Tunnel to Oracle VPS for Headscale
 After=network.target
@@ -102,7 +102,29 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
+Now enable it
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable headscale-tunnel
+```
 
+# Oracle VPS get ssh
+now lets setup an ssh user on to control the ssh tunnel
+```bash
+sudo useradd -m -s /bin/false tunnel
+```
+```
+# Create .ssh directory
+sudo mkdir -p /home/tunnel/.ssh
+sudo chmod 700 /home/tunnel/.ssh
+
+# Add your Headscale VM's public SSH key
+# (Or generate a new key pair)
+sudo nano /home/tunnel/.ssh/authorized_keys
+# Paste the public key from your Headscale VM
+sudo chmod 600 /home/tunnel/.ssh/authorized_keys
+sudo chown -R tunnel:tunnel /home/tunnel/.ssh
+```
 
 
 
