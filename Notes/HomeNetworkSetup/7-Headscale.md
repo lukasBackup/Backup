@@ -261,9 +261,31 @@ Then go to your laptop and run
 tailscale up --login-server http://138.3.245.0:8080
 ```
 
+If you do the same on the other devices to install more devices to the users
+if you want to use a whole subnet add this to yhe login server
+```bash
+--advertise-routes=192.168.1.0/24
+```
 
+So it looks like this
+```bash
+tailscale up --advertise-routes=192.168.1.0/24 --login-server http://138.3.245.0:8080
+```
 
+The find he route on the routes list
+```bash
+sudo headscale routes list
+```
 
+and enable it
+```bash
+sudo headscale nodes list-routes
+```
+
+To check all machines use 
+```bash
+sudo headscale nodes list
+```
 
 # SOURCES
 ## Config.yaml
