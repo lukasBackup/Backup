@@ -57,18 +57,50 @@ go to the configuration file
 sudo nano /etc/headscale/config.yaml
 ```
 paste the [[#Config.yaml]] into this file!
-the only thing that is acturly changed is just:
+
+the only thing that is actually changed is just:
 ```yaml
 #server_url: http://127.0.0.1:8080
 server_url: http://138.3.245.0:8080
 ```
-make sure t
+
+Then restart the headscale service
+```bash
+sudo systemctl restart headscale
+```
 
 
+## setup ssh tunnel
+this tunnel is the connection between the VPS on oracle and the headscale server.
+we need to be sure that the tunnel always is up
 
+```bash
+sudo apt install autossh -y
+```
 
+Create a script to maintain the tunnel
+```bash
+sudo nano /etc/systemd/system/headscale-tunnel.service
+```
 
+in here paste this:
+```
+[Unit]
+Description=SSH Tunnel to Oracle VPS for Headscale
+After=network.target
+StartLimitInterval=600
+StartLimitBurst=3
 
+[Service]
+Type=simple
+User=headscale
+ExecStart=/usr/lib/autossh/autossh -M 0 -N -o "ServerAliveInterval 30" -o "ServerAliveCountMax 3" -i /var/lib/headscale/.ssh/id_ed25519 -R 8080:localhost:8080 tunnel@138.3.245.0
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+```
 
 
 
