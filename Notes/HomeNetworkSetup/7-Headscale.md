@@ -217,6 +217,11 @@ Add an accept rule for port `8080`
 sudo iptables -I INPUT 5 -p tcp --dport 8080 -j ACCEPT
 ```
 
+We now need to make sure that the rule does not get removed.
+```bash
+sudo apt install iptables-persistent -y
+sudo iptables-save | sudo tee /etc/iptables/rules.v4
+```
 
 # Test headscale connection
 Test if the we can connect to the VPS
@@ -235,9 +240,26 @@ curl http://138.3.245.0:8080/api/v1/server/health
 
 You should get the same thing
 
+# Create users
+On the headscale VM use the create users command to create a user.
+```bash
+sudo headscale users create myfamily
+```
 
+it will get the id 1 you can check it at:
+```bash
+sudo headscale users list
+```
 
+Lets add an machine to that
+```bash
+sudo headscale preauthkey create --user 1 --reusable --expiration 24h
+```
 
+Then go to your laptop and run
+```bash
+tailscale up --login-server http://138.3.245.0:8080
+```
 
 
 
