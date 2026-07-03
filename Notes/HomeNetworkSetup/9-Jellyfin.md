@@ -320,3 +320,10 @@ Clear Existing Cache
 Run this command to immediately double the cache eviction pressure:
 `sudo sysctl -w vm.vfs_cache_pressure=200`
 `echo "vm.vfs_cache_pressure=200" | sudo tee -a /etc/sysctl.conf`
+
+
+
+
+# Uniqify jellyfin
+https://www.grevsen.dk/
+https://iptv-org.github.io/iptv/index.m3u
