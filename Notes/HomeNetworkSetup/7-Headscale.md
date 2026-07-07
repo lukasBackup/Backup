@@ -13,24 +13,12 @@ First go to [oracle.com/cloud/free](https://oracle.com/cloud/free)
     - SSH Key: use the ssh key we have
 - Click Create
 ## Configure firewall
+Punktform 
 1. Go to **Networking → Virtual Cloud Networks**
 2. Click your VCN name
 3. Click **Security Lists**
 4. Click the security list name
 5. Scroll to **Ingress Rules**
-
-**You should see:**
-- Protocol: TCP
-- Source: 0.0.0.0/0
-- Destination Port: 8080
-
-**If it's not there, add it:**
-- Click **Add Ingress Rules**
-- Protocol: TCP
-- Source CIDR: 0.0.0.0/0
-- Destination Port: 8080
-- Description: Headscale
-
 
 
 Go to VCN then Virtual Cloud Networks
