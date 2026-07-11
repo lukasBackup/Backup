@@ -288,6 +288,12 @@ Install using script:
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
 
+Test this:
+```bash
+ls -l /dev/net/tun
+```
+If nothing appears go down to [[#errors]]
+
 ## errors:
 ```bash
 root@vaultwarden:~# tailscale up --login-server=http://138.3.245.0:8080
@@ -338,6 +344,15 @@ features: nesting=1
 then reboot the machine:
 ```bash
 pct reboot 102
+```
+Go back to the container and restart it:
+```bash
+systemctl start tailscaled 
+systemctl status tailscaled
+```
+Then you can connect to the tail-network 
+```bash
+tailscale up \ --login-server=http://138.3.245.0:8080
 ```
 
 
