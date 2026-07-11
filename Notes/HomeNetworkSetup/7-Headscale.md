@@ -352,7 +352,7 @@ systemctl status tailscaled
 ```
 Then you can connect to the tail-network 
 ```bash
-tailscale up \ --login-server=http://138.3.245.0:8080
+tailscale up --login-server=http://138.3.245.0:8080
 ```
 
 
