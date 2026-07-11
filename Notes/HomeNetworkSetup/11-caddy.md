@@ -1,18 +1,8 @@
-```bash
-sudo iptables -S
-sudo iptables -L -n -v
-sudo ufw status verbose
-```
+config file.
+connect techniumdns to caddy.
+headscale set dns as caddy
+restart all connections
 
-```bash
-sudo iptables -I INPUT 1 -p tcp --dport 80 -j ACCEPT
-```
-
-```bash
-sudo iptables -I INPUT 1 -p tcp --dport 443 -j ACCEPT
-```
-
-Enable on oracle
 
 
 
