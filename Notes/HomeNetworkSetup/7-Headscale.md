@@ -308,7 +308,7 @@ Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Start request repeat
 Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Failed with result 'exit-code'.
 Jul 11 15:12:21 vaultwarden systemd[1]: Failed to start tailscaled.service - Tailscale node agent.
 ```
-
+This is propperly because 
 
 # Setup applet
 
