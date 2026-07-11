@@ -282,6 +282,34 @@ sudo tailscale up --login-server=http://138.3.245.0:8080 --operator=lukas --acce
 You can get the applet very easy but just so you know if you need to use the commands do not use logout. It will destroy your section and you need to login from the begin again
 use `tailscale down` instead
 
+# Tailscale on all machines
+Install using script:
+```bash
+curl -fsSL https://tailscale.com/install.sh | sh
+```
+
+## errors:
+```bash
+root@vaultwarden:~# tailscale up --login-server=http://138.3.245.0:8080
+failed to connect to local tailscaled; it doesn't appear to be running (sudo systemctl start tailscaled ?)
+root@vaultwarden:~# sudo systemctl status tailscaled
+× tailscaled.service - Tailscale node agent
+     Loaded: loaded (/usr/lib/systemd/system/tailscaled.service; enabled; preset: enabled)
+     Active: failed (Result: exit-code) since Sat 2026-07-11 15:12:21 CEST; 1min 0s ago
+   Duration: 287ms
+ Invocation: 3ed896c9c4ab46b5bdb7849acb743701
+       Docs: https://tailscale.com/docs/
+    Process: 62980 ExecStart=/usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailsc>
+    Process: 63015 ExecStopPost=/usr/sbin/tailscaled --cleanup (code=exited, status=0/SUCCESS)
+   Main PID: 62980 (code=exited, status=1/FAILURE)
+
+Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Scheduled restart job, restart counter is at 5.
+Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Start request repeated too quickly.
+Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Failed with result 'exit-code'.
+Jul 11 15:12:21 vaultwarden systemd[1]: Failed to start tailscaled.service - Tailscale node agent.
+```
+
+
 # Setup applet
 
 # SOURCES
