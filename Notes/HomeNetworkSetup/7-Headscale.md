@@ -308,7 +308,38 @@ Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Start request repeat
 Jul 11 15:12:21 vaultwarden systemd[1]: tailscaled.service: Failed with result 'exit-code'.
 Jul 11 15:12:21 vaultwarden systemd[1]: Failed to start tailscaled.service - Tailscale node agent.
 ```
-This is propperly because 
+This is propperly because tun is not available on the linux container. to enable we need to go to the node (pve)
+Then make sure to check if tun exists:
+```bash
+ls -l /dev/net/tun
+```
+You should see something if nothing appears do this:
+```bash
+modprobe tun
+```
+
+Then find the CTID of the machine:
+```bash
+pct list
+```
+Mine was 102.
+
+then go into the config of that machine.
+```bash
+nano /etc/pve/lxc/102.conf
+```
+
+and add these lines if not already there:
+```bash
+lxc.cgroup2.devices.allow: c 10:200 rwm
+lxc.mount.entry: /dev/net/tun dev/net/tun none bind,create=file
+features: nesting=1
+```
+then reboot the machine:
+```bash
+pct reboot 102
+```
+
 
 # Setup applet
 
