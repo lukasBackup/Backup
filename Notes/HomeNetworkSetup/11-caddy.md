@@ -6,6 +6,9 @@ sudo ufw status verbose
 
 ```bash
 sudo iptables -I INPUT 1 -p tcp --dport 80 -j ACCEPT
+```
+
+```bash
 sudo iptables -I INPUT 1 -p tcp --dport 443 -j ACCEPT
 ```
 
