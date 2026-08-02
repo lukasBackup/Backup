@@ -9,7 +9,6 @@
 | NPM                 | lukaslaebel@gmail.com    | Gcb42bmj                         |
 | Technitium          | admin                    | Gcb42bmj                         |
 | vaultwarden         | lukaslaebel@gmail.com    | ??Gcb42bmj!!                     |
-| stalwart            | admin@lukasleander.dk    | FVSHqXZu8XTTGTMC                 |
 | Alpine              | ssh backup@192.168.1.171 | Default SSH key                  |
 | yams (terminal)     | jello                    | Gcb42bmj                         |
 | qbittorrent         | admin                    | Xbd7vsgqt -> Gcb42bmj            |
@@ -22,3 +21,4 @@
 | Indexer: milkie     | jelloMan                 | Gcb42bmj                         |
 | Indexer: 3dtorrents | JelloMan                 | Gcb42bmj                         |
 | Indexer: Speedapp   | jelloBoys                | Gcb42bmj                         |
+|                     |                          |                                  |
