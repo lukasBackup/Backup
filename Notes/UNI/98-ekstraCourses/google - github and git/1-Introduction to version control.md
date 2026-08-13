@@ -1,6 +1,6 @@
-## Before [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|version control]]
-[[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]] secures the development of and application, by holding history of your code. You can always fall back to old code if something is wrong. Likewise you can follow along what changes and what could be the issues or see who made the changes.
-### Without [[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]]
+## Before [[UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|version control]]
+[[UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]] secures the development of and application, by holding history of your code. You can always fall back to old code if something is wrong. Likewise you can follow along what changes and what could be the issues or see who made the changes.
+### Without [[UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*VCS - Version Control Systems*|VCS]]
 - Keeping copies
 	- A way to keep all version and hold your own version control is by having multible copies of your project where it worked or just the development of it. This can easily get confusing and fill up your computer.
 - Difference between files
@@ -60,7 +60,7 @@ There are two main types of version control systems:
     - Example: **Subversion (SVN)**
     - Pros: Simple setup, clear history.
     - Cons: Single point of failure, limited offline work.
-2. **Distributed VCS ([[Git-Backup-notes/UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*DVCS*|DVCS]])**
+2. **Distributed VCS ([[UNI/1_main/Vigtige Termer/2-Vigtige_Termer#*DVCS*|DVCS]])**
     - Each user has a full copy of the repository, including the complete history.
     - Example: **Git**, **Perforce (Helix Core)**
     - Pros: Faster operations, offline access, better branching.
