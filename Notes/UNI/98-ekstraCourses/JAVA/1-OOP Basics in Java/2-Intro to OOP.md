@@ -47,3 +47,7 @@ You can operate the TV using an remote (turn on and off). But you do not need to
 This is encapsulation. You act with the remote to the external parts while the internal process is hidden to you.
 
 # [[Vigtige Termer/2-Vigtige_Termer#*Polymorphism*|Polymorphism]]
+Polymorphism allows objects to be treated as instences of its parent class, this means that objects can be accessed from the same interface. It also lets one method act with multible types of objects
+
+## Ex Rocket, helicopter
+An example could be that an helicopter and an rocket have the same method called fly. 
