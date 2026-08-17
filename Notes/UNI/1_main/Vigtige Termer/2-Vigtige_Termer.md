@@ -453,6 +453,11 @@ tekst her
 ****
 ## E
 ****
+#### *Encapsulation*
+#OOP #coding
+Text here
+
+****
 #### *Enum*
 #coding
 An _enum_ (short for _enumeration_) is a user-defined data type in many programming languages that consists of a set of named integer constants. Each name in the enum is associated with a specific integer value, typically starting from 0 by default unless otherwise specified. Enums are useful for improving the readability, maintainability, and clarity of code by allowing developers to use meaningful names instead of arbitrary numbers when representing a fixed set of related values.
@@ -664,6 +669,11 @@ tekst her
 ****
 #### *Induction*
 #DTG #Proof #coding
+
+****
+#### *inheritence*
+#OOP #coding 
+text here
 
 ****
 
@@ -920,7 +930,7 @@ def function(parameter)
 
 [[3-Normal forms (4.4)|See also ]]
 
-****-
+****
 #### *PDNF - Principal Disjunctive Normal form*
 #DTG 
 
@@ -952,6 +962,11 @@ printf("%d\n", *p); // Output: 10 (value at address p is 10)
 ```
 - `p` is a pointer to an `int`, storing the address of `x`.
 - `*p` dereferences the pointer, giving access to the value at that address—namely `10`.[^2]
+
+****
+#### *Polymorphism*
+#OOP #coding 
+Text here
 
 ****
 ## Q
