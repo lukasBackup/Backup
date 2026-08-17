@@ -83,5 +83,10 @@ These methods defines the class behavior by:
 - providing functionalities to the class
 - Define how to perform an certan task
 
-## E-book class
-This could be an inheritence class that inherit the book class properties
+## [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inheritence]], [[Vigtige Termer/2-Vigtige_Termer#*Encapsulation*|Encapsulation]], [[Vigtige Termer/2-Vigtige_Termer#*Polymorphism*|Polymorphism]]
+### [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inheritence]]
+An example of inheritence could be an E-book class could that inherit the book class properties
+### [[Vigtige Termer/2-Vigtige_Termer#*Encapsulation*|Encapsulation]]
+Here this could protect sensitive data like passwords, define private properties and provide controlled access
+### [[Vigtige Termer/2-Vigtige_Termer#*Polymorphism*|Polymorphism]]
+Polymorphism could enable different object to share an common interface like a payment method interface
