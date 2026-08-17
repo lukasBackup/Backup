@@ -64,7 +64,15 @@ with properties such as:
 - Title
 - Auther 
 - Price
+### Methods
+An method to **display books details**
+An method to **apply an discount**
 ## Customer class
 This serves as the general blueprint for the customer that looks for an book.
 With the properties such as:
-- N
+- Name
+- Email
+- Address
+### Methods
+An method could **create an account**
+An method could **Process an Order**
