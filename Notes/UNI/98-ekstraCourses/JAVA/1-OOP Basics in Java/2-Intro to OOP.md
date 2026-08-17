@@ -58,6 +58,7 @@ While when the rocket calls the fly method it uses its engines to then launch in
 Even though they have the same method each behave differently. based on its type.
 
 # Understand using bookstore example
+
 ## Book class
 This serves as the general blueprint for all books
 with properties such as:
@@ -76,3 +77,11 @@ With the properties such as:
 ### Methods
 An method could **create an account**
 An method could **Process an Order**
+
+## Each metod
+These methods defines the class behavior by:
+- providing functionalities to the class
+- Define how to perform an certan task
+
+## E-book class
+This could be an inheritence class that inherit the book class properties
