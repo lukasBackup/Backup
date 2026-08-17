@@ -665,7 +665,8 @@ tekst her
 #### *Induction*
 #DTG #Proof #coding
 
-****-
+****
+
 #### *Initializing*
 #coding #python
 To give an initial value to a variable
