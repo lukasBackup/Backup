@@ -39,3 +39,11 @@ If we take the car example an tree could look like this:
 The car class can build sub classes like {Electric car, Sports car}. Where the sub classes have their own properties while also inheriting the properties from the paraent class. 
 
 # [[Vigtige Termer/2-Vigtige_Termer#*Encapsulation*|Encapsulation]]
+Encapsulation is the act of bundling an class data and methods into an single unit, the unit is typically an class.
+What makes it special is that it hides the external details and only exposes the nesserarry information.
+## Ex. TV
+You can operate the TV using an remote (turn on and off). But you do not need to know how the TV works inside, how the screen displays image or how the inferred light works.
+
+This is encapsulation. You act with the remote to the external parts while the internal process is hidden to you.
+
+# [[Vigtige Termer/2-Vigtige_Termer#*Polymorphism*|Polymorphism]]
