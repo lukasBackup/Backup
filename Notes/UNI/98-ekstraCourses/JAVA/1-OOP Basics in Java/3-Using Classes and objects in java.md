@@ -14,6 +14,15 @@ public class Car {
 	String model;
 	int year;
 	// Methods to display car information
-	
+	void displayInfo() {
+		system.out.println("Car model" + model);
+		system.out.println("Car Color" + color);
+		system.out.println("Car year" + year);
+	}
 }
 ```
+This blueprint will be able to make multiple car objects.
+They can each have unque attributes but share the same behaivor.
+
+# Subclass
+An subclass [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inherits]] properties and methods from the parentclass/superclass
