@@ -34,13 +34,22 @@ An class describing Dog can [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inhe
 > [!definition] Object
 > An object is an instance of a class created when memory is allocaed based on the class defintion. The object is made using class as a blueprint for the object where each attribute in the class can have its unique value.
 
-An example of an object can look like this:
+An example of an object can look like this. The class `Car()` is defined above ([[#Illutration of an class|carClass]]):
 ```java
 public class Main {
 	public static void main(String[], args) {
 		// creating an object of the car class
 		Car myCar = new Car();
-		// assign values to the 
+		// assign values to the objects attributes
+		myCar.color = "Red";
+		myCar.model = "Toyota";
+		myCar.year = 2020;
+		// display the car
+		myCar.displayInfo();
 	}
 }
 ```
+
+The code can be viewed this way:
+- Declaration
+	- Car m
