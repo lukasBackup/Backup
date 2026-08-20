@@ -68,3 +68,22 @@ These keywords controls the access; meaning it can control the visiablity and ac
 This helps in [[Vigtige Termer/2-Vigtige_Termer#*Encapsulation*|encapsulation]], and define how different parts of the program reacts.
 
 ## Public access modifiers
+The public access modifier allows elements and variables to be accessable from any other class and any other package. This makes it accessable from any part of the program.
+### Ex. 
+```java
+public class Car {
+	public String model;
+}
+```
+Now the variable model that can hold a string is accessable and modifiable from any part of the program regardlelss of the package it belongs to.
+
+## Private access modifers
+This modifier is the complete oppisite it allows restricted access to a element, so its only accessable within the same class.
+
+### Ex.
+```java
+public class Car {
+	private String color;
+	private void displayInfo()
+}
+```
