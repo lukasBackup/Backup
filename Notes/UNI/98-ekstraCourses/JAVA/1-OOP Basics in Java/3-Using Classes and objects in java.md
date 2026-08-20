@@ -25,4 +25,5 @@ This blueprint will be able to make multiple car objects.
 They can each have unque attributes but share the same behaivor.
 
 # Subclass
-An subclass [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inherits]] properties and methods from the parentclass/superclass
+An subclass [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inherits]] properties and methods from the parentclass/superclass. Subclasses allows then to make an new class from the parentclass with modified or new features.
+To make an subclass in java we use the extends keyword

@@ -896,7 +896,7 @@ Namespaces are essential for organizing code in large projects and for using lib
 ****
 #### *OOP - Object Oriented Programing*
 #coding #Cpp
-Object-Oriented Programming (OOP) is a programming paradigm that allows developers to structure their code around _objects_, which are instances of _classes_. A class serves as a blueprint for creating objects and encapsulates both data (attributes) and behavior (methods) relevant to a particular concept or functionality. This approach promotes reusability, scalability, and clearer code organization by modeling real-world entities and their interactions within the software.[^3]
+Object-Oriented Programming (OOP) is a programming paradigm that allows developers to structure their code around _objects_, which are instances of _classes_. A class serves as a blueprint for creating objects and [[#*Encapsulation*|Encapsulate]] both properties (attributes) and behavior (methods) relevant to a particular concept or functionality. This approach promotes reusability, scalability, and clearer code organization by modeling real-world entities and their interactions within the software.[^3]
 
 _Sketch:_
 ![[Backup/Notes/BigPile/99_assets/Img/Pasted image 20250508193432.png]]
