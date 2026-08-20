@@ -84,6 +84,8 @@ This modifier is the complete oppisite it allows restricted access to a element,
 ```java
 public class Car {
 	private String color;
-	private void displayInfo()
+	private void displayColor() {
+		system.out.println("Car color is" + color);
+	}
 }
 ```
