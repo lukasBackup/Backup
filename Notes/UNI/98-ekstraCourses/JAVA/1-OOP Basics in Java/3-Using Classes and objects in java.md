@@ -52,4 +52,19 @@ public class Main {
 
 The code can be viewed this way:
 - Declaration
-	- Car m
+	- Car myCar
+		- Defines a reference value
+- Instatiation
+	- New Car()
+		- Creates a new object
+- Initialization
+	- Assigns values to the objects attibutes.
+- Method Call
+	- myCar.displayInfo()
+		- Prints the cars details
+
+# Access modifiers
+These keywords controls the access; meaning it can control the visiablity and accessablity of **Classes**, **methods** and **Variables**
+This helps in [[Vigtige Termer/2-Vigtige_Termer#*Encapsulation*|encapsulation]], and define how different parts of the program reacts.
+
+## Public access modifiers
