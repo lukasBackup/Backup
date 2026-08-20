@@ -27,3 +27,9 @@ They can each have unque attributes but share the same behaivor.
 # Subclass
 An subclass [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inherits]] properties and methods from the parentclass/superclass. Subclasses allows then to make an new class from the parentclass with modified or new features.
 To make an subclass in java we use the extends keyword
+## Ex. 
+An class describing Dog can [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inherit]] from a class called Animals.
+
+# Objects
+> [!definition] Object
+> An object is an instance of a class created when memory is allocaed based on the class definition.
