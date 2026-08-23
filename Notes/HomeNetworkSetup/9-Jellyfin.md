@@ -259,6 +259,19 @@ Later: https://trash-guides.info/Radarr/
 
 
 
+# ADD disk to VM
+find the disk 
+```bash
+lsblk
+``` 
+Then lokate the disk by ID
+```bash
+ls -l /dev/disk/by-id/
+```
+No need to mount just give the disk to the VM og LVM
+```bash
+qm set 100 -scsi1 /dev/disk/by-id/DISK_ID
+```
 
 ## SOURCES
 ### RADARR error
