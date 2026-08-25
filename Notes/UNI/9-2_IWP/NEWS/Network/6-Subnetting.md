@@ -9,11 +9,12 @@ Subnetting divides an IP network into smaller networks. Exams test:
 `/n` means **n bits are network bits**, remaining are host bits.
 
 ### Hosts per subnet (IPv4 quick formula)
+a way to find host bits is just by taken the full amount `32` and then subtract that from the number you need
 Hosts = `2^(host_bits) - 2`  
 (“-2” excludes network and broadcast addresses)
 
-Example: `/24` → host_bits = 8 → `2^8 - 2 = 254` usable hosts.
-
+Example: IPv4 `/24` -> `32 - 24 = 8` → host_bits = 8 → `2^8 - 2 = 254` usable hosts.
+Example: IPv6  `/40` -> `64 - 40 = 24` -> host_bits = `2^24 ~= 16M`  
 ## Common prefixes to memorize
 - `/24` → 255.255.255.0 → 254 hosts
 - `/25` → 255.255.255.128 → 126 hosts
