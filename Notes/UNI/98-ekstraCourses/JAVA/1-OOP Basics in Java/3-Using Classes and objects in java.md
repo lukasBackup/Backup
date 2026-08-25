@@ -90,4 +90,17 @@ public class Car {
 }
 ```
 
-### Protected modifier 
+## Protected access modifier
+THis modifier enables access within its own package and even access to subclasses outside the the package
+
+### Ex.
+```JAVA
+public class Car {
+	protected int year;
+	protected void displayYear() {
+		system.out.println("The year of the car is " + year);
+	}
+}
+```
+## Default access modifier
+If there is not 
