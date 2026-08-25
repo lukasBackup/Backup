@@ -357,4 +357,29 @@ public class Car {
 In this senario it allows the count to be shared by all cars while enabeling display method without creating an object.
 
 ## Final modifier
-This modifier ensures that the value cannot be changed and a method not b
+This modifier ensures that the value cannot be changed, a method not being overwritten and a class cannot be subclassed.
+
+```java
+public final class Vehicle {
+	final int maxSpeed = 120;
+	final void displayMaxSpeed() {
+		system.out.println("Max speed of Vehicle is " + maxSpeed);
+	}
+}
+```
+
+
+## Abstract modifer
+This modifier is used for classes and methods. They cannot be instantiated and require an extension.
+An abstract method must be implemented in an subclass.
+
+### Ex. 
+```java
+public abstract class Shape {
+	abstract void draw();
+}
+
+public class Circle extends Shape {
+	@Override
+}
+```
