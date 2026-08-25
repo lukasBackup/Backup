@@ -24,7 +24,7 @@ Example: IPv6  `/40` -> `64 - 40 = 24` -> host_bits = `2^24 ~= 16M`
 - `/29` → 255.255.255.248 → 6 hosts
 - `/30` → 255.255.255.252 → 2 hosts (often point-to-point)
 
-## Finding the subnet (quick method)
+## Finding the subnet
 For prefixes not on an octet boundary, find the **block size**:
 Block size = `256 - subnet_mask_octet`
 
