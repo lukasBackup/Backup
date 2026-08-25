@@ -337,4 +337,24 @@ The class now has control over how its internal data is modified.
 An non-access modifer is key words that gives extra details to an element and/or influence its behavier while ensuring access level remain unaffected.
 
 ## Static modifier
-This modifier implies that the member belongs to a class and not to instances. They 
+This modifier implies that the member belongs to a class and not to instances. They allow access without creating an object. An static variable is shared to all instances of a class.
+
+
+### Ex. 
+```java
+public class Car {
+	static int numbersOfCars = 0;
+	
+	public Car() {
+		numbersOfCars++;
+	}
+	static void displayCount() {
+		system.out.println("Total amount of cars" + numberOfCars);
+	}
+}
+```
+
+In this senario it allows the count to be shared by all cars while enabeling display method without creating an object.
+
+## Final modifier
+This modifier ensures that the value cannot be changed and a method not b
