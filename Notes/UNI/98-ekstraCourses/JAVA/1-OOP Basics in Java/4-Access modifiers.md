@@ -8,7 +8,7 @@ Java has four levels of access:
 | ----------- | ---------- | ------------ | ------------------------ | -------------- |
 | `public`    | YES        | YES          | YES                      | YES            |
 | `protected` | YES        | YES          | YES                      | NO             |
-| _default_   | YES        | YES          | NO                       | NO             |
+| `default`   | YES        | YES          | NO                       | NO             |
 | `private`   | YES        | NO           | NO                       | NO             |
 
 > **Important:** `protected` has some additional rules when accessed from a subclass in another package. In that case, access is through inheritance rather than through an arbitrary object reference.
@@ -21,7 +21,7 @@ The `public` access modifier provides the **widest level of access**.
 
 A `public` class, method, or variable can be accessed from **any other class**, including classes in different packages.
 
-### Example
+## Example
 
 ```java
 public class Car {
@@ -41,7 +41,7 @@ System.out.println(car.model);
 
 Because `model` is `public`, there are no access restrictions on it.
 
-### When to use `public`
+## When to use `public`
 
 Use `public` when something is intentionally meant to be part of the **public interface** of a class.
 
@@ -49,7 +49,7 @@ However, variables are usually **not** made public. Instead, they are commonly m
 
 ---
 
-## Private access modifier
+# Private access modifier
 
 The `private` access modifier provides the **most restricted level of access**.
 
@@ -57,7 +57,7 @@ A `private` member can only be accessed **from within the class where it is decl
 
 It cannot be directly accessed from another class, even if that class is in the same package.
 
-### Example
+## Example
 
 ```java
 public class Car {
@@ -82,7 +82,7 @@ car.color;
 
 The compiler will produce an error because `color` is private.
 
-### Using private with getters and setters
+## Using private with getters and setters
 
 A common way to access private variables is by using **getter** and **setter** methods.
 
@@ -114,14 +114,14 @@ This is a common example of **encapsulation**.
 
 ---
 
-## Protected access modifier
+# Protected access modifier
 
 The `protected` access modifier allows access:
 - Within the **same class**
 - Within the **same package**
 - From **subclasses**, even when the subclass is in another package
 
-### Example
+## Example
 
 ```java
 public class Car {
@@ -153,13 +153,13 @@ This is useful when you want a class and its subclasses to share certain functio
 
 ---
 
-## Default access modifier
+# Default access modifier
 
 Java also has a **default access level**. This is sometimes called **package-private** access.
 
 If you do not specify an access modifier, the member automatically gets default access.
 
-### Example
+## Example
 
 ```java
 public class Car {
@@ -177,7 +177,7 @@ Therefore, they have **default/package-private access**.
 
 They can be accessed from other classes **within the same package**, but not from classes in other packages.
 
-### Example
+## Example
 
 ```java
 // Same package
@@ -205,7 +205,7 @@ For **top-level classes**, Java only allows:
 - default/package-private
     
 
-### Public class
+## Public class
 
 ```java
 public class Car {
@@ -214,7 +214,7 @@ public class Car {
 
 A public class can be accessed from other packages.
 
-### Default class
+## Default class
 
 ```java
 class Car {
