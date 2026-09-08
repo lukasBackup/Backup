@@ -30,11 +30,25 @@ coding is not the important part of developing a software.
 You need to figure out how many tables you need, databases and so on.
 
 # types
-Tuple, so on
 
-| Formal term | Everyday term |
-| ----------- | ------------- |
-| Relation    | Table         |
-|             |               |
+| Formal term | Everyday term      |
+| ----------- | ------------------ |
+| Relation    | Table              |
+| Tuple       | Row / Record       |
+| Attribute   | Column / Field     |
+| Domain      | Value range / type |
+| Degree      | Number of columns  |
+| Cardinality | Number of rows     |
+# Key
 
-# degree and cardinality
+## Why do we need keys
+when talking about keys we realy mean identifiers in databases
+
+## Super keys
+> [!definition] Superkey
+> is any set of attributes that uniquely identifies a tuple in a realation
+> No two rows can share the same combination
+
+## Candidate key
+> [!definition] candidate key
+> is a minimal superkey - remove any single attribute from it and it stops being unique
