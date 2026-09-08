@@ -64,7 +64,7 @@ So we came to the conclusion that because the email anna.jensen@student.aau.dk w
 ## Exercise 3
 A classmate wrote the following two tables for tracking a company’s employees and departments, but made several mistakes. Find as many problems as you can in terms of the keys and integrity rules from the lecture and rewrite the statements to fix them.
 
-The 
+The one given
 ```sql
 CREATE TABLE Employee (
 	emp_id INTEGER ,
@@ -78,5 +78,41 @@ CREATE TABLE Department (
 	dept_name VARCHAR (100),
 	emp_id INTEGER,
 	FOREIGN KEY (emp_id) REFERENCES Employee (emp_id)
+);
+```
+
+The rewrite
+```sql
+CREATE TABLE Employee (
+	emp_id INTEGER PRIMARY KEY,
+	first_name VARCHAR(50) NOT NULL,
+	last_name VARCHAR(50) NOT NULL,
+	salary 
+);
+
+CREATE TABLE Department (
+	dept_id INTEGER PRIMARY KEY,
+	dept_name VARCHAR (100),
+	emp_id INTEGER,
+	FOREIGN KEY (emp_id) REFERENCES Employee (emp_id)
+);
+```
+
+
+
+
+```sql
+CREATE TABLE Department (
+    dept_id INTEGER PRIMARY KEY,
+    dept_name VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Employee (
+    emp_id INTEGER PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    salary DECIMAL(10,2),
+    dept_id INTEGER,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
 );
 ```
