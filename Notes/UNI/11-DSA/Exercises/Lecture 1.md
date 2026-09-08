@@ -33,5 +33,18 @@ SELECT programme_name, duration_years FROM programme WHERE duration_years >= 2 O
 ```
 3. List the first and last name of every student enrolled in the programme with programme_id = 1, together with the name of that programme (a first taste of JOIN – covered properly in Lecture 5).
 ```sql
-SELECT s.first_name, s.last_name FROM student s, programme p WHERE s.programme_id = 1;
+SELECT s.first_name, s.last_name, p.programme_name FROM student s, programme p WHERE s.programme_id = 1 AND p.programme_id = 1;
 ```
+
+## Exercise 2
+A few more questions against the same demo database, this time also touching INSERT and a constraint you have already met: uniqueness.
+1. Write an INSERT statement that adds a new student, Mette Poulsen
+(mette.poulsen@student.aau.dk, born 2003-05-20), enrolled in the “Computer Sci-
+ence” programme (programme_id = 2).
+```sql
+INSERT INTO student WHERE VALUE
+```
+2. List the name and duration (in years) of every programme that is shorter than 3 years,
+ordered alphabetically by programme name.
+3. Without running it, explain in one sentence why the following INSERT would be rejected
+by the database. Then run it yourself to check your answer.
