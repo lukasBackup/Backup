@@ -149,12 +149,20 @@ for a ready-to-use Docker setup).
 1. Write CREATE TABLE statements for the Author, Book, and Order tables from Exercise
 	```sql
 	CREATE TABLE Author (
-	
+		author_id INTEGER PRIMARY KEY,
+		name VARCHAR(50) NOT NULL,
+		age INTEGER NOT NULL,
+		
 	);
 	
 	CREATE TABLE Book (
+		book_id INTEGER PRIMARY KEY,
+		
+	);
 	
-	)
+	CREATE TABLE Order (
+		order_id INTEGER PRIMARY KEY,
+	);
 	
 	```
 2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
