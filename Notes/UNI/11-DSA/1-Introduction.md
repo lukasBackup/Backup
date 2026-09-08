@@ -42,7 +42,7 @@ You need to figure out how many tables you need, databases and so on.
 # Key
 
 ## Why do we need keys
-when talking about keys we realy mean identifiers in databases
+when talking about keys we really mean identifiers in databases
 
 ## Super keys
 > [!definition] Superkey
@@ -52,3 +52,13 @@ when talking about keys we realy mean identifiers in databases
 ## Candidate key
 > [!definition] candidate key
 > is a minimal superkey - remove any single attribute from it and it stops being unique
+
+## Primary key
+
+
+## Foreign key
+
+
+
+
+
