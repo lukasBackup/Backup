@@ -29,8 +29,9 @@ Write SQL queries for the following. Test them against the demo database.
 2. List the name and duration (in years) of all programmes longer than 2 years, ordered by
 duration descending.
 ```sql
-SELECT programme_name, duration_years FROM programme ORDER BY duration_years
+SELECT programme_name, duration_years FROM programme WHERE duration_years >= 2 ORDER BY duration_years dest;
 ```
-3. List the first and last name of every student enrolled in the programme with programme_id
-= 1, together with the name of that programme (a first taste of JOIN – covered properly
-in Lecture 5).
+3. List the first and last name of every student enrolled in the programme with programme_id = 1, together with the name of that programme (a first taste of JOIN – covered properly in Lecture 5).
+```sql
+SELECT first_name FROM student JOIN programme WHERE programme_id = 1;
+```
