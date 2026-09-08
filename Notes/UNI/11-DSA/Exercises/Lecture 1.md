@@ -151,13 +151,16 @@ for a ready-to-use Docker setup).
 	CREATE TABLE Author (
 		author_id INTEGER PRIMARY KEY,
 		name VARCHAR(50) NOT NULL,
-		age INTEGER NOT NULL,
-		
+		birth_year DATE NOT NULL,
+		amount_of_books INTEGER NOT NULL,
+		best_seller VARCHAR(50) NOT NULL
 	);
 	
 	CREATE TABLE Book (
 		book_id INTEGER PRIMARY KEY,
-		
+		name VARCHAR(50) NOT NULL,
+		price DECIMAL(10,2) NOT NULL,
+		FOREIGN KEY (author_id) REFERENCES AUTHOR
 	);
 	
 	CREATE TABLE Order (
