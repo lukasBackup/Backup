@@ -46,5 +46,8 @@ INSERT INTO student (first_name, last_name, email, birth_date, programme_id) VAL
 ```
 2. List the name and duration (in years) of every programme that is shorter than 3 years,
 ordered alphabetically by programme name.
+```sql
+SELECT programme_name, duration_years FROM programme WHERE duration_years < 3 ORDER BY programme_name;
+```
 3. Without running it, explain in one sentence why the following INSERT would be rejected
 by the database. Then run it yourself to check your answer.
