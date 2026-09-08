@@ -13,10 +13,12 @@ They exist in everything cars, radios, everything that is an computer that needs
 
 # Agenda
 ```dataviewjs
-const fileCache = app.metadataCache.getFileCache(dv.current().file); 
-
-if (fileCache && fileCache.headings) { const headings = fileCache.headings.map(h => "#".repeat(h.level) + " " + h.heading); dv.list(headings); } else { dv.paragraph("No headings found in this file."); } ``` ### How it works * `app.metadataCache.getFileCache(...)` looks up Obsidian's cached structural data for the current note. * `fileCache.headings` pulls every heading along with its level (`#`, `##`, etc.) and text. * `dv.list(...)` renders the extracted headings as a bulleted list. <FollowUp> If you want to target a **different file** instead of the current note, or filter for **specific heading levels** (like only `H1` and `H2`), let me know and I can adjust the script for you. </FollowUp>
+const {path} = this.app.workspace.getActiveFile()
+console.log(
+    this.app.metadataCache.getCache(path)
+);
 ```
+
 
 
 # File based approach 
@@ -67,5 +69,8 @@ when talking about keys we really mean identifiers in databases
 ### Relation Schema Notation
 
 
+# integrity
 
+## Entity
 
+## Referential
