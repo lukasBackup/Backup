@@ -148,7 +148,14 @@ Create a PostgreSQL database locally (see How-to-run-PostgreSQL.md in the extras
 for a ready-to-use Docker setup).
 1. Write CREATE TABLE statements for the Author, Book, and Order tables from Exercise
 	```sql
-	CREATE TABLE 
+	CREATE TABLE Author (
+	
+	);
+	
+	CREATE TABLE Book (
+	
+	)
+	
 	```
 2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
 3. Insert at least 5 rows into each table. Pay attention to the order in which you insert rows
