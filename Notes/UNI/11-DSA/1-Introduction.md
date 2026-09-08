@@ -21,10 +21,11 @@ They have no concurrent access. Meaning two people can open, edit it or both sav
 ![[Pasted image 20260908083248.png]]
 
 # Database, DBMS, Database system 
-they are related and are the software in the database, the database system is the software and teh database.
+they are related and are the software in the database, the database system is the software and the database.
 
 there exist very many different relational databases.
 
 # What is the point for software architecture
 coding is not the important part of developing a software.
 You need to figure out how many tables you need, databases and so on.
+
