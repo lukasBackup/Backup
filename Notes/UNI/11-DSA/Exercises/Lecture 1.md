@@ -98,5 +98,25 @@ CREATE TABLE Department (
 );
 ```
 
+## Exercise 4
+No SQL for this one – just work from the plain-English description below.
+A small gym chain wants a database for its members and branches (locations). Every member
+signs up at exactly one branch when they join, and every branch has many members. A member
+has a name, an email address, and a join date. A branch has a name and a city.
+Answer the following, in words:
+• What are the two tables (entities) here, and what are their columns?
+• What is a sensible primary key for each table?
+• Where do you need a foreign key, and which table/column does it reference?
+• In one sentence, describe the cardinality of the relationship: how many branches can one
+member belong to, and how many members can one branch have?
 
-
+How the table would look
+```sql
+CREATE TABLE Branch ( 
+branch_id INTEGER PRIMARY KEY, 
+name VARCHAR(100) NOT NULL, 
+city VARCHAR(100) NOT NULL 
+); 
+CREATE TABLE Member ( member_id INTEGER PRIMARY KEY, name VARCHAR(100) NOT NULL, email VARCHAR(100) NOT NULL, join_date DATE NOT NULL, branch_id INTEGER NOT NULL, FOREIGN KEY (branch_id) REFERENCES Branch(branch_id) 
+);
+```
