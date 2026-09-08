@@ -42,7 +42,7 @@ A few more questions against the same demo database, this time also touching INS
 (mette.poulsen@student.aau.dk, born 2003-05-20), enrolled in the “Computer Sci-
 ence” programme (programme_id = 2).
 ```sql
-INSERT INTO student WHERE VALUE
+INSERT INTO student (first_name, last_name, email, birth_date, programme_id) VALUES ("Mette", "Poulsen","mette.poulsen@student.aau.dk", '2003-05-20', 2);
 ```
 2. List the name and duration (in years) of every programme that is shorter than 3 years,
 ordered alphabetically by programme name.
