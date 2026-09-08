@@ -105,18 +105,39 @@ signs up at exactly one branch when they join, and every branch has many members
 has a name, an email address, and a join date. A branch has a name and a city.
 Answer the following, in words:
 • What are the two tables (entities) here, and what are their columns?
+	The 2 tables that needs to be generated is **Branch** and **Member** 
+	The coloumns for **Branch** would be:
+		branch_id
+		name
+		city
+	The coloumns for **Member** would be:
+		member_id
+		name
+		email
+		join_date
+		branch_id
 • What is a sensible primary key for each table?
+	I would give **branch_id** as an *primary key*
+	and give **member_id** as *primary key*
 • Where do you need a foreign key, and which table/column does it reference?
+	
 • In one sentence, describe the cardinality of the relationship: how many branches can one
 member belong to, and how many members can one branch have?
 
 How the table would look
 ```sql
 CREATE TABLE Branch ( 
-branch_id INTEGER PRIMARY KEY, 
-name VARCHAR(100) NOT NULL, 
-city VARCHAR(100) NOT NULL 
+	branch_id INTEGER PRIMARY KEY, 
+	name VARCHAR(100) NOT NULL, 
+	city VARCHAR(100) NOT NULL 
 ); 
-CREATE TABLE Member ( member_id INTEGER PRIMARY KEY, name VARCHAR(100) NOT NULL, email VARCHAR(100) NOT NULL, join_date DATE NOT NULL, branch_id INTEGER NOT NULL, FOREIGN KEY (branch_id) REFERENCES Branch(branch_id) 
+
+CREATE TABLE Member ( 
+	member_id INTEGER PRIMARY KEY, 
+	name VARCHAR(100) NOT NULL, 
+	email VARCHAR(100) NOT NULL, 
+	join_date DATE NOT NULL, 
+	branch_id INTEGER NOT NULL, 
+	FOREIGN KEY (branch_id) REFERENCES Branch(branch_id) 
 );
 ```
