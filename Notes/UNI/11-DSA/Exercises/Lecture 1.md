@@ -147,6 +147,12 @@ CREATE TABLE Member (
 Create a PostgreSQL database locally (see How-to-run-PostgreSQL.md in the extras/ folder
 for a ready-to-use Docker setup).
 1. Write CREATE TABLE statements for the Author, Book, and Order tables from Exercise
+
+2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
+3. Insert at least 5 rows into each table. Pay attention to the order in which you insert rows
+	– what does the foreign key constraint require?
+4. Write one SELECT query that lists, for every order, the customer name, the book title, and
+the author’s name (i.e. a query that joins all three tables).
 ```sql
 CREATE TABLE Author (
     author_id INTEGER PRIMARY KEY,
@@ -180,14 +186,16 @@ CREATE TABLE OrderItem (
     FOREIGN KEY (order_id) REFERENCES Orders(order_id),
     FOREIGN KEY (book_id) REFERENCES Book(book_id)
 );
-	
 ```
-2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
-3. Insert at least 5 rows into each table. Pay attention to the order in which you insert rows
-	– what does the foreign key constraint require?
-4. Write one SELECT query that lists, for every order, the customer name, the book title, and
-the author’s name (i.e. a query that joins all three tables).
 
+How to get total value of an order
+```sql
+SELECT o.order_id, o.seller, SUM(b.price * oi.quantity) AS total_value
+FROM Orders as o JOIN OrderItem oi ON o.order_id = oi.order_id
+JOIN Book b ON oi.book_id = b.book_id GROUP BY o.order_id, o.seller;
+```
 
-```sql 
+List all books from the first order
+```sql
+SELECT b.name, b.price, oi.quantity, b.price * oi.quantity AS item_total FROM OrderItem oi JOIN Book b ON oi.book_id = b.book_id WHERE oi.order_id = 1;
 ```
