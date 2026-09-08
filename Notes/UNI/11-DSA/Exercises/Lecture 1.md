@@ -33,5 +33,5 @@ SELECT programme_name, duration_years FROM programme WHERE duration_years >= 2 O
 ```
 3. List the first and last name of every student enrolled in the programme with programme_id = 1, together with the name of that programme (a first taste of JOIN – covered properly in Lecture 5).
 ```sql
-SELECT first_name FROM student JOIN programme WHERE programme_id = 1;
+SELECT s.first_name, s.last_name FROM student s, programme p WHERE s.programme_id = 1;
 ```
