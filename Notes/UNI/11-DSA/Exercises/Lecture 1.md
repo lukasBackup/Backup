@@ -120,9 +120,10 @@ Answer the following, in words:
 	I would give **branch_id** as an *primary key*
 	and give **member_id** as *primary key*
 • Where do you need a foreign key, and which table/column does it reference?
-	
+	I would make **branch_id** an *foreign key* where it *references* to **Branch** table
 • In one sentence, describe the cardinality of the relationship: how many branches can one
 member belong to, and how many members can one branch have?
+	A member can only be in one branch but a branch can have many members
 
 How the table would look
 ```sql
@@ -141,3 +142,5 @@ CREATE TABLE Member (
 	FOREIGN KEY (branch_id) REFERENCES Branch(branch_id) 
 );
 ```
+
+## Exercise 6
