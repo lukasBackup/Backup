@@ -29,3 +29,12 @@ there exist very many different relational databases.
 coding is not the important part of developing a software.
 You need to figure out how many tables you need, databases and so on.
 
+# types
+Tuple, so on
+
+| Formal term | Everyday term |
+| ----------- | ------------- |
+| Relation    | Table         |
+|             |               |
+
+# degree and cardinality
