@@ -14,3 +14,17 @@ They exist in everything cars, radios, everything that is an computer that needs
 # File based approach 
 Storing data in files. 
 Files tend to have redundancy. 
+Files do not have real access control. the only access control they have is more related to security of the computer.
+They have no concurrent access. Meaning two people can open, edit it or both save.
+
+# difference between files and shared database
+![[Pasted image 20260908083248.png]]
+
+# Database, DBMS, Database system 
+they are related and are the software in the database, the database system is the software and teh database.
+
+there exist very many different relational databases.
+
+# What is the point for software architecture
+coding is not the important part of developing a software.
+You need to figure out how many tables you need, databases and so on.
