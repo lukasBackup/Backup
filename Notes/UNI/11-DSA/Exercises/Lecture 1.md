@@ -64,3 +64,19 @@ So we came to the conclusion that because the email anna.jensen@student.aau.dk w
 ## Exercise 3
 A classmate wrote the following two tables for tracking a company’s employees and departments, but made several mistakes. Find as many problems as you can in terms of the keys and integrity rules from the lecture and rewrite the statements to fix them.
 
+The 
+```sql
+CREATE TABLE Employee (
+	emp_id INTEGER ,
+	first_name VARCHAR (50) NOT NULL,
+	last_name VARCHAR (50) NOT NULL,
+	salary VARCHAR (20)
+);
+
+CREATE TABLE Department (
+	dept_id INTEGER,
+	dept_name VARCHAR (100),
+	emp_id INTEGER,
+	FOREIGN KEY (emp_id) REFERENCES Employee (emp_id)
+);
+```
