@@ -144,3 +144,14 @@ CREATE TABLE Member (
 ```
 
 ## Exercise 6
+Create a PostgreSQL database locally (see How-to-run-PostgreSQL.md in the extras/ folder
+for a ready-to-use Docker setup).
+1. Write CREATE TABLE statements for the Author, Book, and Order tables from Exercise
+	```sql
+	CREATE TABLE 
+	```
+2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
+3. Insert at least 5 rows into each table. Pay attention to the order in which you insert rows
+	– what does the foreign key constraint require?
+4. Write one SELECT query that lists, for every order, the customer name, the book title, and
+the author’s name (i.e. a query that joins all three tables).
