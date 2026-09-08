@@ -84,30 +84,6 @@ CREATE TABLE Department (
 The rewrite
 ```sql
 CREATE TABLE Employee (
-	emp_id INTEGER PRIMARY KEY,
-	first_name VARCHAR(50) NOT NULL,
-	last_name VARCHAR(50) NOT NULL,
-	salary 
-);
-
-CREATE TABLE Department (
-	dept_id INTEGER PRIMARY KEY,
-	dept_name VARCHAR (100),
-	emp_id INTEGER,
-	FOREIGN KEY (emp_id) REFERENCES Employee (emp_id)
-);
-```
-
-
-
-
-```sql
-CREATE TABLE Department (
-    dept_id INTEGER PRIMARY KEY,
-    dept_name VARCHAR(100) NOT NULL
-);
-
-CREATE TABLE Employee (
     emp_id INTEGER PRIMARY KEY,
     first_name VARCHAR(50) NOT NULL,
     last_name VARCHAR(50) NOT NULL,
@@ -115,4 +91,12 @@ CREATE TABLE Employee (
     dept_id INTEGER,
     FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
 );
+
+CREATE TABLE Department (
+    dept_id INTEGER PRIMARY KEY,
+    dept_name VARCHAR(100) NOT NULL
+);
 ```
+
+
+
