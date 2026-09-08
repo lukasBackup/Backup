@@ -51,3 +51,11 @@ SELECT programme_name, duration_years FROM programme WHERE duration_years < 3 OR
 ```
 3. Without running it, explain in one sentence why the following INSERT would be rejected
 by the database. Then run it yourself to check your answer.
+```sql
+INSERT INTO Student ( first_name , last_name , email ,
+birth_date , programme_id )
+VALUES ( 'Test' , 'Student', 'anna.jensen@student.aau.dk ', '2005 -01 -01', 1); 
+```
+
+First we though there was a problem with the way Student was written because the table is called student.. but that was not the issue because postgresql can figure that out all by it self. 
+So we came to the conclusion that because the email anna.jensen@student.aau.dk" was already pressent in the table and the column *email* is an **Candidate key**
