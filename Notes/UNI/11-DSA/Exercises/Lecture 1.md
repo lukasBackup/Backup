@@ -160,11 +160,16 @@ for a ready-to-use Docker setup).
 		book_id INTEGER PRIMARY KEY,
 		name VARCHAR(50) NOT NULL,
 		price DECIMAL(10,2) NOT NULL,
-		FOREIGN KEY (author_id) REFERENCES AUTHOR
+		year INTEGER NOT NULL,
+		author_id INTEGER NOT NULL,
+		FOREIGN KEY (author_id) REFERENCES Author(author_id)
 	);
 	
 	CREATE TABLE Order (
 		order_id INTEGER PRIMARY KEY,
+		seller VARCHAR(25) NOT NULL,
+		total_value DECIMAL(10,2) NOT NULL,
+		items 
 	);
 	
 	```
