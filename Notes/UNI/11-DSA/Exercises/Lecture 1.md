@@ -147,34 +147,47 @@ CREATE TABLE Member (
 Create a PostgreSQL database locally (see How-to-run-PostgreSQL.md in the extras/ folder
 for a ready-to-use Docker setup).
 1. Write CREATE TABLE statements for the Author, Book, and Order tables from Exercise
-	```sql
-	CREATE TABLE Author (
-		author_id INTEGER PRIMARY KEY,
-		name VARCHAR(50) NOT NULL,
-		birth_year DATE NOT NULL,
-		amount_of_books INTEGER NOT NULL,
-		best_seller VARCHAR(50) NOT NULL
-	);
+```sql
+CREATE TABLE Author (
+    author_id INTEGER PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    birth_year DATE NOT NULL,
+    amount_of_books INTEGER NOT NULL,
+    best_seller VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE Book (
+    book_id INTEGER PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    year INTEGER NOT NULL,
+    author_id INTEGER NOT NULL,
+    FOREIGN KEY (author_id) REFERENCES Author(author_id)
+);
+
+CREATE TABLE Orders (
+    order_id INTEGER PRIMARY KEY,
+    seller VARCHAR(25) NOT NULL
+);
+
+CREATE TABLE OrderItem (
+    order_id INTEGER NOT NULL,
+    book_id INTEGER NOT NULL,
+    quantity INTEGER NOT NULL DEFAULT 1,
+
+    PRIMARY KEY (order_id, book_id),
+
+    FOREIGN KEY (order_id) REFERENCES Orders(order_id),
+    FOREIGN KEY (book_id) REFERENCES Book(book_id)
+);
 	
-	CREATE TABLE Book (
-		book_id INTEGER PRIMARY KEY,
-		name VARCHAR(50) NOT NULL,
-		price DECIMAL(10,2) NOT NULL,
-		year INTEGER NOT NULL,
-		author_id INTEGER NOT NULL,
-		FOREIGN KEY (author_id) REFERENCES Author(author_id)
-	);
-	
-	CREATE TABLE Order (
-		order_id INTEGER PRIMARY KEY,
-		seller VARCHAR(25) NOT NULL,
-		total_value DECIMAL(10,2) NOT NULL,
-		items 
-	);
-	
-	```
+```
 2. Use explicit constraints: primary keys, foreign keys, NOT NULL where appropriate, and reasonable data types.
 3. Insert at least 5 rows into each table. Pay attention to the order in which you insert rows
 	– what does the foreign key constraint require?
 4. Write one SELECT query that lists, for every order, the customer name, the book title, and
 the author’s name (i.e. a query that joins all three tables).
+
+
+```sql 
+```
