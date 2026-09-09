@@ -45,3 +45,16 @@ The problem domain can be seen in an real-world context, subject area, or enviro
 While the application domain is known as a **software engineering context** defining a specific real-world subject area for a program, and a **programming construct** (like in .NET) providing an isolation boundary within a process
 
 ## The reason for having this distinction
+It gives of a greater understanding of the system
+
+
+## System definition
+
+
+The FACTOR analysis
+- Functionality. System functions to support the application domain tasks
+- Application domain. Parts of an organization that administrate, monitor or control a problem domain
+- Conditions. Conditions under which the system will be developed and used
+- Technology. Technology used to develop the system and technology on which the system will operate
+- Objects. Main objects in the problem domain (consider the types of objects, i.e. the classes)
+- Responsibility. The systems overall responsibility in relation to its context
