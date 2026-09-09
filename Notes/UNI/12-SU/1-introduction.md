@@ -37,6 +37,11 @@ to use GAI (Generative AI) propperly we can use this in an agile way. A way to d
 AI Software Development Lifecycle (AI-DLC)
 ![[Pasted image 20260909092828.png]]AI Generates and vertices the code we make. Humans lose a lot of control in this scenario.
 
-# Application Domain
+# Application Domain and Problem domain
+Problem domain is the physical aspects.
 
-## Problem domain
+The problem domain can be seen in an real-world context, subject area, or environment where a specific problem exists and needs to be solved
+
+While the application domain is known as a **software engineering context** defining a specific real-world subject area for a program, and a **programming construct** (like in .NET) providing an isolation boundary within a process
+
+## The reason for having this distinction
