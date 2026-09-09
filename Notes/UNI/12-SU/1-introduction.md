@@ -29,3 +29,8 @@ We will be using waterfall method mostly in the course but we can still used the
 The image just shows the regular agile method also known as:
 A Classic Agile Software Development Lifecycle(SDLC)
 
+# Generative AI
+AI is being used more and more in programming as well as in software development.
+to use GAI (Generative AI) propperly we can use this in an agile way. A way to do that is known as:
+AI Software Development Lifecycle (AI-DLC)
+![[Pasted image 20260909092828.png]]
