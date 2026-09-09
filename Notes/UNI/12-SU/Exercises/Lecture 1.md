@@ -18,6 +18,28 @@ Imagine a system that is intended to administer teaching activities at individua
 # Exercise 1.2
 #System-Definition
 Make a system definition of the system to administer a university (same system as imagined in exercise 1.1). Use FACTOR to formulate the system definition.
+  - *Functionality:*
+    - Plan activities and courses.
+    - See a schedule of all relevant, upcoming activities.
+    - Assign students to courses.
+  - *Application domain:*
+    - The students, lectures and study secretaries.
+  - *Conditions:* 
+    - University.
+    - Hundreds of daily users.
+    - Integrity
+    - Online.
+    - Maximize cost effectiveness
+  - *Technology:* 
+    - Website.
+    - Cheap server.
+  - *Objects:* 
+    - Users.
+    - Courses.
+    - Activities.
+    - Lecture materials.
+  - *Responsibility:*
+    - Student schedule and lecturer planner tool.
 
 # Exercise 1.3
 #System-Definition #Semester-Project
