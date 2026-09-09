@@ -37,3 +37,6 @@ to use GAI (Generative AI) propperly we can use this in an agile way. A way to d
 AI Software Development Lifecycle (AI-DLC)
 ![[Pasted image 20260909092828.png]]AI Generates and vertices the code we make. Humans lose a lot of control in this scenario.
 
+# Application Domain
+
+## Problem domain
