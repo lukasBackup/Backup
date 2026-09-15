@@ -22,7 +22,6 @@ console.log(
 
 ```
 
-
 # File based approach 
 Storing data in files. 
 Files tend to have redundancy. 
