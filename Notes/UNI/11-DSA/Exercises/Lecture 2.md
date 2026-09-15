@@ -46,3 +46,45 @@ For each attribute above, classify it as simple, composite, multi-valued, or der
 attribute can only belong to one of the first three categories, but derived is a separate, orthogonal
 label some textbooks apply on top of the others – here just pick the single best-fitting label from
 the four.)
+
+
+
+## Exercise 3: Weak Entities – Course, Topic, and Professor
+This is a different domain than the lecture’s Order–OrderLine example, with one extra entity
+added to make the reasoning less automatic. A Course has a course_id and a title. Each
+course is organized into one or more weekly Topics; each Topic records a topic_number, a
+topic_title, and a duration_minutes, but a topic only makes sense together with the course
+it belongs to, and a topic is only numbered uniquely within its own course (topic 1, topic 2, $\dots$ – these numbers repeat across different courses). Every course also has exactly one `Professor` responsible for teaching it, identified by professor_id and name; the same professor can be responsible for several different courses.
+
+Answer the following:
+1. Which of the three entities – Course, Topic, or Professor – is the weak entity? Justify
+your answer in one sentence.
+2. What is Topic’s partial key (discriminator)? Why is it not, on its own, enough to uniquely
+identify a topic in the whole database?
+3. Describe the identifying relationship between Course and Topic: what would you call it,
+what is its **cardinality**, and what is the participation constraint on each side?
+4. Course is also connected to Professor by a 1:N relationship (one professor, many
+courses) – the same **cardinality** shape as the identifying relationship in Question 3. Is
+this Professor–Course relationship identifying, and is Course a weak entity with respect
+to Professor? Justify your answer, and state the general rule for telling the two situations
+apart.
+
+
+## Exercise 4: Spot the Problem – A Flawed Car-Rental ER Model
+A classmate modelled a slightly bigger version of the car-rental scenario (building on Exercise 1) and described their ER model to you informally, as follows:
+
+“I have an entity Car with attributes licence_plate, model_name, and daily_price.
+I have an entity Customer with attributes customer_id, name, and licence_number.
+Every customer can have several phone numbers, so I gave Customer a simple at-
+tribute called phone_number. I connected Car and Customer with a relationship
+Rents, which I made **one-to-one**, since at the moment a customer picks up a car,
+it’s just the one customer and the one car. I also added a RentalBranch entity, for
+the pickup location, with just one attribute, city – I didn’t give it an id, since I don’t
+really need to look branches up individually.”
+
+Find as many problems as you can with this description, and say how you would fix each one. Hint: there are (at least) four separate issues here – one about a multi-valued attribute, one about a missing key, one about a cardinality that does not match how car rentals actually work over time, and one about whether RentalBranch should be a weak entity.
+
+
+## Exercise 6: A Larger Model – University
+A university wants a database covering its programs, courses, semesters, teachers, and students.
+Model the following requirements as a full ER diagram:
