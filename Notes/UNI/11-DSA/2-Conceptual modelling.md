@@ -277,7 +277,7 @@ There are three main types:
 M:N
 ```
 
-## 1:1 — One-to-One
+## 1:1 One-to-One
 
 One A relates to at most one B.
 
