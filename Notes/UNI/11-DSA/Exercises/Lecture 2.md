@@ -86,5 +86,40 @@ Find as many problems as you can with this description, and say how you would fi
 
 
 ## Exercise 6: A Larger Model – University
-A university wants a database covering its programs, courses, semesters, teachers, and students.
-Model the following requirements as a full ER diagram:
+A university wants a database covering its programs, courses, semesters, teachers, and students. Model the following requirements as a full ER diagram:
+- The university offers several programs (e.g. DAT, SWT, DVML). Each program is organized  into semesters, numbered within the program (e.g. semester 2 of DVML is informally called “DVML2”, semester 5 of DAT is “DAT5”); a semester only makes sense together with the program it belongs to.
+- A course is offered as part of one or more semesters, and those semesters can belong to different programs – e.g. the same “Databases” course might be part of both DAT’s semester 5 and SW’s semester 3.
+- A teacher teaches one or more courses. A course is taught by one or more teachers (at least one).
+- Each semester has exactly one teacher assigned as its coordinator. A teacher coordinates at most one semester (possibly none).
+- A student is enrolled in exactly one program.
+- A student is registered for (“takes”) many courses.
+- For every course a student takes, the student can have zero or more grades on record for that course, each with the date of the exam it was awarded for – a student can sit the exam for the same course more than once (e.g. after failing).
+
+Draw a full ER diagram that captures all of this. For every entity, list its attributes and mark
+the key (or partial key, for a weak entity). For every relationship, give its name, the entities it
+connects, its cardinality, and the participation constraint on each side.
+
+Hint: three things need extra care here. (1) Semester is a weak entity, the same way Topic
+was in Exercise 3 – work out what it depends on. (2) One fact here cannot be modelled as a
+plain relationship with attributes, the same way Borrows could not in the lecture – and it needs something extra beyond just being promoted to an entity. Which fact, and why? (3) Look for a relationship here that is 1:1, not 1:N or M:N.
+
+## Exercise 7: Model a Domain of Your Choice
+Think of a domain – it might be your semester project. Model the entities and relations in that
+domain as an ER diagram.
+Try to include:
+
+- At least 4 entity types.
+- At least 1 weak entity (with its identifying relationship and partial key clearly marked).
+- At least 1 M:N relationship.
+- For every entity: list its attributes, mark the key (or partial key), and note the kind (simple/composite/multi-valued/derived) of any attribute that is not simple.
+- For every relationship: give its name, the entities it connects, its cardinality, and the participation constraint on each side.
+There is nothing to submit for this exercise – you can draw it on paper or use a tool, such
+as draw.io, Mermaid, or PlantUML, whichever you find easiest, and use it to self-check your
+understanding.
+
+```plantuml
+@startuml
+Alice->Bob : Hello
+return ok
+@enduml
+```
