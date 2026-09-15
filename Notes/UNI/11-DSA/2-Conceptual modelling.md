@@ -13,4 +13,9 @@ We will look into what things to use what needs to be foreign and what need to b
 
 
 
-# Entities and
+# Entities
+
+# Attributes
+## Composite
+## Multi-valued
+
