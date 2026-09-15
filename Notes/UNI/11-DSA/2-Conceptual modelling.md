@@ -729,13 +729,43 @@ The important part is that the **ER diagram lets us make these decisions before 
 
 ```mermaid
 erDiagram
-    CUSTOMER {
-            string name
-            string custNumber
-            string sector
-        }
-        CUSTOMER ||--o{ ORDER : places
-        ORDER ||--|{ LINE-ITEM : contains
-        CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+
+    Book {
+        string book_ISBN PK
+        string title
+        Date publication_year
+    }
+
+    Copy {
+        integer copy_number PK
+        string status
+        string book_ISBN FK
+    }
+
+    Author {
+        integer author_id PK
+        string author_full_name
+    }
+
+    Member {
+        integer member_id PK
+        string member_full_name
+        string email
+        Date member_join_date
+    }
+
+    Loan {
+        integer member_id FK
+        integer copy_number FK
+    }
+
+    Genre {
+        integer genre_id PK
+        string genre_name
+    }
+
+    %% Relationships
+
 
 ```
+
