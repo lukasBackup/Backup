@@ -34,8 +34,7 @@ entity)?
 3. Spot one relationship in the scenario: which two entities does it connect, and what would you name it?
 
 ## Exercise 2: Classify the Attributes
-Consider a `Lecturer` entity in a university database, with the following pieces of information
-recorded about each lecturer:
+Consider a `Lecturer` entity in a university database, with the following pieces of information recorded about each lecturer:
 - staff_id
 - full_name, made up of a first_name and a last_name
 - email
