@@ -21,9 +21,3 @@ We will look into what things to use what needs to be foreign and what need to b
 ## Derived
 
 
-```mermaid
-
-```
-
-
-
