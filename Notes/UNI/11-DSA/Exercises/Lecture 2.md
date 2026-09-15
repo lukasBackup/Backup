@@ -29,6 +29,7 @@ return date for that rental.
 Answer the following, in words, no diagram needed yet:
 1. Which nouns in the scenario are entities (things with their own identity, about which we
 store data)?
+	- 
 2. For each entity you identified, which nouns/phrases are its attributes (properties of that
 entity)?
 3. Spot one relationship in the scenario: which two entities does it connect, and what would you name it?
