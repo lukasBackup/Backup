@@ -725,3 +725,17 @@ Member >───< Copy
 ```
 
 The important part is that the **ER diagram lets us make these decisions before writing `CREATE TABLE` statements**.
+
+
+```mermaid
+erDiagram
+    CUSTOMER {
+            string name
+            string custNumber
+            string sector
+        }
+        CUSTOMER ||--o{ ORDER : places
+        ORDER ||--|{ LINE-ITEM : contains
+        CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+
+```
