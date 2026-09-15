@@ -18,7 +18,9 @@ console.log(
     this.app.metadataCache.getCache(path)
 );
 ```
+```dataviewjs
 
+```
 
 
 # File based approach 
