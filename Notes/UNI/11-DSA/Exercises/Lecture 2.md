@@ -86,6 +86,20 @@ really need to look branches up individually.”
 Find as many problems as you can with this description, and say how you would fix each one. Hint: there are (at least) four separate issues here – one about a multi-valued attribute, one about a missing key, one about a cardinality that does not match how car rentals actually work over time, and one about whether RentalBranch should be a weak entity.
 
 
+## Exercise 5: Designing the Library ER Model
+A library wants a database to manage its collection and its members. Model the following requirements as a full ER diagram:
+- The library holds books. Each book may exist as one or more physical copies on the shelf, and the library needs to track the status of each individual copy (e.g. whether it is currently available, on loan, or lost) separately – two copies of the same book can be in different states at the same time.
+- Each book may have been written by one or more authors, and an author may have written several books.
+- The library has members, who can borrow copies of books.
+- For every loan, the library needs to record when the copy was borrowed, when it is due back, and when (if at all) it was actually returned.
+- Books can belong to more than one genre (e.g. a book can be both “Fiction” and “Mystery”).
+- Both books and authors need some basic descriptive information (title, publication year, an identifying number such as an ISBN for books; a name and birth year for authors). Members need a name, an email address, and the date they joined the library.
+
+Draw a full ER diagram (on paper, in draw.io, or in Mermaid – see
+figures/library-er-diagram.puml in this exercise sheet’s own folder for a PlantUML
+source file you can adapt) that captures all of this. For every entity, list its attributes and mark which ones form the key (or partial key, for a weak entity), and note the kind of any attributethat is not simple. For every relationship, give its name, the entities it connects, its cardinality, and the participation constraint on each side. Think carefully about whether any entity here isa weak entity.
+*Hint: re-read the first bullet point above very carefully – it is telling you something specific abouthow copies of a book should be modelled.*
+
 ## Exercise 6: A Larger Model – University
 A university wants a database covering its programs, courses, semesters, teachers, and students. Model the following requirements as a full ER diagram:
 - The university offers several programs (e.g. DAT, SWT, DVML). Each program is organized  into semesters, numbered within the program (e.g. semester 2 of DVML is informally called “DVML2”, semester 5 of DAT is “DAT5”); a semester only makes sense together with the program it belongs to.
