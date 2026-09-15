@@ -118,8 +118,16 @@ as draw.io, Mermaid, or PlantUML, whichever you find easiest, and use it to self
 understanding.
 
 ```plantuml
-@startuml
-Alice->Bob : Hello
-return ok
-@enduml
-```
+entity Book {
+* book_id : int <<PK>>
+--
+title : string
+isbn : string
+}
+entity Copy {
+* copy_number : int <<partial key>>
+--
+status : string
+}
+Book ||--o{ Copy : Has
+``` 
