@@ -14,3 +14,11 @@ We do not want to define an event that takes to much time.
 	- Look for verbs
 # Structure activity
 When we look into class diagrams
+- Define some objects
+- Make a quick clustering (Make groups for the obejcts)
+- Zoom into a specific group and their relations
+	- Generalization (Specilization) This example have 3. general objects. (Superclasses)
+	- Common properties to an subclass
+	- This is [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inheritence]]
+- Zoom into aggreegation (Has A something) type group
+	- 
