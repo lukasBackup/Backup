@@ -20,5 +20,16 @@ When we look into class diagrams
 	- Generalization (Specilization) This example have 3. general objects. (Superclasses)
 	- Common properties to an subclass
 	- This is [[Vigtige Termer/2-Vigtige_Termer#*inheritence*|Inheritence]]
+![[Pasted image 20260916094819.png]]
 - Zoom into aggreegation (Has A something) type group
-	- 
+	- A superior object (the whole) consists of a number of inferior objects (parts)
+	- the number says. 1 and only 1
+	- 1...* means 1 to n
+![[Pasted image 20260916094846.png]]
+
+- zoom into Association ("Just-Related")
+	- A meaningful relation between a number of objects
+
+
+
+This goes from strongest to weakest relations
