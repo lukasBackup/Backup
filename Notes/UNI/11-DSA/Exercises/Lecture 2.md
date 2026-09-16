@@ -29,11 +29,21 @@ return date for that rental.
 Answer the following, in words, no diagram needed yet:
 1. Which nouns in the scenario are entities (things with their own identity, about which we
 store data)?
-- Customer
-- Car
-1. For each entity you identified, which nouns/phrases are its attributes (properties of that
+	- Customer
+	- Car
+2. For each entity you identified, which nouns/phrases are its attributes (properties of that
 entity)?
-2. Spot one relationship in the scenario: which two entities does it connect, and what would you name it?
+  - Customer
+    - Name
+    - Drivers licence number
+  - Car
+    - Licence plate
+    - Model name
+3. Spot one relationship in the scenario: which two entities does it connect, and what would you name it?
+	In this scenario, the customer and car have a 1-to-many _rents_ relationship which is defined in a separate junction table:
+  - Rental/Rents
+    - Pickup date
+    - Return date
 
 ## Exercise 2: Classify the Attributes
 Consider a `Lecturer` entity in a university database, with the following pieces of information recorded about each lecturer:
@@ -49,6 +59,21 @@ attribute can only belong to one of the first three categories, but derived is a
 label some textbooks apply on top of the others – here just pick the single best-fitting label from
 the four.)
 
+- *Composite*
+  - _full_name_ - made up of a _first_name_ and a _last_name_.
+
+- *Derived*
+  - _years_of_service_ - calculated from a stored _start_date_ and the current date.
+
+- *Multi-value*
+  - _office_phone_numbers_ - a lecturer may have more than one office phone number, e.g. at different campuses.
+
+- *Simple*
+  - _staff_id_
+  - _start_date_
+  - _email_
+  
+
 
 
 ## Exercise 3: Weak Entities – Course, Topic, and Professor
@@ -59,17 +84,20 @@ topic_title, and a duration_minutes, but a topic only makes sense together with 
 it belongs to, and a topic is only numbered uniquely within its own course (topic 1, topic 2, $\dots$ – these numbers repeat across different courses). Every course also has exactly one `Professor` responsible for teaching it, identified by professor_id and name; the same professor can be responsible for several different courses.
 
 Answer the following:
-1. Which of the three entities – Course, Topic, or Professor – is the weak entity? Justify
-your answer in one sentence.
+1. Which of the three entities – Course, Topic, or Professor – is the weak entity? Justify your answer in one sentence.
+	  - Topic would be a weak entity since it does not and should not have its own ID as it should not be able to exist without a reference to a course.
 2. What is Topic’s partial key (discriminator)? Why is it not, on its own, enough to uniquely
 identify a topic in the whole database?
+	- The Topic's partial key is its number. This number identifies the topic within a course, but it is not itself enough to uniquely identify it globally, as topics from different courses can share the same number. 
 3. Describe the identifying relationship between Course and Topic: what would you call it,
 what is its **cardinality**, and what is the participation constraint on each side?
+	- The cardinality is One-to-Many (1:N), as each topic only belongs to one course, but each course can have multiple topics.
 4. Course is also connected to Professor by a 1:N relationship (one professor, many
 courses) – the same **cardinality** shape as the identifying relationship in Question 3. Is
 this Professor–Course relationship identifying, and is Course a weak entity with respect
 to Professor? Justify your answer, and state the general rule for telling the two situations
 apart.
+-   No, Course is not a weak entity in relation to the Professor entity meaning the Professor-Course relationship is not identifying. A course has a _course_id_, meaning it can be uniquely identified without combining a partial key with its owner. 
 
 
 ## Exercise 4: Spot the Problem – A Flawed Car-Rental ER Model
