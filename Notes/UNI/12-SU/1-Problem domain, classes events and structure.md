@@ -1,5 +1,10 @@
 In SU its called an object even though we talk about classes.
 
+# Important words
+- Generalization
+- Aggregation
+- Association
+# Agenda
 
 # Event tables
 things that happens in our problem domain. Something we want tot control.
@@ -29,7 +34,6 @@ When we look into class diagrams
 
 - zoom into Association ("Just-Related")
 	- A meaningful relation between a number of objects
+![[Pasted image 20260916095258.png]]
 
-
-
-This goes from strongest to weakest relations
+- This goes from strongest to weakest relations (Generalization -> Aggregation -> Association)
