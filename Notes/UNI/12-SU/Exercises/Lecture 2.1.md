@@ -24,13 +24,13 @@
 5. critical mass
 
 ## 4. A system to be used to control train traffic at Aalborg Railway station: whitch statements are correct
-1. A train sensor on the rails is not an object and neither part of the PD nor part of the AD because it is just an input device
-2. A signal post and its signal cannot be part fo PD and AD at the same time **X**
+1. A train sensor on the rails is not an object and neither part of the PD nor part of the AD because it is just an input device **X**
+2. A signal post and its signal cannot be part fo PD and AD at the same time 
 3. A signal post and its signal can be part of the PD **X**
 4. A train sensor on the rails is part of the AD
-5. A signal post and its signal can be part of both PD and AD, but it depends on which function we requare
+5. A signal post and its signal can be part of both PD and AD, but it depends on which function we require **X**
 6. A train sensor on the rails may be part of the PD **X**
-7. a signal post and its signal is part of the AD
+7. a signal post and its signal is part of the AD 
 
 ## 5. What are the results of the problem-domain analysis
 1. A component architecture
