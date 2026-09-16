@@ -1,12 +1,15 @@
 # Quiz
 ## 1 The following are core principles of the class activity
 1. Classify objects in the application domain
+2. Classify objects in the problem domain **X**
+3. Describe the classes in the program 
+4. Make an event table **X**
 
 ## 2 A system to be used to control train traffic at Aalborg Rail way station: Which of the following are events
 1. A train stopping at Aalborg Nord **X**
 2. A train passing a rail sensor **X**
 3. A train crossing the rail bridge across the fjord **X**
-4. A conductor cheks a ticket
+4. A conductor checks a ticket
 5. A passenger exiting the train
 6. A train passing a signal **X**
 7. A train shifting track **X**
@@ -41,8 +44,12 @@
 ## 6. An event in problem domain analysis is
 1. a mechanism
 2. Atomic **X**
-3. An incident involving one or more objects
+3. An incident involving one or more objects **X**
 4. Instantaneous **X**
 5. an object
 
-## 7 
+## 7 The systems model of the problem domain
+1. Represents the state of the problem domain **X**
+2. Contains a list of all the users of the system
+3. Provides information to users in the application domain about the problem domain **X**
+4. keeps tracks of user interface problems 
