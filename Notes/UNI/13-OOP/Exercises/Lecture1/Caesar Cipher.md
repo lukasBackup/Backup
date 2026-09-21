@@ -17,11 +17,7 @@ If its uppercase the letter then get converted into a number form 0 -> 25, where
 Finally the A is then added back to convert the number into an uppercase letter.
 At last it is then added to the result string.
 
-The same thing happens to the lo
-
-
-
- If it is uppercase, the expression `letter - 'A'` converts the letter into a number from `0` to `25`, where `A` is `0`, `B` is `1`, and so on. The `shift` is then added to this number to move the letter forward, while `+ 26` prevents the value from becoming negative when shifting backwards. The `% 26` makes the letters wrap around, so for example shifting `Z` by `1` results in `A`. Finally, `'A'` is added back to convert the number into an uppercase character. The exact same process is used for lowercase letters, but using `'a'` as the starting point. Characters that are not letters, such as spaces, numbers, or punctuation, are not changed. The resulting character is then added to the `result` string with `result += letter`, and this continues until every character in the input has been processed.
+The same thing happens to the lowercase characters.
 
 ```java
 import java.util.Scanner;
