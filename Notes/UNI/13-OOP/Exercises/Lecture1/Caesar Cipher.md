@@ -9,11 +9,19 @@ The Caesar logic works on an English alphabet A -> Z.
 It makes sure that the shift is not bigger than the 26 characters that are in that alphabet.
 
 A loop then runs through each character in the input. 
-The character at position i is then stored in the varia
+The character at position i is then stored in the variable letter.
+it then checks if the character is upper case or lowercase.
+
+If its uppercase the letter then get converted into a number form 0 -> 25, where A is 0, B is 1 and so on. The shift is then added to move the letter forward. We then add + 26 to make sure the value does not become negative. 
+
+Finally the A is then added back to convert the number into an uppercase letter.
+At last it is then added to the result string.
+
+The same thing happens to the lo
 
 
 
-This code goes through each character in the `input` string one at a time using a `for` loop. `input.charAt(i)` gets the character at position `i` and stores it in `letter`. The code then checks whether the character is an uppercase letter (`A`–`Z`) or a lowercase letter (`a`–`z`). If it is uppercase, the expression `letter - 'A'` converts the letter into a number from `0` to `25`, where `A` is `0`, `B` is `1`, and so on. The `shift` is then added to this number to move the letter forward, while `+ 26` prevents the value from becoming negative when shifting backwards. The `% 26` makes the letters wrap around, so for example shifting `Z` by `1` results in `A`. Finally, `'A'` is added back to convert the number into an uppercase character. The exact same process is used for lowercase letters, but using `'a'` as the starting point. Characters that are not letters, such as spaces, numbers, or punctuation, are not changed. The resulting character is then added to the `result` string with `result += letter`, and this continues until every character in the input has been processed.
+ If it is uppercase, the expression `letter - 'A'` converts the letter into a number from `0` to `25`, where `A` is `0`, `B` is `1`, and so on. The `shift` is then added to this number to move the letter forward, while `+ 26` prevents the value from becoming negative when shifting backwards. The `% 26` makes the letters wrap around, so for example shifting `Z` by `1` results in `A`. Finally, `'A'` is added back to convert the number into an uppercase character. The exact same process is used for lowercase letters, but using `'a'` as the starting point. Characters that are not letters, such as spaces, numbers, or punctuation, are not changed. The resulting character is then added to the `result` string with `result += letter`, and this continues until every character in the input has been processed.
 
 ```java
 import java.util.Scanner;
