@@ -1,3 +1,17 @@
+---
+tags:
+  - Lecture-1
+  - SU
+  - Classes
+  - Events
+  - Structure
+  - Problem-Domain
+---
+
+
+
+
+
 In SU its called an object even though we talk about classes.
 
 # Important words

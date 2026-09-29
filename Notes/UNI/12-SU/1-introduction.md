@@ -1,3 +1,17 @@
+---
+tags:
+  - Lecture-1
+  - SU
+  - Model
+  - UML
+  - OOP
+  - Problem-Domain
+  - Application-Domain
+---
+
+
+
+
 # What is a model
 Models can help us get an idea how the software or the product needs to look
 ## Models in software development

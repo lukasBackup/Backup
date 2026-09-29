@@ -3,6 +3,8 @@ tags:
   - Entity-relationship_Diagrams
   - ERD
   - ER
+  - DSA
+  - Lecture-2
 ---
 # Conceptual Modelling — ER Diagrams
 

@@ -1,8 +1,9 @@
 ---
-Type: DSA
 tags:
+  - Lecture-1
+  - DSA
   - SQL
-  - Relational-database
+  - Relation-Database
 ---
 
 [Good source](https://www.postgresql.org/docs/8.1/functions-comparison.html)
