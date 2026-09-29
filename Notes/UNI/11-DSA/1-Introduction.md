@@ -13,27 +13,30 @@ This lecture introduces databases, relational database terminology, SQL, softwar
 
 # Agenda
 
-- Understand why databases are used
-- Compare file-based storage with database systems
-- Learn the difference between a database, DBMS, and database system
-- Understand the relational model
-- Learn important relational database terminology
-- Understand keys and identifiers
-- Learn about entity and referential integrity
-- Understand basic SQL concepts
-- Introduce software architecture
-- Understand layered architecture
-- Introduce MVC
-- Introduce the DAO pattern
-- Learn important database and architecture vocabulary
+- [[#Why Databases Are Used|Why Databases Are Used]]
+- [[#File-Based Approach]]
+- [[#File-Based Approach vs Shared Database|File-Based Approach vs Shared Database]]
+- [[#Database, DBMS, and Database System]]
+- [[#Why Software Architecture Matters]]
+- [[#Relational Databases]]
+- [[#Relational Database Terminology]]
+- [[#Keys]]
+- [[#Relation Schema Notation]]
+- [[#Integrity]]
+- [[#SQL]]
+- [[#Transactions]]
+- [[#Software Architecture]]
+- [[#Layered Architecture]]
+- [[#MVC]]
+- [[#DAO Pattern]]
 
 ---
 
-# Why Do We Use Databases?
+# Why Databases Are Used
 
 Software often needs to store information permanently.
 
-Examples of data that applications may need to store:
+Examples of useful data:
 
 - User accounts
 - Password hashes
@@ -52,7 +55,7 @@ They are used in:
 
 - Websites
 - Mobile applications
-- Desktop applications
+- Desktop software
 - Cars
 - Radios
 - Medical systems
@@ -77,7 +80,7 @@ Examples:
 - XML files
 - Binary files
 
-A file-based system can be useful for small applications, but it becomes difficult to manage as the amount of data and number of users increases.
+A file-based system can be useful for small applications, but it becomes difficult to manage as the amount of data and number of users grows.
 
 ## Problems with File-Based Storage
 
@@ -155,14 +158,14 @@ These features are more difficult to implement correctly with ordinary files.
 
 ---
 
-# File-Based Approach vs. Shared Database
+# File-Based Approach vs Shared Database
 
-![[Pasted image 20260908083248.png]]
+A shared database is a database that multiple users or applications can access and work with.
 
-| File-Based Approach | Database System |
+| File-Based Approach | Shared Database |
 | ------------------- | --------------- |
 | Data is stored in separate files | Data is managed centrally |
-| More data redundancy | Redundancy can be reduced |
+| More redundancy | Redundancy can be reduced |
 | Limited access control | Detailed access control |
 | Difficult concurrent access | Designed for concurrent access |
 | Limited validation | Constraints validate data |
@@ -180,7 +183,7 @@ These terms are related but have different meanings.
 
 ## Database
 
-A **database** is an organized collection of data.
+A database is an organized collection of data.
 
 For example, a school database may contain:
 
@@ -194,7 +197,7 @@ The database is the actual stored data.
 
 ## DBMS
 
-A **DBMS**, or Database Management System, is software used to create, manage, and access databases.
+A DBMS, or Database Management System, is software used to create, manage, and access databases.
 
 Examples include:
 
@@ -220,7 +223,7 @@ A DBMS usually provides:
 
 ## Database System
 
-A **database system** consists of:
+A database system consists of:
 
 1. The database
 2. The DBMS
