@@ -1784,22 +1784,4 @@ Benefits include:
 
 
 
-                         Organization
-                       /      |       \
-                      /       |        \
-             Participants  Planners  Facilitators
-                  |
-                  v
-          Participant Group
-                  |
-                  v
-               Exercise
-              /        \
-             v          v
-        Scenario       MSEL
-           |             |
-           v             v
-         Events       Injections
-           |
-           v
-       Incidents
+    
