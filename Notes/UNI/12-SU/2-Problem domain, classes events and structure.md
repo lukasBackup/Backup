@@ -51,3 +51,8 @@ When we look into class diagrams
 ![[Pasted image 20260916095258.png]]
 
 - This goes from strongest to weakest relations (Generalization -> Aggregation -> Association)
+
+
+
+
+![[Pasted image 20261012140304.png]]
