@@ -12,11 +12,22 @@ This lecture introduces databases, relational database terminology, SQL, softwar
 ---
 
 # Agenda
+```data
+
+
+
 
 - [[#Why Databases Are Used]]
 - [[#File-Based Approach]]
+	- [[#Problems with File-Based Storage]]
+		- [[#Data Redundancy]]
+		- [[#Difficult Access Control]]
+		- [[#Limited Concurrent Access]]
+		- [[#Difficult Data Validation]]
+		- [[#Difficult Backup and Recovery]]
 - [[#File-Based Approach vs Shared Database]]
 - [[#Database, DBMS, and Database System]]
+	- [[#]]
 - [[#Why Software Architecture Matters]]
 - [[#Relational Databases]]
 - [[#Relational Database Terminology]]
@@ -34,9 +45,9 @@ This lecture introduces databases, relational database terminology, SQL, softwar
 - [[#Layered Architecture]]
 - [[#MVC]]
 - [[#DAO Pattern]]
-- [[#Repository and DAO|Repository and DAO]]
-- [[#Separation of Concerns|Separation of Concerns]]
-- [[#Important Words|Important Words]]
+- [[#Repository and DAO]]
+- [[#Separation of Concerns]]
+- [[#Important Words]]
 
 ---
 

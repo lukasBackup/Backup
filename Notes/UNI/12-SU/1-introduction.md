@@ -8,6 +8,14 @@ tags:
   - Problem-Domain
   - Application-Domain
 ---
+
+
+
+
+
+
+
+
 # Agenda
 - [[#What is a model]]
 	- [[#Models in software development]]
