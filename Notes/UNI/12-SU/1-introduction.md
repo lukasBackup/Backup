@@ -29,7 +29,7 @@ Tell us how to implement the system
 to figure out what needs to be made. (Give us an plan)
 Gives better communication between the group or intern in the company
 lays up to questions to make discussions. 
-Gives a greater structure
+Gives a greater structure 
 
 > [!definition] UML
 Unified modelling language is what all the diagrams used here to construct the diagrams.
