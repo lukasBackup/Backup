@@ -78,3 +78,7 @@ The FACTOR analysis
 - Technology. Technology used to develop the system and technology on which the system will operate
 - Objects. Main objects in the problem domain (consider the types of objects, i.e. the classes)
 - Responsibility. The systems overall responsibility in relation to its context
+
+
+# Important keywords
+```datav
