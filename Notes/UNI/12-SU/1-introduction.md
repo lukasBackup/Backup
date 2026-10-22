@@ -81,4 +81,54 @@ The FACTOR analysis
 
 
 # Important keywords
-```datav
+```dataviewjs
+const file = app.vault.getAbstractFileByPath(dv.current().file.path);
+const content = await app.vault.read(file);
+
+const regex = /\[\[Vigtige Termer\/2-Vigtige_Termer#[^|\]]+\|([^\]]+)\]\]/g;
+
+const keywords = [];
+let match;
+
+while ((match = regex.exec(content)) !== null) {
+    keywords.push(match[1].trim());
+}
+
+// Remove duplicates
+const uniqueKeywords = [...new Set(keywords)];
+
+// Create the list
+for (const keyword of uniqueKeywords) {
+    const li = document.createElement("li");
+    
+    const link = document.createElement("a");
+    link.textContent = keyword;
+    link.href = "#";
+    
+    link.onclick = (event) => {
+        event.preventDefault();
+
+        // Find the original link containing this keyword
+        const originalRegex = new RegExp(
+            `\\[\\[Vigtige Termer/2-Vigtige_Termer#[^|\\]]+\\|${keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\]\\]`
+        );
+
+        const originalMatch = content.match(originalRegex);
+
+        if (originalMatch) {
+            const target = originalMatch[0]
+                .match(/#([^|\]]+)\|/)[1];
+
+            app.workspace.openLinkText(
+                `Vigtige Termer/2-Vigtige_Termer#${target}`,
+                dv.current().file.path,
+                false
+            );
+        }
+    };
+
+    li.appendChild(link);
+    dv.container.appendChild(li);
+}
+```
+

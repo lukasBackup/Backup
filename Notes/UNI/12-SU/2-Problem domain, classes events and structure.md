@@ -56,7 +56,6 @@ In SU its called an object even though we talk about classes.
 - Generalization
 - Aggregation
 - Association
-# Agenda
 
 # Event tables
 things that happens in our problem domain. Something we want tot control.
