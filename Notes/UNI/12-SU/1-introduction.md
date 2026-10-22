@@ -8,10 +8,16 @@ tags:
   - Problem-Domain
   - Application-Domain
 ---
-
-
-
-
+# Agenda
+- [[#What is a model]]
+	- [[#Models in software development]]
+	- [[#Why do modelling]]
+- [[#The process]]
+	- [[#Types of process models]]
+- [[#Generative AI]]
+- [[#Application Domain and Problem domain]]
+	- [[#The reason for having this distinction]]
+	- [[#System definition]]
 # What is a model
 Models can help us get an idea how the software or the product needs to look
 ## Models in software development
