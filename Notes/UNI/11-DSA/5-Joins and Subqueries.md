@@ -2,8 +2,6 @@
 tags:
   - SQL
 ---
-
-
 # Agenda
 ```dataviewjs
 const file = app.vault.getAbstractFileByPath(dv.current().file.path);
