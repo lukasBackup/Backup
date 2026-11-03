@@ -5,6 +5,7 @@ tags:
   - databases
   - ERD
   - relational-model
+  - database-design
 ---
 # Agenda
 ```dataviewjs
