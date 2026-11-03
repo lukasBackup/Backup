@@ -1,0 +1,6 @@
+---
+tags:
+  - SQL
+  - DML
+---
+# Agenda
