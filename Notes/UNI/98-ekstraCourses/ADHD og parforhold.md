@@ -129,8 +129,28 @@ Vrede er OKAY men det slider på kærligheden hvis man hele tiden skal ind og fi
 
 ## RSD - Rejection Sensitivity Dysphoria
 Man kan nemt blive ramt og påvirket følelses messigt.
-### ved meget sensitiv
+### Man er meget sensitiv
 People pleasing. 
 fordi man er meget bange for hvordan folk ser en
 Man kan nemt miste sig selv eller blive grænseløs
+Man bliver nemt en lækkerbisken for en der vil udnytte en.
+- Narsisits (f.eks.)
+Et problem med at en partner glemmer sig selv fordi de er for rar.
+Gør så ondt man laver adfærd for at undgå kritik.
+- people peaser
+- perfektionist
+- Giver op ved mislykkelse
+
+#### medfødt eller lært
+fordi folk har været kritiske over for en. For mange nederlag. for meget negativ feedback. for tit afvide man ikke er god nok. 
+Man er mødt for hårdt og så bliver man nemt en "people pleaser"
+
+Kan komme med overtænkning. 
+
+Autister bonger ud for sensitisme. 
+***Måske derfor ADHD minder om hinanden?***
+
+komemr fra flokdyr adfærd efter folk afviser en.
+
+
 
