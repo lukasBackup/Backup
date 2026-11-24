@@ -216,5 +216,20 @@ kan være svært at få talt om de dårlige samtaler. Rejection sensitivity.
 svært at få partners opmærksomhed, fordi de ikke var forberedt på det.
 
 - Udsætte til hvor man er frisk
-- Dårlig kornitiv indstilling. 
+- Dårlig kornitiv fleksibilitet. 
 	- Skal blive forberedt på det.
+## ADHD får skylden
+Man tror nemt at hvis partneren kommer i behandling så går alt godt
+
+ADHD er ikke det der skal fixes. 
+
+### Negativ respons
+Kan blive til en cyklus hvis man reagere på ens respons og de så reagere and so on
+
+ADHD er kun et problem hvis man gør det til et problem.
+
+## Det kan gøre ondt
+Få fælles viden. Få noget at tale ud fra
+
+Selvom man har en partner der forstår en kan partneren stadig forstå en
+Især forstå det med energi!
