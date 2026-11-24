@@ -129,6 +129,8 @@ Vrede er OKAY men det slider på kærligheden hvis man hele tiden skal ind og fi
 
 ## RSD - Rejection Sensitivity Dysphoria
 Man kan nemt blive ramt og påvirket følelses messigt.
+Det kan være svært hvis man ikke er klar over det eller tænker over.
+- Du okay, jeg er okay. men vi enige om følelsen selvom det føles ikke lige hårdt
 ### Man er meget sensitiv
 People pleasing. 
 fordi man er meget bange for hvordan folk ser en
@@ -150,7 +152,13 @@ Kan komme med overtænkning.
 Autister bonger ud for sensitisme. 
 ***Måske derfor ADHD minder om hinanden?***
 
-komemr fra flokdyr adfærd efter folk afviser en.
+kommer fra flokdyr adfærd efter folk afviser en.
 
+## Dårlig tidsfornemmelse
+Ting handler om på dagen.
+udsættelse
+manglende planlægning
+tidsoptisme
+tiden forsvinder
 
-
+Bange for at afly
