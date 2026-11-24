@@ -90,10 +90,27 @@ Hvis man ikke selv har ADHD kan man nemt misforstå det
 
 # Kønnet symtomer 
 Forskelligt hvordan ens fokus er.
+
+*STEROTYPISK: - Meget opfattelses bevist*
 Kvinder: Hyper på relationer 
 Mænd: hyper på jobbet.
 
+***Flere kvinder er træt af mænd med ADHD end mænd er med kvinder.***
 
+Nogle antager at man forstår hinanden bedre fordi man er lidt ens. men det betyder ikke det ikke kan ende i man kommer i dilemmer som disse
 # Emotionel dysreguleation
-Følelses regulering.
+Følelses regulering. (Man skal være ureguleret med føleser for at få diagnose)
 
+- det hyppigt for ADHD folk at ens føleser ikke er lige indtes
+	- Kan give probelmmer i parforholdet
+## Store følelser
+Ens partner har ikke samme størrelse følelser
+Man kan godt være enig om følelsen. 
+- træls, fedt, dejligt
+- Vi dog ikke enige om idensiteten
+Den med ADHD får afvide de overdriver. 
+Den uden ADHD får afvide man ikke tager ting seriøst
+
+***Begge føler sig forkert...***
+
+> [!desciption]
