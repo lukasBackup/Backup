@@ -113,4 +113,24 @@ Den uden ADHD får afvide man ikke tager ting seriøst
 
 ***Begge føler sig forkert...***
 
-> [!desciption]
+### Udsving i følelser
+Man kan svinge mellem gode og dårlige dage
+Hænger ofte sammen med belastning
+Falder ned i sorte huller
+Ingen kan rigtigt finde ud af hvordan man hjælper en her.
+
+Nogle kan mærke det andre kan ikke.
+Tit når man er knyttet tin hianden kan man mærke det
+
+### konflikter, frustration og vrede
+ADHD har et højt tempramant. Men det det mest fordi de følelser er forstore. 
+Det har nemmere ved at eskalere og det tit det her man ser. 
+Vrede er OKAY men det slider på kærligheden hvis man hele tiden skal ind og fix alt.
+
+## RSD - Rejection Sensitivity Dysphoria
+Man kan nemt blive ramt og påvirket følelses messigt.
+### ved meget sensitiv
+People pleasing. 
+fordi man er meget bange for hvordan folk ser en
+Man kan nemt miste sig selv eller blive grænseløs
+
