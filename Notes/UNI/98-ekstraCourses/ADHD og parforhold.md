@@ -179,3 +179,18 @@ Fordeling af energien. Arbejdet får de gode timer men konen for de tætte timer
 Ikke kun ved ADHD, men kan ske i alle parforhold.
 Man er ikke nødvendigvis ramt af det hele. 
 
+## Uballance i ansvars fordeling.
+- bliver stemplet af partneren i at man ikke gør noget eller måske gør alt
+- ikke altid lige fordeling i forholdet.
+- Svært når handicappet ikke er synligt.
+- Førre tit til vrede for den som har hele ansvaret.
+	- Kan blive det som er billedet for det som er i vejen
+	- Føle sig som en slave, Service organ
+- Bliver bebredet for ikke at lave sine ting.
+
+## Tomme løfter
+Giver løfter uden man har regnet efter om energien er der.
+Lover for meget end man egentlig kan holde.
+Man har intention om man vil men kan ikke desværre.
+
+Trick: Vil du hjælpe mig. F
