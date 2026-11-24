@@ -50,7 +50,7 @@ dv.paragraph(output);
 # Program
 - Når adhd påvirker parforholdet
 - Hvad kan vi have fokus på? stategier og værktøjer
-- Meget fokus på hvad der kan gå galt!
+ ***Meget fokus på hvad der kan gå galt!***
 
 # Hvem er Tine
 - ADHD foreningen
@@ -161,4 +161,21 @@ manglende planlægning
 tidsoptisme
 tiden forsvinder
 
-Bange for at afly
+Bange for at aflyse, ved ikke om man har overskud
+
+Prøver at overkompensere 
+eller bruger tid på at lave en fantastisk rutine.
+Planlægge efter bedst case senario. 
+
+## Manglede energi
+Man er ikke nødsaget at løbe tør for energi for at få diagnose
+men tit det folk med ADHD oplever
+man kan fysisk gøre opgaverne, men man løber tør for energi før det man skal / vil
+Måske lægger man sit energi forkert.
+
+Fordeling af energien. Arbejdet får de gode timer men konen for de tætte timer. Man kan ikke engang planlægge en god tid.
+
+# Mønstre mellem partner
+Ikke kun ved ADHD, men kan ske i alle parforhold.
+Man er ikke nødvendigvis ramt af det hele. 
+
