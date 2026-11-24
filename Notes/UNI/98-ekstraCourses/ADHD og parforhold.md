@@ -205,3 +205,16 @@ Måske håber man bare lidt personen har glemt det og de ordner det selv desvær
 
 # Dit handicap bliver mit handicap
 Godt nogle gange at komme selv. Når der er et handicap ikke altid sammen.
+
+## Mor far barn dynamik
+Kan komme ud i et nyt mor far barn dynamik.
+Ender med at behandle sin partner som et barn. Ikke lige værdig reaktion.
+Ikke kærligheds relation.
+
+## De svære samtaler
+kan være svært at få talt om de dårlige samtaler. Rejection sensitivity.
+svært at få partners opmærksomhed, fordi de ikke var forberedt på det.
+
+- Udsætte til hvor man er frisk
+- Dårlig kornitiv indstilling. 
+	- Skal blive forberedt på det.
