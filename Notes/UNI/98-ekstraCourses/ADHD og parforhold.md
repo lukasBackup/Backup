@@ -206,7 +206,7 @@ Måske håber man bare lidt personen har glemt det og de ordner det selv desvær
 # Dit handicap bliver mit handicap
 Godt nogle gange at komme selv. Når der er et handicap ikke altid sammen.
 
-## Mor far barn dynamik
+## Mor/far barn dynamik
 Kan komme ud i et nyt mor far barn dynamik.
 Ender med at behandle sin partner som et barn. Ikke lige værdig reaktion.
 Ikke kærligheds relation.
@@ -233,3 +233,61 @@ Få fælles viden. Få noget at tale ud fra
 
 Selvom man har en partner der forstår en kan partneren stadig forstå en
 Især forstå det med energi!
+
+
+## Hvad kan i have fokus på?
+Man skal huske man prøver at løse det her fordi man elsker hinanden. Men hvis det ikke kan lykkes grundet ADHD er det FAIR og sådan sker det bare nogle gange.
+
+- It takes two to a tango
+	- Opdaget mønstre. Begge skal være villige til bidrage
+	- man skal ikke tage ansvar for den andens ADHD.
+		- Måske give slip på ansvar, fylde mindre andet?
+	- hvad kan jeg gøre?
+- Rummelighed og ligeværd
+	- man er lige handicappet.
+	- konflikter kan komme hvis man tolker på hinanden. Men det kan ske nemt.
+	- Vær nysgerrig på hinanden besøg hinandens øer
+- Tag ansvar for sig selv
+	- Relation til partner handler også om relation til en selv
+	- Begge tager ansvar for sig selv!
+	
+	- Sig grænser, sig fra
+	- Sætte ord på behov
+	- vlre ærlig om hvad man magter
+- En partner der ikke vil være ved sit ADHD og ikke forholder sig til det.
+
+## Ansvarscirkel
+Handler ikke altid om hvem der skal lave hvad. 
+men måske har man bare brug for hjælp til ting!
+Brug et Venn diagram
+
+ ![InkDrawing](<Ink/Drawing/2026.11.24 - 18.18pm.svg>) [Edit Drawing](https://youtu.be/2arL1jh8ihA?type=inkDrawing&width=658&aspectRatio=1.923&viewBoxX=-316.005&viewBoxY=-121.772&viewBoxW=2632.01&viewBoxH=1368.382)
+## Dyrk empatien
+Hvis man ikke snakker om det hele og holder empatien for hinanden fordi vi føles os mere trykke.
+Måske er vi bare mere forskellige end vi tror
+Man skal have et ønske om at forstå den anden, Hvis man ikke orker det så er man et svært sted!
+Lav noget sammen måske?
+
+## undgå mistolkning
+- Positiv liste!
+	- Hvad kan jeg lide ved dig
+	- også små ting
+	
+Antag du ikke kender partnerens motiver.
+Måske le af det når man misforstår hinanden
+adfærd man bliver ked af
+Ugentlig lærende samtale?
+- Udfoske et emne sammen
+
+- Skriv et brev til ens partner.
+	- Mig og mit ADHD
+	- Skal ikke på forhånd tænke at partneren skal læse det
+
+# Expectation management and kompensation
+Find ud af hvor man kan bidrage istedet hvis der sker uligehed.
+vær ærligt hvad man kan forvente af hinanden
+vis du villig til at kompencer
+Her kan man bruge [[#Ansvarscirkel|Ansvarscirklen]] altså det her Venn diagram
+
+
+
