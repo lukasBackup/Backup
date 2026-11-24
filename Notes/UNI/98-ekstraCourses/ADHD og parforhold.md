@@ -193,4 +193,15 @@ Giver løfter uden man har regnet efter om energien er der.
 Lover for meget end man egentlig kan holde.
 Man har intention om man vil men kan ikke desværre.
 
-Trick: Vil du hjælpe mig. F
+Trick: *"Vil du hjælpe mig"*. Frem for at fortælle hvad de skal gøre
+
+Siger måske ja fordi man ikke vil skuffe sin partner.
+eller fordi man håber energien kommer
+Måske håber man bare lidt personen har glemt det og de ordner det selv desværre
+- kan føle sig lidt sårbart man kommer og siger man ikke orker.
+- Man lover ikke bevist fordi man ikke vil gøre det!
+- Smærtefuldt når man ikke kan alligevel.
+- Svært at sige højt man ikke kan
+
+# Dit handicap bliver mit handicap
+Godt nogle gange at komme selv. Når der er et handicap ikke altid sammen.
