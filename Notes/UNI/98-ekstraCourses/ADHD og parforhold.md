@@ -70,4 +70,30 @@ Altid goft at vide om det
 Få øje på det man vil ændre.
 Første step mod løsning på problemet.
 
-###
+# Misfortolkning 
+Tro det er noget andet end ADHD og man kan tænke ens partners adfærd er nok man tolker på dem. 
+
+## Tolkninger
+- Nemt bliver distraheret
+	- **Kan tolkes** som Manglede kærlighed, Intresse.
+	- Mange forbinder kærlighed med opmærksomhed.
+- Manglede engeri
+	- Løber tør for energi før man er færdig
+	- Kan blive tolket som man ikke gider
+- Dårlig tidsforståelse 
+	- Manglede respekt 
+	- ligeglad med følelser, holder ikke hvad man har lovet
+- Partneren lægger energi forkerte steder
+	- man kan tænke man ikke er vigtig
+
+Hvis man ikke selv har ADHD kan man nemt misforstå det
+
+# Kønnet symtomer 
+Forskelligt hvordan ens fokus er.
+Kvinder: Hyper på relationer 
+Mænd: hyper på jobbet.
+
+
+# Emotionel dysreguleation
+Følelses regulering.
+
