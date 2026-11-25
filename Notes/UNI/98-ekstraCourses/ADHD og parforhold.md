@@ -50,6 +50,7 @@ dv.paragraph(output);
 # Program
 - Når adhd påvirker parforholdet
 - Hvad kan vi have fokus på? stategier og værktøjer
+
  ***Meget fokus på hvad der kan gå galt!***
 
 # Hvem er Tine
@@ -289,5 +290,20 @@ vær ærligt hvad man kan forvente af hinanden
 vis du villig til at kompencer
 Her kan man bruge [[#Ansvarscirkel|Ansvarscirklen]] altså det her Venn diagram
 
+## Communication is Key
+Brug jeres kommunikation til at styke båndet
+mød hinanden med venlighed og varme selvom problemet er småt.
+- Hold det trygt
+- Kommunikation handler oftes om at blive bedre til at lytte
+	- Kan være de har massere ord for at kommunikere men partneren har svært ved at lytte
 
+### Den lærende samtale
+en strukturet samtale. 
+øv sig i at snakke sammen ved at forstå hinanden uden at løse et problem.
+spejlende og anerkendende snak
 
+A indleder samtalen om et problem eller andet
+B gentager.
+
+Forhold sig agtigt til hvad der bliver sagt med sine egne ord.
+Handler om at øve sig i at lytte
