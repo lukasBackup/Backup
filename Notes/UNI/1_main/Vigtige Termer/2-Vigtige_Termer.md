@@ -73,7 +73,7 @@ A finite set of precise instructions for performing a computation or solving a p
 A relation R on a set A where if $(a,b) \in R$ and $(b,a) \in R$ Then $a = b$ 
 
 See
-[[11-Relations|DTG Relations]]
+[[Backup/Notes/UNI/1-3_DTG/BOGEN/11-Relations|DTG Relations]]
 
 ****
 #### *AP - Access Point*
@@ -147,7 +147,7 @@ Most programming languages have their own way of using different Arithmetic oper
 A sequence where each term differs from the previous by a constant.  
 
 
-See [[6-Sequences and Summations|DTG Sequences and summations]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/6-Sequences and Summations|DTG Sequences and summations]]
 
 ****
 #### *ARPANET - Advanced Research Projects Agency Network*
@@ -186,7 +186,7 @@ A Cisco firewall
 Notation used to describe the limiting behavior of a function.  
 
 
-See [[12-Algorithms|DTG Algorithms]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/12-Algorithms|DTG Algorithms]]
 
 ****
 #### *Augmented assignment operators*
@@ -223,7 +223,7 @@ tekst her
  The initial step in a proof by mathematical induction
 
 see
-[[7-Induction and Recursion|DTG Induciton and Recursion]]
+[[Backup/Notes/UNI/1-3_DTG/BOGEN/7-Induction and Recursion|DTG Induciton and Recursion]]
 
 ****
 #### *Biconditional Statement*
@@ -233,7 +233,7 @@ Its also known as `bi implication`
 
 
 See 
-[[2-Logic and Proofs|DTG Logic and Proofs]]
+[[Backup/Notes/UNI/1-3_DTG/BOGEN/2-Logic and Proofs|DTG Logic and Proofs]]
 
 ****
 #### *Bijection* 
@@ -273,7 +273,7 @@ A function that is both Injective (one-to-one) and surjective (onto).
 ```
 
 See 
-[[4-Functions|DTG functions]]
+[[Backup/Notes/UNI/1-3_DTG/BOGEN/4-Functions|DTG functions]]
 
 ****
 #### Binary Relation
@@ -281,35 +281,35 @@ See
  A relation between two sets.  
  
  
- See [[11-Relations|DTG relations]]
+ See [[Backup/Notes/UNI/1-3_DTG/BOGEN/11-Relations|DTG relations]]
  
 ****
 #### *Binary Tree* 
 #DiscreteMath  #IMPR #coding #DataStructure
 A rooted tree where each vertex has at most two children.
 
-See [[10-Trees|DTG Trees]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/10-Trees|DTG Trees]]
 
 ****
 #### *Binomial Coefficient*
 #DiscreteMath  #Counting 
 The coefficient $\binom{n}{k}$ in the expansion of $(x+y)^n$. 
 
-See [[8-Counting Principles|DTG counting Principles]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/8-Counting Principles|DTG counting Principles]]
 
 ****
 #### *Binomial Theorem* 
 #DiscreteMath  #Counting
 $(x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$. 
 
-See [[16-Advanced Counting|DTG Advanced Counting]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/16-Advanced Counting|DTG Advanced Counting]]
 
 ****
 #### *Bipartite Graph* 
 #DiscreteMath 
 A graph whose vertex set can be partitioned into two disjoint sets such that no two vertices within the same set are adjacent. 
 
-See [[9-Graph Theory|DTG Graph Theory]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/9-Graph Theory|DTG Graph Theory]]
 
 ****
 
@@ -328,14 +328,14 @@ Bitwise operators are special operators used in low-level programming that perfo
 #DiscreteMath  
 An algebraic structure that captures essential properties of set and logic operations. 
 
-See [[13-Boolean Algebra|DTG Boolean Algebra]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/13-Boolean Algebra|DTG Boolean Algebra]]
 
 ****
 #### *Boolean Variable*
 #DiscreteMath #coding #IMPR
 A variable that can have only two values: true (1) or false (0). 
 
-See [[13-Boolean Algebra|DTG Boolean Algebra]]
+See [[Backup/Notes/UNI/1-3_DTG/BOGEN/13-Boolean Algebra|DTG Boolean Algebra]]
 
 ****
 #### *Branching*
